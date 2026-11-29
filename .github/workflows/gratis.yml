@@ -1,0 +1,71 @@
+name: "Gratissidan: uppdatera gratis.json"
+
+# Bygger marknadstermometer/gratis.json till den publika sidan Trading:
+# Fear & Greed, temperaturen dag för dag och ett års historik.
+# Fristående från medlemmarnas körning (marknadstermometer.yml), som den aldrig rör.
+
+on:
+  schedule:
+    # Varje timme under amerikansk handel och timmen efter stängning (UTC), måndag till fredag.
+    # Minut 37, tjugo minuter efter medlemmarnas körning.
+    - cron: "37 13-22 * * 1-5"
+    # En morgonkörning svensk tid
+    - cron: "37 6 * * 1-5"
+  workflow_dispatch:
+  push:
+    paths:
+      - "marknadstermometer/build_gratis.py"
+      - ".github/workflows/gratis.yml"
+
+permissions:
+  contents: write
+
+# Egen grupp: ett köat jobb här får aldrig ta ut medlemmarnas körning, och tvärtom.
+concurrency:
+  group: gratis
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: marknadstermometer/requirements.txt
+
+      - name: Installera beroenden
+        run: pip install -r marknadstermometer/requirements.txt
+
+      - name: Hämta data och bygg gratis.json
+        run: python marknadstermometer/build_gratis.py
+
+      - name: Committa gratis.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add marknadstermometer/gratis.json
+          if git diff --cached --quiet; then
+            echo "Ingen förändring"
+            exit 0
+          fi
+          git commit -m "Uppdatera gratis.json $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Bara gratis.json följer med. Allt annat i arbetskatalogen läggs tillbaka,
+          # så att rebase aldrig stoppas av en ändrad fil.
+          git checkout -- .
+          # Medlemmarnas körning committar till samma branch: hämta och försök igen.
+          for i in 1 2 3 4; do
+            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Pushat på försök $i"
+              exit 0
+            fi
+            echo "Försök $i gick inte, väntar"
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 8))
+          done
+          echo "Kunde inte pusha gratis.json efter fyra försök"
+          exit 1
