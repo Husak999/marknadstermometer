@@ -28,10 +28,6 @@
 "sector": "Information Technology"
 },
 {
-"symbol": "AES",
-"sector": "Utilities"
-},
-{
 "symbol": "AFL",
 "sector": "Financials"
 },
@@ -246,10 +242,6 @@
 {
 "symbol": "BBY",
 "sector": "Consumer Discretionary"
-},
-{
-"symbol": "TECH",
-"sector": "Health Care"
 },
 {
 "symbol": "BIIB",
@@ -1576,6 +1568,10 @@
 "sector": "Financials"
 },
 {
+"symbol": "RKT",
+"sector": "Financials"
+},
+{
 "symbol": "ROK",
 "sector": "Industrials"
 },
@@ -1630,6 +1626,10 @@
 {
 "symbol": "NOW",
 "sector": "Information Technology"
+},
+{
+"symbol": "SN",
+"sector": "Consumer Discretionary"
 },
 {
 "symbol": "SHW",
