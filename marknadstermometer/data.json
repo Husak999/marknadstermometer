@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-16T06:38:06Z",
- "updated_se": "2026-12-16 07:38",
+ "updated_utc": "2026-12-16T09:52:13Z",
+ "updated_se": "2026-12-16 10:52",
  "market_date": "2026-12-14",
  "score": 30,
  "regime": "bearish",
@@ -9,7 +9,7 @@
   "ma20": 22.1,
   "ma200": 46.6,
   "highlow": 4.5,
-  "vix": 43.9,
+  "vix": 45.4,
   "trend": 10.0
  },
  "weights": {
@@ -4244,15 +4244,15 @@
   "updated_utc": "2026-12-16T02:21:12Z"
  },
  "vix": {
-  "last": 24.61,
-  "prev": 23.25,
-  "chg_pct": 5.85,
-  "avg20": 24.29,
+  "last": 24.18,
+  "prev": 24.61,
+  "chg_pct": -1.75,
+  "avg20": 24.23,
   "hi_52w": 35.89,
   "lo_52w": 13.47,
-  "pct_rank_1y": 90.0,
+  "pct_rank_1y": 88.0,
   "vix3m": 25.06,
-  "term_ratio": 0.982
+  "term_ratio": 0.965
  },
  "spx": {
   "last": 6984.58,
