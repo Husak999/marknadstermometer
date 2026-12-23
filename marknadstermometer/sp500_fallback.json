@@ -52,10 +52,6 @@
 "sector": "Materials"
 },
 {
-"symbol": "ARE",
-"sector": "Real Estate"
-},
-{
 "symbol": "ALGN",
 "sector": "Health Care"
 },
@@ -386,6 +382,10 @@
 {
 "symbol": "CHTR",
 "sector": "Communication Services"
+},
+{
+"symbol": "LNG",
+"sector": "Energy"
 },
 {
 "symbol": "CVX",
@@ -1280,10 +1280,6 @@
 "sector": "Financials"
 },
 {
-"symbol": "MOS",
-"sector": "Materials"
-},
-{
 "symbol": "MSI",
 "sector": "Information Technology"
 },
@@ -1574,6 +1570,10 @@
 {
 "symbol": "ROK",
 "sector": "Industrials"
+},
+{
+"symbol": "ROIV",
+"sector": "Health Care"
 },
 {
 "symbol": "ROL",
