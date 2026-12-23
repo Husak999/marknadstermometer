@@ -1,15 +1,15 @@
 {
- "updated_utc": "2026-12-23T13:44:56Z",
- "updated_se": "2026-12-23 14:44",
- "market_date": "2026-12-21",
- "score": 49,
+ "updated_utc": "2026-12-23T19:38:09Z",
+ "updated_se": "2026-12-23 20:38",
+ "market_date": "2026-12-23",
+ "score": 55,
  "regime": "neutral",
  "components": {
-  "ma50": 41.9,
-  "ma20": 42.3,
-  "ma200": 51.6,
-  "highlow": 64.3,
-  "vix": 74.5,
+  "ma50": 44.5,
+  "ma20": 47.3,
+  "ma200": 54.0,
+  "highlow": 84.6,
+  "vix": 80.7,
   "trend": 10.0
  },
  "weights": {
@@ -21,230 +21,230 @@
   "trend": 0.1
  },
  "breadth": {
-  "ma20": 42.3,
+  "ma20": 47.3,
   "ma20_n": 503,
-  "ma50": 41.9,
+  "ma50": 44.5,
   "ma50_n": 503,
-  "ma200": 51.6,
+  "ma200": 54.0,
   "ma200_n": 500,
-  "highs_52w": 9,
-  "lows_52w": 5,
+  "highs_52w": 11,
+  "lows_52w": 2,
   "n_52w": 502,
-  "highs_20d": 53,
-  "lows_20d": 22,
+  "highs_20d": 69,
+  "lows_20d": 15,
   "n_20d": 503,
-  "up_5d_pct": 67.0,
+  "up_5d_pct": 89.3,
   "n": 503,
-  "date": "2026-12-21"
+  "date": "2026-12-23"
  },
  "sectors": {
   "7d": [
    {
-    "etf": "XLK",
-    "name": "Teknik",
-    "ret": 10.05,
-    "vs_spx": 5.17
+    "etf": "XLE",
+    "name": "Energi",
+    "ret": 7.82,
+    "vs_spx": 2.56
    },
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 5.86,
-    "vs_spx": 0.98
+    "ret": 7.07,
+    "vs_spx": 1.81
    },
    {
-    "etf": "XLE",
-    "name": "Energi",
-    "ret": 3.89,
-    "vs_spx": -0.99
+    "etf": "XLK",
+    "name": "Teknik",
+    "ret": 5.99,
+    "vs_spx": 0.73
    },
    {
     "etf": "XLI",
     "name": "Industri",
-    "ret": 2.84,
-    "vs_spx": -2.04
+    "ret": 4.95,
+    "vs_spx": -0.31
    },
    {
     "etf": "XLF",
     "name": "Finans",
-    "ret": 2.4,
-    "vs_spx": -2.48
+    "ret": 4.36,
+    "vs_spx": -0.9
    },
    {
     "etf": "XLY",
     "name": "Sällanköpsvaror",
-    "ret": 1.83,
-    "vs_spx": -3.05
+    "ret": 4.33,
+    "vs_spx": -0.93
    },
    {
     "etf": "XLU",
     "name": "Kraftförsörjning",
-    "ret": 1.64,
-    "vs_spx": -3.24
-   },
-   {
-    "etf": "XLRE",
-    "name": "Fastigheter",
-    "ret": 0.92,
-    "vs_spx": -3.96
-   },
-   {
-    "etf": "XLV",
-    "name": "Hälsovård",
-    "ret": -0.19,
-    "vs_spx": -5.07
+    "ret": 3.21,
+    "vs_spx": -2.05
    },
    {
     "etf": "XLB",
     "name": "Material",
-    "ret": -0.51,
-    "vs_spx": -5.39
+    "ret": 2.56,
+    "vs_spx": -2.7
+   },
+   {
+    "etf": "XLV",
+    "name": "Hälsovård",
+    "ret": 1.93,
+    "vs_spx": -3.33
+   },
+   {
+    "etf": "XLRE",
+    "name": "Fastigheter",
+    "ret": 1.79,
+    "vs_spx": -3.47
    },
    {
     "etf": "XLP",
     "name": "Dagligvaror",
-    "ret": -2.01,
-    "vs_spx": -6.89
+    "ret": 0.64,
+    "vs_spx": -4.62
    }
   ],
-  "7d_spx": 4.88,
+  "7d_spx": 5.26,
   "30d": [
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 15.2,
-    "vs_spx": 9.16
-   },
-   {
-    "etf": "XLK",
-    "name": "Teknik",
-    "ret": 13.14,
-    "vs_spx": 7.1
-   },
-   {
-    "etf": "XLI",
-    "name": "Industri",
-    "ret": 6.64,
-    "vs_spx": 0.6
-   },
-   {
-    "etf": "XLY",
-    "name": "Sällanköpsvaror",
-    "ret": 4.52,
-    "vs_spx": -1.52
+    "ret": 12.44,
+    "vs_spx": 10.99
    },
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": 3.49,
-    "vs_spx": -2.55
+    "ret": 3.83,
+    "vs_spx": 2.38
    },
    {
-    "etf": "XLB",
-    "name": "Material",
-    "ret": 1.06,
-    "vs_spx": -4.98
-   },
-   {
-    "etf": "XLF",
-    "name": "Finans",
-    "ret": 0.7,
-    "vs_spx": -5.34
-   },
-   {
-    "etf": "XLV",
-    "name": "Hälsovård",
-    "ret": 0.46,
-    "vs_spx": -5.58
-   },
-   {
-    "etf": "XLU",
-    "name": "Kraftförsörjning",
-    "ret": 0.35,
-    "vs_spx": -5.69
+    "etf": "XLI",
+    "name": "Industri",
+    "ret": 3.43,
+    "vs_spx": 1.98
    },
    {
     "etf": "XLE",
     "name": "Energi",
-    "ret": 0.07,
-    "vs_spx": -5.97
+    "ret": 3.0,
+    "vs_spx": 1.55
+   },
+   {
+    "etf": "XLK",
+    "name": "Teknik",
+    "ret": 2.17,
+    "vs_spx": 0.72
+   },
+   {
+    "etf": "XLY",
+    "name": "Sällanköpsvaror",
+    "ret": 1.12,
+    "vs_spx": -0.33
+   },
+   {
+    "etf": "XLV",
+    "name": "Hälsovård",
+    "ret": 0.18,
+    "vs_spx": -1.27
+   },
+   {
+    "etf": "XLU",
+    "name": "Kraftförsörjning",
+    "ret": -0.03,
+    "vs_spx": -1.48
+   },
+   {
+    "etf": "XLF",
+    "name": "Finans",
+    "ret": -0.29,
+    "vs_spx": -1.74
+   },
+   {
+    "etf": "XLB",
+    "name": "Material",
+    "ret": -1.47,
+    "vs_spx": -2.92
    },
    {
     "etf": "XLP",
     "name": "Dagligvaror",
-    "ret": -3.54,
-    "vs_spx": -9.58
+    "ret": -2.32,
+    "vs_spx": -3.77
    }
   ],
-  "30d_spx": 6.04,
+  "30d_spx": 1.45,
   "6m": [
    {
     "etf": "XLV",
     "name": "Hälsovård",
-    "ret": 18.66,
-    "vs_spx": 20.39
+    "ret": 17.22,
+    "vs_spx": 17.29
    },
    {
     "etf": "XLE",
     "name": "Energi",
-    "ret": 12.01,
-    "vs_spx": 13.74
+    "ret": 15.11,
+    "vs_spx": 15.18
    },
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 7.83,
-    "vs_spx": 9.56
+    "ret": 9.34,
+    "vs_spx": 9.41
    },
    {
     "etf": "XLP",
     "name": "Dagligvaror",
-    "ret": 6.18,
-    "vs_spx": 7.91
+    "ret": 4.55,
+    "vs_spx": 4.62
    },
    {
     "etf": "XLF",
     "name": "Finans",
-    "ret": 2.33,
-    "vs_spx": 4.06
+    "ret": 3.29,
+    "vs_spx": 3.36
    },
    {
     "etf": "XLY",
     "name": "Sällanköpsvaror",
-    "ret": 2.26,
-    "vs_spx": 3.99
+    "ret": 2.75,
+    "vs_spx": 2.82
    },
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": -0.18,
-    "vs_spx": 1.55
-   },
-   {
-    "etf": "XLU",
-    "name": "Kraftförsörjning",
-    "ret": -4.2,
-    "vs_spx": -2.47
+    "ret": 0.08,
+    "vs_spx": 0.15
    },
    {
     "etf": "XLB",
     "name": "Material",
-    "ret": -5.37,
-    "vs_spx": -3.64
+    "ret": -3.9,
+    "vs_spx": -3.83
+   },
+   {
+    "etf": "XLU",
+    "name": "Kraftförsörjning",
+    "ret": -4.91,
+    "vs_spx": -4.84
    },
    {
     "etf": "XLI",
     "name": "Industri",
-    "ret": -8.28,
-    "vs_spx": -6.55
+    "ret": -6.75,
+    "vs_spx": -6.68
    },
    {
     "etf": "XLK",
     "name": "Teknik",
-    "ret": -12.26,
-    "vs_spx": -10.53
+    "ret": -9.36,
+    "vs_spx": -9.29
    }
   ],
-  "6m_spx": -1.73
+  "6m_spx": -0.07
  },
  "themes": {
   "periods": {
@@ -3958,30 +3958,30 @@
   "updated_utc": "2026-12-23T00:35:51Z"
  },
  "vix": {
-  "last": 17.09,
+  "last": 15.86,
   "prev": 17.0,
-  "chg_pct": 0.53,
-  "avg20": 21.98,
+  "chg_pct": -6.71,
+  "avg20": 21.92,
   "hi_52w": 35.89,
   "lo_52w": 13.6,
-  "pct_rank_1y": 43.0,
-  "vix3m": 19.89,
-  "term_ratio": 0.859
+  "pct_rank_1y": 24.0,
+  "vix3m": 19.35,
+  "term_ratio": 0.82
  },
  "spx": {
-  "last": 7349.16,
-  "chg_1d": 0.66,
-  "chg_5d": 5.22,
-  "chg_1m": 6.35,
-  "chg_ytd": 7.36,
-  "from_52w_high": -6.01,
-  "date": "2026-12-21",
-  "ma20": 7216.07,
-  "vs_ma20": 1.84,
-  "ma50": 7429.77,
-  "vs_ma50": -1.09,
-  "ma200": 7382.46,
-  "vs_ma200": -0.45,
+  "last": 7359.6,
+  "chg_1d": 0.14,
+  "chg_5d": 6.76,
+  "chg_1m": 1.69,
+  "chg_ytd": 7.51,
+  "from_52w_high": -5.87,
+  "date": "2026-12-23",
+  "ma20": 7222.19,
+  "vs_ma20": 1.9,
+  "ma50": 7420.82,
+  "vs_ma50": -0.83,
+  "ma200": 7385.28,
+  "vs_ma200": -0.35,
   "ma50_rising": false
  },
  "universe": "S&P 500",
