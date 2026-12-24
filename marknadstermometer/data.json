@@ -1,14 +1,14 @@
 {
- "updated_utc": "2026-12-24T00:31:30Z",
- "updated_se": "2026-12-24 01:31",
+ "updated_utc": "2026-12-24T02:42:46Z",
+ "updated_se": "2026-12-24 03:42",
  "market_date": "2026-12-23",
- "score": 57,
+ "score": 58,
  "regime": "neutral",
  "components": {
-  "ma50": 46.3,
-  "ma20": 49.7,
-  "ma200": 54.8,
-  "highlow": 90.9,
+  "ma50": 44.7,
+  "ma20": 48.9,
+  "ma200": 54.6,
+  "highlow": 100.0,
   "vix": 81.6,
   "trend": 10.0
  },
@@ -21,35 +21,35 @@
   "trend": 0.1
  },
  "breadth": {
-  "ma20": 49.7,
+  "ma20": 48.9,
   "ma20_n": 503,
-  "ma50": 46.3,
+  "ma50": 44.7,
   "ma50_n": 503,
-  "ma200": 54.8,
+  "ma200": 54.6,
   "ma200_n": 500,
-  "highs_52w": 10,
-  "lows_52w": 1,
+  "highs_52w": 9,
+  "lows_52w": 0,
   "n_52w": 502,
-  "highs_20d": 74,
-  "lows_20d": 10,
+  "highs_20d": 63,
+  "lows_20d": 6,
   "n_20d": 503,
-  "up_5d_pct": 91.1,
+  "up_5d_pct": 90.1,
   "n": 503,
   "date": "2026-12-23"
  },
  "sectors": {
   "7d": [
    {
-    "etf": "XLE",
-    "name": "Energi",
+    "etf": "XLC",
+    "name": "Kommunikation",
     "ret": 7.61,
     "vs_spx": 2.11
    },
    {
-    "etf": "XLC",
-    "name": "Kommunikation",
-    "ret": 7.19,
-    "vs_spx": 1.69
+    "etf": "XLE",
+    "name": "Energi",
+    "ret": 7.61,
+    "vs_spx": 2.11
    },
    {
     "etf": "XLK",
@@ -88,16 +88,16 @@
     "vs_spx": -2.64
    },
    {
-    "etf": "XLRE",
-    "name": "Fastigheter",
-    "ret": 2.01,
-    "vs_spx": -3.49
-   },
-   {
     "etf": "XLV",
     "name": "Hälsovård",
     "ret": 1.94,
     "vs_spx": -3.56
+   },
+   {
+    "etf": "XLRE",
+    "name": "Fastigheter",
+    "ret": 1.68,
+    "vs_spx": -3.82
    },
    {
     "etf": "XLP",
@@ -111,14 +111,14 @@
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 12.57,
-    "vs_spx": 10.89
+    "ret": 16.2,
+    "vs_spx": 14.52
    },
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": 4.06,
-    "vs_spx": 2.38
+    "ret": 4.19,
+    "vs_spx": 2.51
    },
    {
     "etf": "XLI",
@@ -192,8 +192,8 @@
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 9.46,
-    "vs_spx": 9.3
+    "ret": 8.35,
+    "vs_spx": 8.19
    },
    {
     "etf": "XLP",
@@ -216,8 +216,8 @@
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": 0.29,
-    "vs_spx": 0.13
+    "ret": -0.9,
+    "vs_spx": -1.06
    },
    {
     "etf": "XLB",
@@ -4201,29 +4201,29 @@
  },
  "vix": {
   "last": 15.68,
-  "prev": 17.0,
-  "chg_pct": -7.76,
-  "avg20": 21.91,
+  "prev": 17.35,
+  "chg_pct": -9.63,
+  "avg20": 21.36,
   "hi_52w": 35.89,
-  "lo_52w": 13.6,
+  "lo_52w": 14.2,
   "pct_rank_1y": 20.0,
   "vix3m": 19.16,
   "term_ratio": 0.818
  },
  "spx": {
   "last": 7378.44,
-  "chg_1d": 0.4,
-  "chg_5d": 7.04,
+  "chg_1d": 0.82,
+  "chg_5d": 5.8,
   "chg_1m": 1.95,
   "chg_ytd": 7.79,
   "from_52w_high": -5.63,
   "date": "2026-12-23",
-  "ma20": 7223.13,
-  "vs_ma20": 2.15,
-  "ma50": 7421.2,
-  "vs_ma50": -0.58,
-  "ma200": 7385.37,
-  "vs_ma200": -0.09,
+  "ma20": 7228.98,
+  "vs_ma20": 2.07,
+  "ma50": 7411.45,
+  "vs_ma50": -0.45,
+  "ma200": 7388.06,
+  "vs_ma200": -0.13,
   "ma50_rising": false
  },
  "universe": "S&P 500",
