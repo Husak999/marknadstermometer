@@ -1,15 +1,15 @@
 {
- "updated_utc": "2026-12-24T02:42:46Z",
- "updated_se": "2026-12-24 03:42",
+ "updated_utc": "2026-12-24T13:49:11Z",
+ "updated_se": "2026-12-24 14:49",
  "market_date": "2026-12-23",
  "score": 58,
  "regime": "neutral",
  "components": {
-  "ma50": 44.7,
-  "ma20": 48.9,
+  "ma50": 46.1,
+  "ma20": 50.1,
   "ma200": 54.6,
   "highlow": 100.0,
-  "vix": 81.6,
+  "vix": 82.7,
   "trend": 10.0
  },
  "weights": {
@@ -21,16 +21,16 @@
   "trend": 0.1
  },
  "breadth": {
-  "ma20": 48.9,
+  "ma20": 50.1,
   "ma20_n": 503,
-  "ma50": 44.7,
+  "ma50": 46.1,
   "ma50_n": 503,
   "ma200": 54.6,
   "ma200_n": 500,
-  "highs_52w": 9,
+  "highs_52w": 10,
   "lows_52w": 0,
   "n_52w": 502,
-  "highs_20d": 63,
+  "highs_20d": 66,
   "lows_20d": 6,
   "n_20d": 503,
   "up_5d_pct": 90.1,
@@ -40,16 +40,16 @@
  "sectors": {
   "7d": [
    {
-    "etf": "XLC",
-    "name": "Kommunikation",
-    "ret": 7.61,
-    "vs_spx": 2.11
-   },
-   {
     "etf": "XLE",
     "name": "Energi",
     "ret": 7.61,
     "vs_spx": 2.11
+   },
+   {
+    "etf": "XLC",
+    "name": "Kommunikation",
+    "ret": 7.19,
+    "vs_spx": 1.69
    },
    {
     "etf": "XLK",
@@ -88,16 +88,16 @@
     "vs_spx": -2.64
    },
    {
+    "etf": "XLRE",
+    "name": "Fastigheter",
+    "ret": 2.01,
+    "vs_spx": -3.49
+   },
+   {
     "etf": "XLV",
     "name": "Hälsovård",
     "ret": 1.94,
     "vs_spx": -3.56
-   },
-   {
-    "etf": "XLRE",
-    "name": "Fastigheter",
-    "ret": 1.68,
-    "vs_spx": -3.82
    },
    {
     "etf": "XLP",
@@ -111,14 +111,14 @@
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 16.2,
-    "vs_spx": 14.52
+    "ret": 12.57,
+    "vs_spx": 10.89
    },
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": 4.19,
-    "vs_spx": 2.51
+    "ret": 4.06,
+    "vs_spx": 2.38
    },
    {
     "etf": "XLI",
@@ -192,8 +192,8 @@
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 8.35,
-    "vs_spx": 8.19
+    "ret": 9.46,
+    "vs_spx": 9.3
    },
    {
     "etf": "XLP",
@@ -216,8 +216,8 @@
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": -0.9,
-    "vs_spx": -1.06
+    "ret": 0.29,
+    "vs_spx": 0.13
    },
    {
     "etf": "XLB",
@@ -4200,15 +4200,15 @@
   "updated_utc": "2026-12-24T00:31:30Z"
  },
  "vix": {
-  "last": 15.68,
-  "prev": 17.35,
-  "chg_pct": -9.63,
-  "avg20": 21.36,
+  "last": 15.47,
+  "prev": 15.68,
+  "chg_pct": -1.34,
+  "avg20": 20.79,
   "hi_52w": 35.89,
-  "lo_52w": 14.2,
-  "pct_rank_1y": 20.0,
+  "lo_52w": 14.21,
+  "pct_rank_1y": 17.0,
   "vix3m": 19.16,
-  "term_ratio": 0.818
+  "term_ratio": 0.807
  },
  "spx": {
   "last": 7378.44,
