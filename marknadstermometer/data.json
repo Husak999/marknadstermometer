@@ -1,15 +1,15 @@
 {
- "updated_utc": "2026-12-30T20:17:37Z",
- "updated_se": "2026-12-30 21:17",
- "market_date": "2026-12-30",
- "score": 51,
- "regime": "neutral",
+ "updated_utc": "2026-12-31T01:13:41Z",
+ "updated_se": "2026-12-31 02:13",
+ "market_date": "2026-12-29",
+ "score": 60,
+ "regime": "bullish",
  "components": {
-  "ma50": 41.4,
-  "ma20": 48.5,
-  "ma200": 53.8,
-  "highlow": 71.4,
-  "vix": 73.5,
+  "ma50": 50.1,
+  "ma20": 65.0,
+  "ma200": 56.6,
+  "highlow": 94.4,
+  "vix": 75.9,
   "trend": 10.0
  },
  "weights": {
@@ -21,761 +21,743 @@
   "trend": 0.1
  },
  "breadth": {
-  "ma20": 48.5,
+  "ma20": 65.0,
   "ma20_n": 503,
-  "ma50": 41.4,
+  "ma50": 50.1,
   "ma50_n": 503,
-  "ma200": 53.8,
+  "ma200": 56.6,
   "ma200_n": 500,
-  "highs_52w": 10,
-  "lows_52w": 4,
+  "highs_52w": 17,
+  "lows_52w": 1,
   "n_52w": 503,
-  "highs_20d": 17,
-  "lows_20d": 31,
+  "highs_20d": 52,
+  "lows_20d": 5,
   "n_20d": 503,
-  "up_5d_pct": 57.7,
+  "up_5d_pct": 76.3,
   "n": 503,
-  "date": "2026-12-30"
+  "date": "2026-12-29"
  },
  "sectors": {
   "7d": [
    {
     "etf": "XLE",
     "name": "Energi",
-    "ret": 1.67,
-    "vs_spx": 2.53
-   },
-   {
-    "etf": "XLV",
-    "name": "Hälsovård",
-    "ret": 0.42,
-    "vs_spx": 1.28
-   },
-   {
-    "etf": "XLF",
-    "name": "Finans",
-    "ret": -0.15,
-    "vs_spx": 0.71
-   },
-   {
-    "etf": "XLP",
-    "name": "Dagligvaror",
-    "ret": -0.19,
-    "vs_spx": 0.67
+    "ret": 2.7,
+    "vs_spx": 1.66
    },
    {
     "etf": "XLB",
     "name": "Material",
-    "ret": -0.32,
-    "vs_spx": 0.54
+    "ret": 2.23,
+    "vs_spx": 1.19
    },
    {
-    "etf": "XLRE",
-    "name": "Fastigheter",
-    "ret": -0.65,
-    "vs_spx": 0.21
+    "etf": "XLV",
+    "name": "Hälsovård",
+    "ret": 1.78,
+    "vs_spx": 0.74
    },
    {
     "etf": "XLI",
     "name": "Industri",
-    "ret": -0.66,
-    "vs_spx": 0.2
+    "ret": 1.62,
+    "vs_spx": 0.58
    },
    {
-    "etf": "XLY",
-    "name": "Sällanköpsvaror",
-    "ret": -0.82,
-    "vs_spx": 0.04
+    "etf": "XLP",
+    "name": "Dagligvaror",
+    "ret": 1.46,
+    "vs_spx": 0.42
+   },
+   {
+    "etf": "XLRE",
+    "name": "Fastigheter",
+    "ret": 1.42,
+    "vs_spx": 0.38
+   },
+   {
+    "etf": "XLF",
+    "name": "Finans",
+    "ret": 1.3,
+    "vs_spx": 0.26
    },
    {
     "etf": "XLU",
     "name": "Kraftförsörjning",
-    "ret": -0.89,
-    "vs_spx": -0.03
+    "ret": 1.16,
+    "vs_spx": 0.12
    },
    {
     "etf": "XLK",
     "name": "Teknik",
-    "ret": -1.33,
-    "vs_spx": -0.47
+    "ret": 0.95,
+    "vs_spx": -0.09
+   },
+   {
+    "etf": "XLY",
+    "name": "Sällanköpsvaror",
+    "ret": 0.29,
+    "vs_spx": -0.75
    },
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": -2.09,
-    "vs_spx": -1.23
+    "ret": -0.18,
+    "vs_spx": -1.22
    }
   ],
-  "7d_spx": -0.86,
+  "7d_spx": 1.04,
   "30d": [
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 4.5,
-    "vs_spx": 5.16
+    "ret": 7.95,
+    "vs_spx": 6.86
    },
    {
     "etf": "XLK",
     "name": "Teknik",
-    "ret": 1.69,
-    "vs_spx": 2.35
-   },
-   {
-    "etf": "XLRE",
-    "name": "Fastigheter",
-    "ret": 1.51,
-    "vs_spx": 2.17
+    "ret": 3.84,
+    "vs_spx": 2.75
    },
    {
     "etf": "XLE",
     "name": "Energi",
-    "ret": 0.55,
-    "vs_spx": 1.21
+    "ret": 2.34,
+    "vs_spx": 1.25
    },
    {
     "etf": "XLI",
     "name": "Industri",
-    "ret": 0.31,
-    "vs_spx": 0.97
+    "ret": 2.16,
+    "vs_spx": 1.07
+   },
+   {
+    "etf": "XLRE",
+    "name": "Fastigheter",
+    "ret": 1.65,
+    "vs_spx": 0.56
    },
    {
     "etf": "XLU",
     "name": "Kraftförsörjning",
-    "ret": -1.37,
-    "vs_spx": -0.71
-   },
-   {
-    "etf": "XLV",
-    "name": "Hälsovård",
-    "ret": -1.52,
-    "vs_spx": -0.86
+    "ret": -0.32,
+    "vs_spx": -1.41
    },
    {
     "etf": "XLY",
     "name": "Sällanköpsvaror",
-    "ret": -2.39,
-    "vs_spx": -1.73
+    "ret": -1.29,
+    "vs_spx": -2.38
+   },
+   {
+    "etf": "XLV",
+    "name": "Hälsovård",
+    "ret": -1.35,
+    "vs_spx": -2.44
    },
    {
     "etf": "XLF",
     "name": "Finans",
-    "ret": -2.52,
-    "vs_spx": -1.86
+    "ret": -2.08,
+    "vs_spx": -3.17
    },
    {
     "etf": "XLP",
     "name": "Dagligvaror",
-    "ret": -3.3,
-    "vs_spx": -2.64
+    "ret": -3.71,
+    "vs_spx": -4.8
    },
    {
     "etf": "XLB",
     "name": "Material",
-    "ret": -5.18,
-    "vs_spx": -4.52
+    "ret": -4.16,
+    "vs_spx": -5.25
    }
   ],
-  "30d_spx": -0.66,
+  "30d_spx": 1.09,
   "6m": [
    {
     "etf": "XLE",
     "name": "Energi",
-    "ret": 18.47,
-    "vs_spx": 20.84
+    "ret": 18.83,
+    "vs_spx": 20.24
    },
    {
     "etf": "XLV",
     "name": "Hälsovård",
-    "ret": 13.15,
-    "vs_spx": 15.52
-   },
-   {
-    "etf": "XLP",
-    "name": "Dagligvaror",
-    "ret": 5.88,
-    "vs_spx": 8.25
+    "ret": 14.53,
+    "vs_spx": 15.94
    },
    {
     "etf": "XLC",
     "name": "Kommunikation",
-    "ret": 4.05,
-    "vs_spx": 6.42
+    "ret": 8.3,
+    "vs_spx": 9.71
+   },
+   {
+    "etf": "XLP",
+    "name": "Dagligvaror",
+    "ret": 7.43,
+    "vs_spx": 8.84
    },
    {
     "etf": "XLF",
     "name": "Finans",
-    "ret": 1.2,
-    "vs_spx": 3.57
+    "ret": 4.4,
+    "vs_spx": 5.81
    },
    {
     "etf": "XLRE",
     "name": "Fastigheter",
-    "ret": 0.38,
-    "vs_spx": 2.75
+    "ret": 1.91,
+    "vs_spx": 3.32
    },
    {
     "etf": "XLY",
     "name": "Sällanköpsvaror",
-    "ret": -0.57,
-    "vs_spx": 1.8
+    "ret": 0.97,
+    "vs_spx": 2.38
    },
    {
     "etf": "XLB",
     "name": "Material",
-    "ret": -3.66,
-    "vs_spx": -1.29
+    "ret": -1.67,
+    "vs_spx": -0.26
    },
    {
     "etf": "XLU",
     "name": "Kraftförsörjning",
-    "ret": -4.03,
-    "vs_spx": -1.66
+    "ret": -3.86,
+    "vs_spx": -2.45
    },
    {
     "etf": "XLI",
     "name": "Industri",
-    "ret": -8.67,
-    "vs_spx": -6.3
+    "ret": -8.69,
+    "vs_spx": -7.28
    },
    {
     "etf": "XLK",
     "name": "Teknik",
-    "ret": -11.33,
-    "vs_spx": -8.96
+    "ret": -12.71,
+    "vs_spx": -11.3
    }
   ],
-  "6m_spx": -2.37
+  "6m_spx": -1.41
  },
  "themes": {
   "periods": {
    "7d": [
     {
-     "id": "Oilfield Services/Equipment",
-     "name": "Oilfield Services/Equipment",
-     "ret": 3.58,
-     "vs_spx": 2.61,
-     "n": 9,
-     "up_pct": 78,
+     "id": "Marine Transportation",
+     "name": "Marine Transportation",
+     "ret": 4.16,
+     "vs_spx": 3.12,
+     "n": 35,
+     "up_pct": 86,
+     "top10": true
+    },
+    {
+     "id": "Water Sewer Pipeline Comm & Power Line Construction",
+     "name": "Infrastructure Construction",
+     "ret": 3.11,
+     "vs_spx": 2.07,
+     "n": 5,
+     "up_pct": 60,
+     "top10": true
+    },
+    {
+     "id": "Computer Communications Equipment",
+     "name": "Computer Communications Equipment",
+     "ret": 3.08,
+     "vs_spx": 2.04,
+     "n": 6,
+     "up_pct": 83,
      "top10": true
     },
     {
      "id": "Railroads",
      "name": "Railroads",
-     "ret": 3.58,
-     "vs_spx": 2.61,
+     "ret": 3.04,
+     "vs_spx": 2.0,
      "n": 7,
+     "up_pct": 100,
+     "top10": true
+    },
+    {
+     "id": "Oilfield Services/Equipment",
+     "name": "Oilfield Services/Equipment",
+     "ret": 3.0,
+     "vs_spx": 1.97,
+     "n": 9,
      "up_pct": 100,
      "top10": true
     },
     {
      "id": "Containers/Packaging",
      "name": "Containers/Packaging",
-     "ret": 3.38,
-     "vs_spx": 2.41,
+     "ret": 2.87,
+     "vs_spx": 1.83,
      "n": 12,
-     "up_pct": 100,
-     "top10": true
+     "up_pct": 92,
+     "top10": false
     },
     {
-     "id": "Environmental Services",
-     "name": "Environmental Services",
-     "ret": 3.18,
-     "vs_spx": 2.21,
-     "n": 6,
-     "up_pct": 100,
-     "top10": true
+     "id": "Integrated oil Companies",
+     "name": "Integrated Oil",
+     "ret": 2.63,
+     "vs_spx": 1.59,
+     "n": 15,
+     "up_pct": 93,
+     "top10": false
     },
     {
      "id": "Meat/Poultry/Fish",
      "name": "Meat/Poultry/Fish",
-     "ret": 2.99,
-     "vs_spx": 2.02,
+     "ret": 2.55,
+     "vs_spx": 1.52,
      "n": 5,
-     "up_pct": 100,
-     "top10": true
-    },
-    {
-     "id": "Coal Mining",
-     "name": "Coal Mining",
-     "ret": 2.87,
-     "vs_spx": 1.9,
-     "n": 7,
      "up_pct": 100,
      "top10": false
     },
     {
-     "id": "Marine Transportation",
-     "name": "Marine Transportation",
-     "ret": 2.65,
-     "vs_spx": 1.68,
-     "n": 35,
+     "id": "Oil and Gas Field Machinery",
+     "name": "Oil and Gas Field Machinery",
+     "ret": 2.5,
+     "vs_spx": 1.46,
+     "n": 9,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Hospital/Nursing Management",
+     "name": "Hospital/Nursing Management",
+     "ret": 2.4,
+     "vs_spx": 1.36,
+     "n": 13,
+     "up_pct": 85,
+     "top10": false
+    },
+    {
+     "id": "Environmental Services",
+     "name": "Environmental Services",
+     "ret": 2.39,
+     "vs_spx": 1.35,
+     "n": 6,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Office Equipment/Supplies/Services",
+     "name": "Office Equipment/Supplies/Services",
+     "ret": 2.37,
+     "vs_spx": 1.33,
+     "n": 7,
+     "up_pct": 86,
+     "top10": false
+    },
+    {
+     "id": "Trucking Freight/Courier Services",
+     "name": "Trucking Freight/Courier Services",
+     "ret": 2.19,
+     "vs_spx": 1.15,
+     "n": 11,
      "up_pct": 91,
      "top10": false
     },
     {
      "id": "Steel/Iron Ore",
      "name": "Steel/Iron Ore",
-     "ret": 2.62,
-     "vs_spx": 1.65,
+     "ret": 2.18,
+     "vs_spx": 1.14,
      "n": 12,
      "up_pct": 92,
      "top10": false
     },
     {
-     "id": "Accident &Health Insurance",
-     "name": "Accident & Health Insurance",
-     "ret": 2.62,
-     "vs_spx": 1.65,
-     "n": 5,
-     "up_pct": 80,
-     "top10": false
-    },
-    {
      "id": "Packaged Foods",
      "name": "Packaged Foods",
-     "ret": 2.57,
-     "vs_spx": 1.6,
+     "ret": 2.18,
+     "vs_spx": 1.14,
      "n": 19,
-     "up_pct": 89,
-     "top10": false
-    },
-    {
-     "id": "Food Chains",
-     "name": "Food Chains",
-     "ret": 2.54,
-     "vs_spx": 1.57,
-     "n": 8,
-     "up_pct": 75,
-     "top10": false
-    },
-    {
-     "id": "Trucking Freight/Courier Services",
-     "name": "Trucking Freight/Courier Services",
-     "ret": 2.52,
-     "vs_spx": 1.55,
-     "n": 11,
-     "up_pct": 100,
-     "top10": false
-    },
-    {
-     "id": "Misc Health and Biotechnology Services",
-     "name": "Misc Health and Biotechnology Services",
-     "ret": 2.38,
-     "vs_spx": 1.41,
-     "n": 5,
-     "up_pct": 60,
-     "top10": false
-    },
-    {
-     "id": "Real Estate Investment Trusts",
-     "name": "REITs",
-     "ret": 2.35,
-     "vs_spx": 1.38,
-     "n": 113,
-     "up_pct": 88,
-     "top10": false
-    },
-    {
-     "id": "Medicinal Chemicals and Botanical Products",
-     "name": "Medicinal Chemicals",
-     "ret": 2.32,
-     "vs_spx": 1.35,
-     "n": 5,
-     "up_pct": 60,
-     "top10": false
-    },
-    {
-     "id": "Oil & Gas Production",
-     "name": "Oil & Gas E&P",
-     "ret": 2.31,
-     "vs_spx": 1.34,
-     "n": 60,
-     "up_pct": 97,
-     "top10": false
-    },
-    {
-     "id": "Property-Casualty Insurers",
-     "name": "Property-Casualty Insurers",
-     "ret": 2.26,
-     "vs_spx": 1.29,
-     "n": 49,
-     "up_pct": 88,
-     "top10": false
-    },
-    {
-     "id": "Broadcasting",
-     "name": "Broadcasting",
-     "ret": 2.19,
-     "vs_spx": 1.22,
-     "n": 10,
-     "up_pct": 90,
-     "top10": false
-    },
-    {
-     "id": "Integrated oil Companies",
-     "name": "Integrated Oil",
-     "ret": 2.16,
-     "vs_spx": 1.19,
-     "n": 15,
-     "up_pct": 100,
-     "top10": false
-    },
-    {
-     "id": "Homebuilding",
-     "name": "Homebuilding",
-     "ret": 2.14,
-     "vs_spx": 1.17,
-     "n": 17,
-     "up_pct": 88,
-     "top10": false
-    },
-    {
-     "id": "Specialty Insurers",
-     "name": "Specialty Insurers",
-     "ret": 2.14,
-     "vs_spx": 1.17,
-     "n": 20,
-     "up_pct": 75,
-     "top10": false
-    },
-    {
-     "id": "Power Generation",
-     "name": "Power Generation",
-     "ret": 2.14,
-     "vs_spx": 1.17,
-     "n": 17,
-     "up_pct": 88,
-     "top10": false
-    },
-    {
-     "id": "Natural Gas Distribution",
-     "name": "Natural Gas Distribution",
-     "ret": 1.94,
-     "vs_spx": 0.97,
-     "n": 24,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Department/Specialty Retail Stores",
-     "name": "Department/Specialty Retail Stores",
-     "ret": 1.87,
-     "vs_spx": 0.9,
-     "n": 13,
-     "up_pct": 62,
-     "top10": false
-    },
-    {
-     "id": "Real Estate",
-     "name": "Real Estate",
-     "ret": 1.84,
-     "vs_spx": 0.87,
-     "n": 25,
-     "up_pct": 76,
+     "up_pct": 95,
      "top10": false
     },
     {
      "id": "Garments and Clothing",
      "name": "Garments and Clothing",
-     "ret": 1.82,
-     "vs_spx": 0.85,
+     "ret": 2.01,
+     "vs_spx": 0.97,
      "n": 5,
-     "up_pct": 100,
+     "up_pct": 80,
      "top10": false
     },
     {
-     "id": "Life Insurance",
-     "name": "Life Insurance",
-     "ret": 1.82,
-     "vs_spx": 0.85,
-     "n": 21,
-     "up_pct": 81,
-     "top10": false
-    },
-    {
-     "id": "Services-Misc. Amusement & Recreation",
-     "name": "Leisure & Recreation",
-     "ret": 1.79,
-     "vs_spx": 0.82,
-     "n": 23,
-     "up_pct": 74,
-     "top10": false
-    },
-    {
-     "id": "Oil/Gas Transmission",
-     "name": "Oil/Gas Transmission",
-     "ret": 1.79,
-     "vs_spx": 0.82,
-     "n": 12,
-     "up_pct": 75,
-     "top10": false
-    },
-    {
-     "id": "Building operators",
-     "name": "Building Operators",
-     "ret": 1.71,
-     "vs_spx": 0.74,
-     "n": 5,
-     "up_pct": 100,
-     "top10": false
-    },
-    {
-     "id": "Air Freight/Delivery Services",
-     "name": "Air Freight/Delivery Services",
-     "ret": 1.71,
-     "vs_spx": 0.74,
-     "n": 14,
-     "up_pct": 79,
-     "top10": false
-    },
-    {
-     "id": "Hospital/Nursing Management",
-     "name": "Hospital/Nursing Management",
-     "ret": 1.68,
-     "vs_spx": 0.71,
-     "n": 13,
-     "up_pct": 69,
-     "top10": false
-    },
-    {
-     "id": "Building Materials",
-     "name": "Building Materials",
-     "ret": 1.68,
-     "vs_spx": 0.71,
-     "n": 6,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Forest Products",
-     "name": "Forest Products",
-     "ret": 1.61,
-     "vs_spx": 0.64,
-     "n": 5,
-     "up_pct": 100,
-     "top10": false
-    },
-    {
-     "id": "Water Supply",
-     "name": "Water Supply",
-     "ret": 1.6,
-     "vs_spx": 0.63,
-     "n": 8,
-     "up_pct": 88,
-     "top10": false
-    },
-    {
-     "id": "Savings Institutions",
-     "name": "Savings Institutions",
-     "ret": 1.57,
-     "vs_spx": 0.6,
-     "n": 7,
-     "up_pct": 100,
-     "top10": false
-    },
-    {
-     "id": "Diversified Commercial Services",
-     "name": "Diversified Commercial Services",
-     "ret": 1.52,
-     "vs_spx": 0.55,
-     "n": 21,
-     "up_pct": 76,
-     "top10": false
-    },
-    {
-     "id": "Oil and Gas Field Machinery",
-     "name": "Oil and Gas Field Machinery",
-     "ret": 1.5,
-     "vs_spx": 0.53,
-     "n": 9,
-     "up_pct": 78,
-     "top10": false
-    },
-    {
-     "id": "RETAIL: Building Materials",
-     "name": "Retail: Building Materials",
-     "ret": 1.5,
-     "vs_spx": 0.53,
-     "n": 9,
-     "up_pct": 78,
-     "top10": false
-    },
-    {
-     "id": "Restaurants",
-     "name": "Restaurants",
-     "ret": 1.49,
-     "vs_spx": 0.52,
-     "n": 22,
+     "id": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
+     "name": "Nonmetallic Mining",
+     "ret": 1.93,
+     "vs_spx": 0.89,
+     "n": 11,
      "up_pct": 73,
      "top10": false
     },
     {
-     "id": "Fluid Controls",
-     "name": "Fluid Controls",
-     "ret": 1.43,
-     "vs_spx": 0.46,
-     "n": 6,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Auto Parts:O.E.M.",
-     "name": "Auto Parts",
-     "ret": 1.42,
-     "vs_spx": 0.45,
-     "n": 19,
-     "up_pct": 89,
-     "top10": false
-    },
-    {
-     "id": "Consumer Electronics/Appliances",
-     "name": "Consumer Electronics/Appliances",
-     "ret": 1.33,
-     "vs_spx": 0.36,
-     "n": 11,
-     "up_pct": 64,
-     "top10": false
-    },
-    {
-     "id": "Finance/Investors Services",
-     "name": "Finance/Investors Services",
-     "ret": 1.29,
-     "vs_spx": 0.32,
-     "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Finance: Consumer Services",
-     "name": "Consumer Finance",
-     "ret": 1.28,
-     "vs_spx": 0.31,
-     "n": 54,
-     "up_pct": 69,
-     "top10": false
-    },
-    {
-     "id": "Major Banks",
-     "name": "Major Banks",
-     "ret": 1.25,
-     "vs_spx": 0.28,
-     "n": 130,
-     "up_pct": 93,
+     "id": "Accident &Health Insurance",
+     "name": "Accident & Health Insurance",
+     "ret": 1.93,
+     "vs_spx": 0.89,
+     "n": 5,
+     "up_pct": 80,
      "top10": false
     },
     {
      "id": "Hotels/Resorts",
      "name": "Hotels/Resorts",
-     "ret": 1.24,
-     "vs_spx": 0.27,
+     "ret": 1.89,
+     "vs_spx": 0.85,
      "n": 26,
      "up_pct": 81,
      "top10": false
     },
     {
-     "id": "Metal Fabrications",
-     "name": "Metal Fabrications",
-     "ret": 1.23,
-     "vs_spx": 0.26,
-     "n": 24,
-     "up_pct": 67,
+     "id": "Life Insurance",
+     "name": "Life Insurance",
+     "ret": 1.86,
+     "vs_spx": 0.82,
+     "n": 21,
+     "up_pct": 81,
      "top10": false
     },
     {
-     "id": "Water Sewer Pipeline Comm & Power Line Construction",
-     "name": "Infrastructure Construction",
-     "ret": 1.18,
-     "vs_spx": 0.21,
-     "n": 5,
-     "up_pct": 60,
+     "id": "Oil & Gas Production",
+     "name": "Oil & Gas E&P",
+     "ret": 1.76,
+     "vs_spx": 0.72,
+     "n": 60,
+     "up_pct": 80,
      "top10": false
     },
     {
-     "id": "Retail-Auto Dealers and Gas Stations",
-     "name": "Auto Dealers",
-     "ret": 1.1,
-     "vs_spx": 0.13,
-     "n": 13,
-     "up_pct": 77,
-     "top10": false
-    },
-    {
-     "id": "Transportation Services",
-     "name": "Transportation Services",
-     "ret": 1.09,
-     "vs_spx": 0.11,
-     "n": 11,
-     "up_pct": 73,
-     "top10": false
-    },
-    {
-     "id": "Commercial Banks",
-     "name": "Commercial Banks",
-     "ret": 1.08,
-     "vs_spx": 0.11,
-     "n": 27,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Food Distributors",
-     "name": "Food Distributors",
-     "ret": 1.07,
-     "vs_spx": 0.1,
-     "n": 6,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Recreational Games/Products/Toys",
-     "name": "Recreational Games/Products/Toys",
-     "ret": 1.05,
-     "vs_spx": 0.08,
-     "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Apparel",
-     "name": "Apparel",
-     "ret": 1.03,
-     "vs_spx": 0.06,
-     "n": 12,
-     "up_pct": 58,
-     "top10": false
-    },
-    {
-     "id": "Business Services",
-     "name": "Business Services",
-     "ret": 0.99,
-     "vs_spx": 0.02,
-     "n": 47,
-     "up_pct": 64,
-     "top10": false
-    },
-    {
-     "id": "Electric Utilities: Central",
-     "name": "Electric Utilities",
-     "ret": 0.95,
-     "vs_spx": -0.02,
-     "n": 54,
-     "up_pct": 65,
-     "top10": false
-    },
-    {
-     "id": "Finance Companies",
-     "name": "Finance Companies",
-     "ret": 0.92,
-     "vs_spx": -0.05,
+     "id": "Clothing/Shoe/Accessory Stores",
+     "name": "Clothing/Shoe/Accessory Stores",
+     "ret": 1.68,
+     "vs_spx": 0.64,
      "n": 9,
      "up_pct": 78,
      "top10": false
     },
     {
-     "id": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
-     "name": "Medical Devices: Electromedical",
-     "ret": 0.83,
-     "vs_spx": -0.15,
+     "id": "Natural Gas Distribution",
+     "name": "Natural Gas Distribution",
+     "ret": 1.62,
+     "vs_spx": 0.58,
+     "n": 24,
+     "up_pct": 96,
+     "top10": false
+    },
+    {
+     "id": "Diversified Commercial Services",
+     "name": "Diversified Commercial Services",
+     "ret": 1.57,
+     "vs_spx": 0.53,
+     "n": 21,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
+     "id": "RETAIL: Building Materials",
+     "name": "Retail: Building Materials",
+     "ret": 1.55,
+     "vs_spx": 0.51,
+     "n": 9,
+     "up_pct": 89,
+     "top10": false
+    },
+    {
+     "id": "Auto Parts:O.E.M.",
+     "name": "Auto Parts",
+     "ret": 1.55,
+     "vs_spx": 0.51,
+     "n": 19,
+     "up_pct": 95,
+     "top10": false
+    },
+    {
+     "id": "Restaurants",
+     "name": "Restaurants",
+     "ret": 1.54,
+     "vs_spx": 0.5,
+     "n": 22,
+     "up_pct": 82,
+     "top10": false
+    },
+    {
+     "id": "Specialty Insurers",
+     "name": "Specialty Insurers",
+     "ret": 1.5,
+     "vs_spx": 0.46,
+     "n": 20,
+     "up_pct": 80,
+     "top10": false
+    },
+    {
+     "id": "Property-Casualty Insurers",
+     "name": "Property-Casualty Insurers",
+     "ret": 1.5,
+     "vs_spx": 0.46,
+     "n": 49,
+     "up_pct": 88,
+     "top10": false
+    },
+    {
+     "id": "Building operators",
+     "name": "Building Operators",
+     "ret": 1.4,
+     "vs_spx": 0.36,
+     "n": 5,
+     "up_pct": 80,
+     "top10": false
+    },
+    {
+     "id": "Power Generation",
+     "name": "Power Generation",
+     "ret": 1.35,
+     "vs_spx": 0.32,
+     "n": 17,
+     "up_pct": 94,
+     "top10": false
+    },
+    {
+     "id": "Real Estate Investment Trusts",
+     "name": "REITs",
+     "ret": 1.31,
+     "vs_spx": 0.27,
+     "n": 113,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Apparel",
+     "name": "Apparel",
+     "ret": 1.26,
+     "vs_spx": 0.22,
+     "n": 12,
+     "up_pct": 58,
+     "top10": false
+    },
+    {
+     "id": "Engineering & Construction",
+     "name": "Engineering & Construction",
+     "ret": 1.24,
+     "vs_spx": 0.2,
+     "n": 8,
+     "up_pct": 62,
+     "top10": false
+    },
+    {
+     "id": "Retail-Auto Dealers and Gas Stations",
+     "name": "Auto Dealers",
+     "ret": 1.18,
+     "vs_spx": 0.14,
+     "n": 13,
+     "up_pct": 77,
+     "top10": false
+    },
+    {
+     "id": "Medicinal Chemicals and Botanical Products",
+     "name": "Medicinal Chemicals",
+     "ret": 1.17,
+     "vs_spx": 0.13,
+     "n": 5,
+     "up_pct": 80,
+     "top10": false
+    },
+    {
+     "id": "Air Freight/Delivery Services",
+     "name": "Air Freight/Delivery Services",
+     "ret": 1.15,
+     "vs_spx": 0.11,
+     "n": 14,
+     "up_pct": 86,
+     "top10": false
+    },
+    {
+     "id": "Advertising",
+     "name": "Advertising",
+     "ret": 1.15,
+     "vs_spx": 0.11,
+     "n": 5,
+     "up_pct": 60,
+     "top10": false
+    },
+    {
+     "id": "Oil/Gas Transmission",
+     "name": "Oil/Gas Transmission",
+     "ret": 1.14,
+     "vs_spx": 0.1,
+     "n": 12,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Broadcasting",
+     "name": "Broadcasting",
+     "ret": 1.09,
+     "vs_spx": 0.05,
+     "n": 10,
+     "up_pct": 90,
+     "top10": false
+    },
+    {
+     "id": "Consumer Electronics/Appliances",
+     "name": "Consumer Electronics/Appliances",
+     "ret": 1.08,
+     "vs_spx": 0.04,
+     "n": 11,
+     "up_pct": 55,
+     "top10": false
+    },
+    {
+     "id": "Computer Manufacturing",
+     "name": "Computer Manufacturing",
+     "ret": 1.07,
+     "vs_spx": 0.03,
+     "n": 6,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Misc Health and Biotechnology Services",
+     "name": "Misc Health and Biotechnology Services",
+     "ret": 1.02,
+     "vs_spx": -0.02,
+     "n": 5,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Coal Mining",
+     "name": "Coal Mining",
+     "ret": 0.99,
+     "vs_spx": -0.05,
+     "n": 7,
+     "up_pct": 86,
+     "top10": false
+    },
+    {
+     "id": "Radio And Television Broadcasting And Communications Equipment",
+     "name": "Communications Equipment",
+     "ret": 0.98,
+     "vs_spx": -0.06,
+     "n": 7,
+     "up_pct": 71,
+     "top10": false
+    },
+    {
+     "id": "Major Banks",
+     "name": "Major Banks",
+     "ret": 0.97,
+     "vs_spx": -0.07,
+     "n": 130,
+     "up_pct": 91,
+     "top10": false
+    },
+    {
+     "id": "Savings Institutions",
+     "name": "Savings Institutions",
+     "ret": 0.94,
+     "vs_spx": -0.1,
+     "n": 7,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Services-Misc. Amusement & Recreation",
+     "name": "Leisure & Recreation",
+     "ret": 0.91,
+     "vs_spx": -0.13,
+     "n": 23,
+     "up_pct": 74,
+     "top10": false
+    },
+    {
+     "id": "Food Distributors",
+     "name": "Food Distributors",
+     "ret": 0.87,
+     "vs_spx": -0.17,
+     "n": 6,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Metal Fabrications",
+     "name": "Metal Fabrications",
+     "ret": 0.84,
+     "vs_spx": -0.2,
+     "n": 24,
+     "up_pct": 79,
+     "top10": false
+    },
+    {
+     "id": "Forest Products",
+     "name": "Forest Products",
+     "ret": 0.82,
+     "vs_spx": -0.22,
+     "n": 5,
+     "up_pct": 80,
+     "top10": false
+    },
+    {
+     "id": "Department/Specialty Retail Stores",
+     "name": "Department/Specialty Retail Stores",
+     "ret": 0.82,
+     "vs_spx": -0.22,
+     "n": 13,
+     "up_pct": 54,
+     "top10": false
+    },
+    {
+     "id": "Industrial Machinery/Components",
+     "name": "Industrial Machinery",
+     "ret": 0.82,
+     "vs_spx": -0.22,
+     "n": 100,
+     "up_pct": 66,
+     "top10": false
+    },
+    {
+     "id": "Industrial Specialties",
+     "name": "Industrial Specialties",
+     "ret": 0.8,
+     "vs_spx": -0.24,
+     "n": 19,
+     "up_pct": 68,
+     "top10": false
+    },
+    {
+     "id": "Fluid Controls",
+     "name": "Fluid Controls",
+     "ret": 0.76,
+     "vs_spx": -0.27,
+     "n": 6,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Finance/Investors Services",
+     "name": "Finance/Investors Services",
+     "ret": 0.73,
+     "vs_spx": -0.31,
+     "n": 6,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Recreational Games/Products/Toys",
+     "name": "Recreational Games/Products/Toys",
+     "ret": 0.73,
+     "vs_spx": -0.31,
      "n": 6,
      "up_pct": 67,
      "top10": false
@@ -783,397 +765,415 @@
     {
      "id": "Investment Managers",
      "name": "Investment Managers",
-     "ret": 0.76,
-     "vs_spx": -0.21,
+     "ret": 0.71,
+     "vs_spx": -0.33,
      "n": 44,
-     "up_pct": 68,
-     "top10": false
-    },
-    {
-     "id": "Office Equipment/Supplies/Services",
-     "name": "Office Equipment/Supplies/Services",
-     "ret": 0.75,
-     "vs_spx": -0.23,
-     "n": 7,
-     "up_pct": 86,
-     "top10": false
-    },
-    {
-     "id": "Medical/Dental Instruments",
-     "name": "Medical/Dental Instruments",
-     "ret": 0.67,
-     "vs_spx": -0.3,
-     "n": 41,
-     "up_pct": 71,
-     "top10": false
-    },
-    {
-     "id": "Shoe Manufacturing",
-     "name": "Shoe Manufacturing",
-     "ret": 0.63,
-     "vs_spx": -0.34,
-     "n": 7,
-     "up_pct": 57,
-     "top10": false
-    },
-    {
-     "id": "Industrial Specialties",
-     "name": "Industrial Specialties",
-     "ret": 0.63,
-     "vs_spx": -0.34,
-     "n": 19,
-     "up_pct": 63,
+     "up_pct": 73,
      "top10": false
     },
     {
      "id": "Professional Services",
      "name": "Professional Services",
-     "ret": 0.56,
-     "vs_spx": -0.41,
+     "ret": 0.7,
+     "vs_spx": -0.34,
      "n": 13,
      "up_pct": 54,
      "top10": false
     },
     {
-     "id": "Computer Manufacturing",
-     "name": "Computer Manufacturing",
-     "ret": 0.53,
-     "vs_spx": -0.44,
-     "n": 6,
-     "up_pct": 83,
+     "id": "Electric Utilities: Central",
+     "name": "Electric Utilities",
+     "ret": 0.67,
+     "vs_spx": -0.37,
+     "n": 54,
+     "up_pct": 59,
      "top10": false
     },
     {
-     "id": "Biotechnology: Commercial Physical & Biological Resarch",
-     "name": "Biotech: Contract Research",
-     "ret": 0.53,
+     "id": "Transportation Services",
+     "name": "Transportation Services",
+     "ret": 0.6,
      "vs_spx": -0.44,
-     "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
-     "name": "Nonmetallic Mining",
-     "ret": 0.43,
-     "vs_spx": -0.54,
      "n": 11,
-     "up_pct": 64,
+     "up_pct": 73,
      "top10": false
     },
     {
-     "id": "Computer Communications Equipment",
-     "name": "Computer Communications Equipment",
-     "ret": 0.43,
-     "vs_spx": -0.54,
-     "n": 6,
-     "up_pct": 67,
+     "id": "Commercial Banks",
+     "name": "Commercial Banks",
+     "ret": 0.6,
+     "vs_spx": -0.44,
+     "n": 27,
+     "up_pct": 78,
      "top10": false
     },
     {
-     "id": "Beverages (Production/Distribution)",
-     "name": "Beverages",
-     "ret": 0.43,
-     "vs_spx": -0.54,
-     "n": 18,
-     "up_pct": 61,
+     "id": "Homebuilding",
+     "name": "Homebuilding",
+     "ret": 0.57,
+     "vs_spx": -0.47,
+     "n": 17,
+     "up_pct": 76,
      "top10": false
     },
     {
-     "id": "Major Chemicals",
-     "name": "Major Chemicals",
-     "ret": 0.35,
-     "vs_spx": -0.62,
-     "n": 33,
+     "id": "Real Estate",
+     "name": "Real Estate",
+     "ret": 0.57,
+     "vs_spx": -0.47,
+     "n": 25,
+     "up_pct": 68,
+     "top10": false
+    },
+    {
+     "id": "Package Goods/Cosmetics",
+     "name": "Package Goods/Cosmetics",
+     "ret": 0.55,
+     "vs_spx": -0.49,
+     "n": 11,
      "up_pct": 55,
-     "top10": false
-    },
-    {
-     "id": "Catalog/Specialty Distribution",
-     "name": "Catalog/Specialty Distribution",
-     "ret": 0.3,
-     "vs_spx": -0.67,
-     "n": 12,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Industrial Machinery/Components",
-     "name": "Industrial Machinery",
-     "ret": 0.29,
-     "vs_spx": -0.68,
-     "n": 100,
-     "up_pct": 54,
-     "top10": false
-    },
-    {
-     "id": "Aerospace",
-     "name": "Aerospace",
-     "ret": 0.28,
-     "vs_spx": -0.69,
-     "n": 16,
-     "up_pct": 56,
-     "top10": false
-    },
-    {
-     "id": "Investment Bankers/Brokers/Service",
-     "name": "Brokers & Investment Banks",
-     "ret": 0.26,
-     "vs_spx": -0.71,
-     "n": 45,
-     "up_pct": 56,
-     "top10": false
-    },
-    {
-     "id": "Auto Manufacturing",
-     "name": "Auto Manufacturing",
-     "ret": 0.26,
-     "vs_spx": -0.71,
-     "n": 12,
-     "up_pct": 58,
      "top10": false
     },
     {
      "id": "Computer Software: Prepackaged Software",
      "name": "Software",
-     "ret": 0.25,
-     "vs_spx": -0.72,
+     "ret": 0.49,
+     "vs_spx": -0.55,
      "n": 120,
-     "up_pct": 57,
+     "up_pct": 63,
      "top10": false
     },
     {
-     "id": "Clothing/Shoe/Accessory Stores",
-     "name": "Clothing/Shoe/Accessory Stores",
-     "ret": 0.24,
-     "vs_spx": -0.73,
-     "n": 9,
+     "id": "Biotechnology: Commercial Physical & Biological Resarch",
+     "name": "Biotech: Contract Research",
+     "ret": 0.47,
+     "vs_spx": -0.57,
+     "n": 6,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Laboratory Analytical Instruments",
+     "name": "Lab Instruments",
+     "ret": 0.46,
+     "vs_spx": -0.58,
+     "n": 11,
+     "up_pct": 55,
+     "top10": false
+    },
+    {
+     "id": "Medical Specialities",
+     "name": "Medical Specialities",
+     "ret": 0.42,
+     "vs_spx": -0.62,
+     "n": 28,
+     "up_pct": 54,
+     "top10": false
+    },
+    {
+     "id": "Building Materials",
+     "name": "Building Materials",
+     "ret": 0.38,
+     "vs_spx": -0.66,
+     "n": 6,
      "up_pct": 67,
      "top10": false
     },
     {
      "id": "Other Consumer Services",
      "name": "Other Consumer Services",
-     "ret": 0.22,
-     "vs_spx": -0.75,
+     "ret": 0.35,
+     "vs_spx": -0.69,
      "n": 22,
-     "up_pct": 50,
+     "up_pct": 55,
      "top10": false
     },
     {
-     "id": "Advertising",
-     "name": "Advertising",
-     "ret": 0.15,
-     "vs_spx": -0.82,
-     "n": 5,
-     "up_pct": 60,
-     "top10": false
-    },
-    {
-     "id": "Precious Metals",
-     "name": "Precious Metals (guld/silver)",
-     "ret": 0.11,
-     "vs_spx": -0.86,
-     "n": 36,
-     "up_pct": 50,
+     "id": "Major Chemicals",
+     "name": "Major Chemicals",
+     "ret": 0.33,
+     "vs_spx": -0.71,
+     "n": 33,
+     "up_pct": 58,
      "top10": false
     },
     {
      "id": "Farming/Seeds/Milling",
      "name": "Farming/Seeds/Milling",
-     "ret": 0.05,
-     "vs_spx": -0.92,
+     "ret": 0.29,
+     "vs_spx": -0.75,
      "n": 8,
-     "up_pct": 50,
+     "up_pct": 62,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
+     "name": "Biotech: Biologics",
+     "ret": 0.27,
+     "vs_spx": -0.77,
+     "n": 41,
+     "up_pct": 54,
+     "top10": false
+    },
+    {
+     "id": "Investment Bankers/Brokers/Service",
+     "name": "Brokers & Investment Banks",
+     "ret": 0.22,
+     "vs_spx": -0.82,
+     "n": 44,
+     "up_pct": 57,
+     "top10": false
+    },
+    {
+     "id": "Business Services",
+     "name": "Business Services",
+     "ret": 0.21,
+     "vs_spx": -0.83,
+     "n": 47,
+     "up_pct": 51,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
+     "name": "Medical Devices: Electromedical",
+     "ret": 0.21,
+     "vs_spx": -0.83,
+     "n": 6,
+     "up_pct": 67,
      "top10": false
     },
     {
      "id": "Cable & Other Pay Television Services",
      "name": "Cable & Pay TV",
-     "ret": 0.0,
-     "vs_spx": -0.97,
+     "ret": 0.21,
+     "vs_spx": -0.83,
      "n": 11,
-     "up_pct": 45,
+     "up_pct": 55,
      "top10": false
     },
     {
-     "id": "Computer Software: Programming Data Processing",
-     "name": "Software: Data & Cloud",
-     "ret": -0.06,
-     "vs_spx": -1.03,
-     "n": 28,
-     "up_pct": 39,
+     "id": "Electrical Products",
+     "name": "Electrical Products",
+     "ret": 0.19,
+     "vs_spx": -0.85,
+     "n": 21,
+     "up_pct": 57,
      "top10": false
     },
     {
-     "id": "Metal Mining",
-     "name": "Metal Mining",
-     "ret": -0.15,
-     "vs_spx": -1.12,
-     "n": 12,
-     "up_pct": 33,
+     "id": "Electronic Components",
+     "name": "Electronic Components",
+     "ret": 0.18,
+     "vs_spx": -0.85,
+     "n": 15,
+     "up_pct": 60,
      "top10": false
     },
     {
-     "id": "Ophthalmic Goods",
-     "name": "Ophthalmic Goods",
-     "ret": -0.42,
-     "vs_spx": -1.39,
-     "n": 6,
-     "up_pct": 50,
+     "id": "Beverages (Production/Distribution)",
+     "name": "Beverages",
+     "ret": 0.11,
+     "vs_spx": -0.93,
+     "n": 18,
+     "up_pct": 56,
      "top10": false
     },
     {
-     "id": "Radio And Television Broadcasting And Communications Equipment",
-     "name": "Communications Equipment",
-     "ret": -0.45,
-     "vs_spx": -1.42,
-     "n": 7,
-     "up_pct": 43,
+     "id": "Finance: Consumer Services",
+     "name": "Consumer Finance",
+     "ret": 0.1,
+     "vs_spx": -0.94,
+     "n": 54,
+     "up_pct": 56,
+     "top10": false
+    },
+    {
+     "id": "Medical/Dental Instruments",
+     "name": "Medical/Dental Instruments",
+     "ret": 0.1,
+     "vs_spx": -0.94,
+     "n": 41,
+     "up_pct": 51,
      "top10": false
     },
     {
      "id": "EDP Services",
      "name": "IT Services",
-     "ret": -0.56,
-     "vs_spx": -1.53,
+     "ret": 0.08,
+     "vs_spx": -0.96,
      "n": 51,
+     "up_pct": 53,
+     "top10": false
+    },
+    {
+     "id": "Water Supply",
+     "name": "Water Supply",
+     "ret": 0.0,
+     "vs_spx": -1.04,
+     "n": 8,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Shoe Manufacturing",
+     "name": "Shoe Manufacturing",
+     "ret": -0.07,
+     "vs_spx": -1.1,
+     "n": 7,
      "up_pct": 43,
      "top10": false
     },
     {
-     "id": "Medical Specialities",
-     "name": "Medical Specialities",
-     "ret": -0.57,
-     "vs_spx": -1.54,
-     "n": 28,
-     "up_pct": 43,
+     "id": "Aerospace",
+     "name": "Aerospace",
+     "ret": -0.1,
+     "vs_spx": -1.13,
+     "n": 16,
+     "up_pct": 44,
      "top10": false
     },
     {
-     "id": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
-     "name": "Biotech: Diagnostics",
-     "ret": -0.61,
-     "vs_spx": -1.58,
-     "n": 6,
+     "id": "Food Chains",
+     "name": "Food Chains",
+     "ret": -0.13,
+     "vs_spx": -1.17,
+     "n": 8,
      "up_pct": 50,
      "top10": false
     },
     {
      "id": "Home Furnishings",
      "name": "Home Furnishings",
-     "ret": -0.66,
-     "vs_spx": -1.63,
+     "ret": -0.15,
+     "vs_spx": -1.19,
      "n": 7,
-     "up_pct": 29,
+     "up_pct": 43,
+     "top10": false
+    },
+    {
+     "id": "Catalog/Specialty Distribution",
+     "name": "Catalog/Specialty Distribution",
+     "ret": -0.18,
+     "vs_spx": -1.22,
+     "n": 12,
+     "up_pct": 42,
+     "top10": false
+    },
+    {
+     "id": "Metal Mining",
+     "name": "Metal Mining",
+     "ret": -0.29,
+     "vs_spx": -1.33,
+     "n": 12,
+     "up_pct": 33,
      "top10": false
     },
     {
      "id": "Medical/Nursing Services",
      "name": "Medical/Nursing Services",
-     "ret": -0.79,
-     "vs_spx": -1.76,
+     "ret": -0.37,
+     "vs_spx": -1.41,
      "n": 14,
-     "up_pct": 43,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Laboratory Analytical Instruments",
-     "name": "Lab Instruments",
-     "ret": -0.8,
-     "vs_spx": -1.77,
-     "n": 11,
-     "up_pct": 27,
-     "top10": false
-    },
-    {
-     "id": "Engineering & Construction",
-     "name": "Engineering & Construction",
-     "ret": -0.89,
-     "vs_spx": -1.87,
-     "n": 8,
      "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
-     "name": "Biotech: Biologics",
-     "ret": -0.9,
-     "vs_spx": -1.87,
-     "n": 41,
-     "up_pct": 39,
-     "top10": false
-    },
-    {
-     "id": "Package Goods/Cosmetics",
-     "name": "Package Goods/Cosmetics",
-     "ret": -0.91,
-     "vs_spx": -1.88,
-     "n": 11,
-     "up_pct": 45,
      "top10": false
     },
     {
      "id": "Telecommunications Equipment",
      "name": "Telecommunications Equipment",
-     "ret": -0.91,
-     "vs_spx": -1.88,
+     "ret": -0.39,
+     "vs_spx": -1.43,
      "n": 40,
-     "up_pct": 35,
+     "up_pct": 40,
      "top10": false
     },
     {
-     "id": "Other Specialty Stores",
-     "name": "Other Specialty Stores",
-     "ret": -0.93,
-     "vs_spx": -1.9,
-     "n": 15,
+     "id": "Finance Companies",
+     "name": "Finance Companies",
+     "ret": -0.4,
+     "vs_spx": -1.44,
+     "n": 9,
+     "up_pct": 44,
+     "top10": false
+    },
+    {
+     "id": "Auto Manufacturing",
+     "name": "Auto Manufacturing",
+     "ret": -0.48,
+     "vs_spx": -1.52,
+     "n": 12,
      "up_pct": 33,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Pharmaceutical Preparations",
-     "name": "Pharma & Biotech",
-     "ret": -1.07,
-     "vs_spx": -2.04,
-     "n": 145,
-     "up_pct": 41,
      "top10": false
     },
     {
      "id": "Military/Government/Technical",
      "name": "Defense & Government Tech",
-     "ret": -1.11,
-     "vs_spx": -2.08,
+     "ret": -0.71,
+     "vs_spx": -1.75,
      "n": 28,
-     "up_pct": 36,
+     "up_pct": 39,
      "top10": false
     },
     {
-     "id": "Electronic Components",
-     "name": "Electronic Components",
-     "ret": -1.65,
-     "vs_spx": -2.62,
+     "id": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
+     "name": "Biotech: Diagnostics",
+     "ret": -1.0,
+     "vs_spx": -2.04,
+     "n": 6,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Pharmaceutical Preparations",
+     "name": "Pharma & Biotech",
+     "ret": -1.04,
+     "vs_spx": -2.08,
+     "n": 145,
+     "up_pct": 34,
+     "top10": false
+    },
+    {
+     "id": "Ophthalmic Goods",
+     "name": "Ophthalmic Goods",
+     "ret": -1.07,
+     "vs_spx": -2.11,
+     "n": 6,
+     "up_pct": 0,
+     "top10": false
+    },
+    {
+     "id": "Precious Metals",
+     "name": "Precious Metals (guld/silver)",
+     "ret": -1.26,
+     "vs_spx": -2.3,
+     "n": 36,
+     "up_pct": 22,
+     "top10": false
+    },
+    {
+     "id": "Computer Software: Programming Data Processing",
+     "name": "Software: Data & Cloud",
+     "ret": -1.43,
+     "vs_spx": -2.47,
+     "n": 28,
+     "up_pct": 32,
+     "top10": false
+    },
+    {
+     "id": "Other Specialty Stores",
+     "name": "Other Specialty Stores",
+     "ret": -1.7,
+     "vs_spx": -2.74,
      "n": 15,
-     "up_pct": 33,
-     "top10": false
-    },
-    {
-     "id": "Electrical Products",
-     "name": "Electrical Products",
-     "ret": -2.94,
-     "vs_spx": -3.91,
-     "n": 21,
-     "up_pct": 19,
+     "up_pct": 20,
      "top10": false
     },
     {
      "id": "Semiconductors",
      "name": "Semiconductors",
-     "ret": -4.48,
-     "vs_spx": -5.45,
+     "ret": -1.87,
+     "vs_spx": -2.91,
      "n": 62,
-     "up_pct": 11,
+     "up_pct": 26,
      "top10": false
     }
    ],
@@ -1181,8 +1181,8 @@
     {
      "id": "Computer Communications Equipment",
      "name": "Computer Communications Equipment",
-     "ret": 35.27,
-     "vs_spx": 33.87,
+     "ret": 36.7,
+     "vs_spx": 35.61,
      "n": 6,
      "up_pct": 100,
      "top10": true
@@ -1190,8 +1190,8 @@
     {
      "id": "Water Sewer Pipeline Comm & Power Line Construction",
      "name": "Infrastructure Construction",
-     "ret": 19.12,
-     "vs_spx": 17.71,
+     "ret": 18.91,
+     "vs_spx": 17.82,
      "n": 5,
      "up_pct": 60,
      "top10": true
@@ -1199,152 +1199,161 @@
     {
      "id": "Engineering & Construction",
      "name": "Engineering & Construction",
-     "ret": 8.69,
-     "vs_spx": 7.28,
+     "ret": 8.95,
+     "vs_spx": 7.86,
      "n": 8,
      "up_pct": 88,
      "top10": true
     },
     {
-     "id": "Radio And Television Broadcasting And Communications Equipment",
-     "name": "Communications Equipment",
-     "ret": 8.3,
-     "vs_spx": 6.89,
-     "n": 7,
+     "id": "Marine Transportation",
+     "name": "Marine Transportation",
+     "ret": 7.74,
+     "vs_spx": 6.65,
+     "n": 35,
      "up_pct": 86,
-     "top10": true
-    },
-    {
-     "id": "Military/Government/Technical",
-     "name": "Defense & Government Tech",
-     "ret": 7.09,
-     "vs_spx": 5.68,
-     "n": 28,
-     "up_pct": 82,
      "top10": true
     },
     {
      "id": "Biotechnology: Commercial Physical & Biological Resarch",
      "name": "Biotech: Contract Research",
-     "ret": 6.91,
-     "vs_spx": 5.51,
+     "ret": 6.75,
+     "vs_spx": 5.66,
      "n": 6,
+     "up_pct": 67,
+     "top10": true
+    },
+    {
+     "id": "Steel/Iron Ore",
+     "name": "Steel/Iron Ore",
+     "ret": 6.4,
+     "vs_spx": 5.31,
+     "n": 12,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Radio And Television Broadcasting And Communications Equipment",
+     "name": "Communications Equipment",
+     "ret": 6.25,
+     "vs_spx": 5.16,
+     "n": 7,
+     "up_pct": 86,
+     "top10": false
+    },
+    {
+     "id": "Military/Government/Technical",
+     "name": "Defense & Government Tech",
+     "ret": 5.95,
+     "vs_spx": 4.85,
+     "n": 28,
+     "up_pct": 79,
+     "top10": false
+    },
+    {
+     "id": "Misc Health and Biotechnology Services",
+     "name": "Misc Health and Biotechnology Services",
+     "ret": 5.93,
+     "vs_spx": 4.84,
+     "n": 5,
+     "up_pct": 80,
+     "top10": false
+    },
+    {
+     "id": "Catalog/Specialty Distribution",
+     "name": "Catalog/Specialty Distribution",
+     "ret": 5.76,
+     "vs_spx": 4.67,
+     "n": 12,
      "up_pct": 67,
      "top10": false
     },
     {
      "id": "Computer Manufacturing",
      "name": "Computer Manufacturing",
-     "ret": 6.37,
-     "vs_spx": 4.96,
+     "ret": 5.75,
+     "vs_spx": 4.66,
      "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Marine Transportation",
-     "name": "Marine Transportation",
-     "ret": 5.84,
-     "vs_spx": 4.43,
-     "n": 35,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Steel/Iron Ore",
-     "name": "Steel/Iron Ore",
-     "ret": 5.67,
-     "vs_spx": 4.26,
-     "n": 12,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Catalog/Specialty Distribution",
-     "name": "Catalog/Specialty Distribution",
-     "ret": 5.63,
-     "vs_spx": 4.22,
-     "n": 12,
      "up_pct": 67,
      "top10": false
     },
     {
      "id": "Cable & Other Pay Television Services",
      "name": "Cable & Pay TV",
-     "ret": 5.56,
-     "vs_spx": 4.15,
+     "ret": 5.48,
+     "vs_spx": 4.39,
      "n": 11,
-     "up_pct": 73,
-     "top10": false
-    },
-    {
-     "id": "Services-Misc. Amusement & Recreation",
-     "name": "Leisure & Recreation",
-     "ret": 5.27,
-     "vs_spx": 3.86,
-     "n": 23,
-     "up_pct": 70,
-     "top10": false
-    },
-    {
-     "id": "Electrical Products",
-     "name": "Electrical Products",
-     "ret": 5.14,
-     "vs_spx": 3.73,
-     "n": 21,
-     "up_pct": 81,
+     "up_pct": 64,
      "top10": false
     },
     {
      "id": "Natural Gas Distribution",
      "name": "Natural Gas Distribution",
-     "ret": 5.0,
-     "vs_spx": 3.59,
+     "ret": 5.31,
+     "vs_spx": 4.21,
      "n": 24,
-     "up_pct": 88,
+     "up_pct": 83,
      "top10": false
     },
     {
-     "id": "Misc Health and Biotechnology Services",
-     "name": "Misc Health and Biotechnology Services",
-     "ret": 4.75,
-     "vs_spx": 3.34,
-     "n": 5,
-     "up_pct": 100,
+     "id": "Services-Misc. Amusement & Recreation",
+     "name": "Leisure & Recreation",
+     "ret": 5.15,
+     "vs_spx": 4.06,
+     "n": 23,
+     "up_pct": 70,
      "top10": false
     },
     {
-     "id": "Broadcasting",
-     "name": "Broadcasting",
-     "ret": 4.67,
-     "vs_spx": 3.26,
-     "n": 10,
-     "up_pct": 90,
-     "top10": false
-    },
-    {
-     "id": "Computer Software: Programming Data Processing",
-     "name": "Software: Data & Cloud",
-     "ret": 4.43,
-     "vs_spx": 3.02,
-     "n": 28,
-     "up_pct": 61,
+     "id": "Integrated oil Companies",
+     "name": "Integrated Oil",
+     "ret": 4.66,
+     "vs_spx": 3.57,
+     "n": 15,
+     "up_pct": 93,
      "top10": false
     },
     {
      "id": "Hospital/Nursing Management",
      "name": "Hospital/Nursing Management",
-     "ret": 4.08,
-     "vs_spx": 2.67,
+     "ret": 4.59,
+     "vs_spx": 3.5,
      "n": 13,
      "up_pct": 77,
      "top10": false
     },
     {
+     "id": "Broadcasting",
+     "name": "Broadcasting",
+     "ret": 4.56,
+     "vs_spx": 3.47,
+     "n": 10,
+     "up_pct": 100,
+     "top10": false
+    },
+    {
+     "id": "Electrical Products",
+     "name": "Electrical Products",
+     "ret": 4.31,
+     "vs_spx": 3.22,
+     "n": 21,
+     "up_pct": 71,
+     "top10": false
+    },
+    {
+     "id": "Oil and Gas Field Machinery",
+     "name": "Oil and Gas Field Machinery",
+     "ret": 3.52,
+     "vs_spx": 2.43,
+     "n": 9,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
      "id": "Metal Fabrications",
      "name": "Metal Fabrications",
-     "ret": 4.03,
-     "vs_spx": 2.62,
+     "ret": 3.2,
+     "vs_spx": 2.11,
      "n": 24,
      "up_pct": 67,
      "top10": false
@@ -1352,242 +1361,179 @@
     {
      "id": "Food Distributors",
      "name": "Food Distributors",
-     "ret": 3.15,
-     "vs_spx": 1.74,
+     "ret": 2.92,
+     "vs_spx": 1.83,
      "n": 6,
      "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "EDP Services",
-     "name": "IT Services",
-     "ret": 3.15,
-     "vs_spx": 1.74,
-     "n": 51,
-     "up_pct": 59,
-     "top10": false
-    },
-    {
-     "id": "Oil and Gas Field Machinery",
-     "name": "Oil and Gas Field Machinery",
-     "ret": 2.98,
-     "vs_spx": 1.57,
-     "n": 9,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Telecommunications Equipment",
-     "name": "Telecommunications Equipment",
-     "ret": 2.79,
-     "vs_spx": 1.38,
-     "n": 40,
-     "up_pct": 72,
-     "top10": false
-    },
-    {
-     "id": "Medical Specialities",
-     "name": "Medical Specialities",
-     "ret": 2.76,
-     "vs_spx": 1.35,
-     "n": 28,
-     "up_pct": 64,
-     "top10": false
-    },
-    {
-     "id": "Electronic Components",
-     "name": "Electronic Components",
-     "ret": 2.74,
-     "vs_spx": 1.33,
-     "n": 15,
-     "up_pct": 73,
      "top10": false
     },
     {
      "id": "Biotechnology: Laboratory Analytical Instruments",
      "name": "Lab Instruments",
-     "ret": 2.66,
-     "vs_spx": 1.25,
+     "ret": 2.82,
+     "vs_spx": 1.73,
      "n": 11,
      "up_pct": 82,
      "top10": false
     },
     {
-     "id": "Semiconductors",
-     "name": "Semiconductors",
-     "ret": 2.48,
-     "vs_spx": 1.07,
-     "n": 62,
-     "up_pct": 63,
+     "id": "Medical Specialities",
+     "name": "Medical Specialities",
+     "ret": 2.69,
+     "vs_spx": 1.6,
+     "n": 28,
+     "up_pct": 68,
      "top10": false
     },
     {
      "id": "Coal Mining",
      "name": "Coal Mining",
-     "ret": 2.3,
-     "vs_spx": 0.89,
+     "ret": 2.51,
+     "vs_spx": 1.42,
      "n": 7,
      "up_pct": 57,
      "top10": false
     },
     {
-     "id": "Medical/Dental Instruments",
-     "name": "Medical/Dental Instruments",
-     "ret": 2.09,
-     "vs_spx": 0.68,
-     "n": 41,
-     "up_pct": 54,
+     "id": "EDP Services",
+     "name": "IT Services",
+     "ret": 2.36,
+     "vs_spx": 1.27,
+     "n": 51,
+     "up_pct": 63,
      "top10": false
     },
     {
-     "id": "Aerospace",
-     "name": "Aerospace",
-     "ret": 2.02,
-     "vs_spx": 0.61,
-     "n": 16,
-     "up_pct": 69,
+     "id": "Telecommunications Equipment",
+     "name": "Telecommunications Equipment",
+     "ret": 2.31,
+     "vs_spx": 1.22,
+     "n": 40,
+     "up_pct": 70,
      "top10": false
     },
     {
      "id": "Industrial Machinery/Components",
      "name": "Industrial Machinery",
-     "ret": 2.0,
-     "vs_spx": 0.59,
+     "ret": 2.22,
+     "vs_spx": 1.13,
      "n": 100,
-     "up_pct": 61,
-     "top10": false
-    },
-    {
-     "id": "Diversified Commercial Services",
-     "name": "Diversified Commercial Services",
-     "ret": 1.83,
-     "vs_spx": 0.42,
-     "n": 21,
-     "up_pct": 71,
-     "top10": false
-    },
-    {
-     "id": "Fluid Controls",
-     "name": "Fluid Controls",
-     "ret": 1.68,
-     "vs_spx": 0.27,
-     "n": 6,
-     "up_pct": 83,
-     "top10": false
-    },
-    {
-     "id": "Integrated oil Companies",
-     "name": "Integrated Oil",
-     "ret": 1.55,
-     "vs_spx": 0.14,
-     "n": 15,
-     "up_pct": 93,
-     "top10": false
-    },
-    {
-     "id": "Consumer Electronics/Appliances",
-     "name": "Consumer Electronics/Appliances",
-     "ret": 1.53,
-     "vs_spx": 0.12,
-     "n": 11,
-     "up_pct": 55,
-     "top10": false
-    },
-    {
-     "id": "Oilfield Services/Equipment",
-     "name": "Oilfield Services/Equipment",
-     "ret": 1.45,
-     "vs_spx": 0.04,
-     "n": 9,
-     "up_pct": 56,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
-     "name": "Medical Devices: Electromedical",
-     "ret": 1.4,
-     "vs_spx": -0.01,
-     "n": 6,
-     "up_pct": 67,
+     "up_pct": 57,
      "top10": false
     },
     {
      "id": "Meat/Poultry/Fish",
      "name": "Meat/Poultry/Fish",
-     "ret": 1.39,
-     "vs_spx": -0.02,
+     "ret": 2.14,
+     "vs_spx": 1.04,
      "n": 5,
      "up_pct": 60,
      "top10": false
     },
     {
-     "id": "Transportation Services",
-     "name": "Transportation Services",
-     "ret": 1.12,
-     "vs_spx": -0.29,
-     "n": 11,
-     "up_pct": 64,
+     "id": "Computer Software: Programming Data Processing",
+     "name": "Software: Data & Cloud",
+     "ret": 2.13,
+     "vs_spx": 1.04,
+     "n": 28,
+     "up_pct": 54,
      "top10": false
     },
     {
-     "id": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
-     "name": "Biotech: Diagnostics",
-     "ret": 0.91,
-     "vs_spx": -0.5,
+     "id": "Transportation Services",
+     "name": "Transportation Services",
+     "ret": 1.9,
+     "vs_spx": 0.8,
+     "n": 11,
+     "up_pct": 73,
+     "top10": false
+    },
+    {
+     "id": "Diversified Commercial Services",
+     "name": "Diversified Commercial Services",
+     "ret": 1.76,
+     "vs_spx": 0.67,
+     "n": 21,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
+     "id": "Consumer Electronics/Appliances",
+     "name": "Consumer Electronics/Appliances",
+     "ret": 1.64,
+     "vs_spx": 0.55,
+     "n": 11,
+     "up_pct": 55,
+     "top10": false
+    },
+    {
+     "id": "Fluid Controls",
+     "name": "Fluid Controls",
+     "ret": 1.42,
+     "vs_spx": 0.33,
      "n": 6,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
+     "id": "Electronic Components",
+     "name": "Electronic Components",
+     "ret": 1.36,
+     "vs_spx": 0.27,
+     "n": 15,
+     "up_pct": 60,
+     "top10": false
+    },
+    {
+     "id": "Oilfield Services/Equipment",
+     "name": "Oilfield Services/Equipment",
+     "ret": 1.27,
+     "vs_spx": 0.17,
+     "n": 9,
      "up_pct": 67,
      "top10": false
     },
     {
      "id": "Restaurants",
      "name": "Restaurants",
-     "ret": 0.9,
-     "vs_spx": -0.51,
+     "ret": 1.2,
+     "vs_spx": 0.11,
      "n": 22,
      "up_pct": 55,
      "top10": false
     },
     {
+     "id": "Aerospace",
+     "name": "Aerospace",
+     "ret": 1.07,
+     "vs_spx": -0.02,
+     "n": 16,
+     "up_pct": 62,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
+     "name": "Medical Devices: Electromedical",
+     "ret": 1.03,
+     "vs_spx": -0.06,
+     "n": 6,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
      "id": "Auto Manufacturing",
      "name": "Auto Manufacturing",
-     "ret": 0.87,
-     "vs_spx": -0.54,
+     "ret": 0.93,
+     "vs_spx": -0.16,
      "n": 12,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Recreational Games/Products/Toys",
-     "name": "Recreational Games/Products/Toys",
-     "ret": 0.79,
-     "vs_spx": -0.62,
-     "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Electric Utilities: Central",
-     "name": "Electric Utilities",
-     "ret": 0.48,
-     "vs_spx": -0.92,
-     "n": 54,
-     "up_pct": 54,
-     "top10": false
-    },
-    {
-     "id": "Real Estate Investment Trusts",
-     "name": "REITs",
-     "ret": 0.38,
-     "vs_spx": -1.03,
-     "n": 113,
-     "up_pct": 55,
+     "up_pct": 58,
      "top10": false
     },
     {
      "id": "Building operators",
      "name": "Building Operators",
-     "ret": 0.38,
-     "vs_spx": -1.03,
+     "ret": 0.91,
+     "vs_spx": -0.18,
      "n": 5,
      "up_pct": 60,
      "top10": false
@@ -1595,395 +1541,440 @@
     {
      "id": "Medical/Nursing Services",
      "name": "Medical/Nursing Services",
-     "ret": 0.31,
-     "vs_spx": -1.1,
+     "ret": 0.71,
+     "vs_spx": -0.38,
      "n": 14,
+     "up_pct": 57,
+     "top10": false
+    },
+    {
+     "id": "Semiconductors",
+     "name": "Semiconductors",
+     "ret": 0.48,
+     "vs_spx": -0.61,
+     "n": 62,
+     "up_pct": 53,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
+     "name": "Biotech: Diagnostics",
+     "ret": 0.38,
+     "vs_spx": -0.71,
+     "n": 6,
+     "up_pct": 67,
+     "top10": false
+    },
+    {
+     "id": "Medical/Dental Instruments",
+     "name": "Medical/Dental Instruments",
+     "ret": 0.36,
+     "vs_spx": -0.73,
+     "n": 41,
+     "up_pct": 51,
+     "top10": false
+    },
+    {
+     "id": "Electric Utilities: Central",
+     "name": "Electric Utilities",
+     "ret": 0.1,
+     "vs_spx": -1.0,
+     "n": 54,
+     "up_pct": 52,
+     "top10": false
+    },
+    {
+     "id": "Real Estate Investment Trusts",
+     "name": "REITs",
+     "ret": -0.12,
+     "vs_spx": -1.22,
+     "n": 113,
+     "up_pct": 48,
+     "top10": false
+    },
+    {
+     "id": "Computer Software: Prepackaged Software",
+     "name": "Software",
+     "ret": -0.23,
+     "vs_spx": -1.32,
+     "n": 120,
+     "up_pct": 48,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
+     "name": "Biotech: Biologics",
+     "ret": -0.38,
+     "vs_spx": -1.48,
+     "n": 41,
+     "up_pct": 46,
+     "top10": false
+    },
+    {
+     "id": "Retail-Auto Dealers and Gas Stations",
+     "name": "Auto Dealers",
+     "ret": -0.76,
+     "vs_spx": -1.85,
+     "n": 13,
+     "up_pct": 46,
+     "top10": false
+    },
+    {
+     "id": "Air Freight/Delivery Services",
+     "name": "Air Freight/Delivery Services",
+     "ret": -0.95,
+     "vs_spx": -2.04,
+     "n": 14,
+     "up_pct": 36,
+     "top10": false
+    },
+    {
+     "id": "Recreational Games/Products/Toys",
+     "name": "Recreational Games/Products/Toys",
+     "ret": -0.95,
+     "vs_spx": -2.04,
+     "n": 6,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Oil/Gas Transmission",
+     "name": "Oil/Gas Transmission",
+     "ret": -1.05,
+     "vs_spx": -2.14,
+     "n": 12,
      "up_pct": 50,
      "top10": false
     },
     {
      "id": "Finance/Investors Services",
      "name": "Finance/Investors Services",
-     "ret": -0.09,
-     "vs_spx": -1.5,
+     "ret": -1.07,
+     "vs_spx": -2.17,
      "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Business Services",
-     "name": "Business Services",
-     "ret": -0.23,
-     "vs_spx": -1.64,
-     "n": 47,
-     "up_pct": 49,
-     "top10": false
-    },
-    {
-     "id": "Retail-Auto Dealers and Gas Stations",
-     "name": "Auto Dealers",
-     "ret": -0.3,
-     "vs_spx": -1.71,
-     "n": 13,
-     "up_pct": 46,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
-     "name": "Biotech: Biologics",
-     "ret": -0.44,
-     "vs_spx": -1.85,
-     "n": 41,
-     "up_pct": 46,
-     "top10": false
-    },
-    {
-     "id": "Computer Software: Prepackaged Software",
-     "name": "Software",
-     "ret": -0.55,
-     "vs_spx": -1.96,
-     "n": 120,
-     "up_pct": 45,
-     "top10": false
-    },
-    {
-     "id": "Air Freight/Delivery Services",
-     "name": "Air Freight/Delivery Services",
-     "ret": -0.67,
-     "vs_spx": -2.08,
-     "n": 14,
-     "up_pct": 43,
-     "top10": false
-    },
-    {
-     "id": "Industrial Specialties",
-     "name": "Industrial Specialties",
-     "ret": -1.03,
-     "vs_spx": -2.44,
-     "n": 19,
-     "up_pct": 42,
-     "top10": false
-    },
-    {
-     "id": "Medicinal Chemicals and Botanical Products",
-     "name": "Medicinal Chemicals",
-     "ret": -1.12,
-     "vs_spx": -2.53,
-     "n": 5,
-     "up_pct": 40,
-     "top10": false
-    },
-    {
-     "id": "Auto Parts:O.E.M.",
-     "name": "Auto Parts",
-     "ret": -1.21,
-     "vs_spx": -2.62,
-     "n": 19,
-     "up_pct": 37,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Pharmaceutical Preparations",
-     "name": "Pharma & Biotech",
-     "ret": -1.27,
-     "vs_spx": -2.67,
-     "n": 145,
-     "up_pct": 45,
-     "top10": false
-    },
-    {
-     "id": "Finance: Consumer Services",
-     "name": "Consumer Finance",
-     "ret": -1.34,
-     "vs_spx": -2.75,
-     "n": 54,
-     "up_pct": 43,
-     "top10": false
-    },
-    {
-     "id": "Metal Mining",
-     "name": "Metal Mining",
-     "ret": -1.45,
-     "vs_spx": -2.86,
-     "n": 12,
-     "up_pct": 42,
-     "top10": false
-    },
-    {
-     "id": "Railroads",
-     "name": "Railroads",
-     "ret": -1.67,
-     "vs_spx": -3.08,
-     "n": 7,
-     "up_pct": 14,
-     "top10": false
-    },
-    {
-     "id": "Precious Metals",
-     "name": "Precious Metals (guld/silver)",
-     "ret": -1.74,
-     "vs_spx": -3.15,
-     "n": 36,
-     "up_pct": 31,
+     "up_pct": 33,
      "top10": false
     },
     {
      "id": "Advertising",
      "name": "Advertising",
-     "ret": -1.77,
-     "vs_spx": -3.18,
+     "ret": -1.23,
+     "vs_spx": -2.32,
      "n": 5,
      "up_pct": 40,
      "top10": false
     },
     {
-     "id": "Environmental Services",
-     "name": "Environmental Services",
-     "ret": -1.78,
-     "vs_spx": -3.19,
-     "n": 6,
-     "up_pct": 0,
-     "top10": false
-    },
-    {
      "id": "Other Consumer Services",
      "name": "Other Consumer Services",
-     "ret": -1.87,
-     "vs_spx": -3.28,
+     "ret": -1.35,
+     "vs_spx": -2.44,
      "n": 22,
-     "up_pct": 41,
-     "top10": false
-    },
-    {
-     "id": "Trucking Freight/Courier Services",
-     "name": "Trucking Freight/Courier Services",
-     "ret": -1.93,
-     "vs_spx": -3.34,
-     "n": 11,
-     "up_pct": 27,
-     "top10": false
-    },
-    {
-     "id": "Finance Companies",
-     "name": "Finance Companies",
-     "ret": -1.94,
-     "vs_spx": -3.35,
-     "n": 9,
-     "up_pct": 22,
-     "top10": false
-    },
-    {
-     "id": "Power Generation",
-     "name": "Power Generation",
-     "ret": -2.13,
-     "vs_spx": -3.54,
-     "n": 17,
-     "up_pct": 24,
+     "up_pct": 45,
      "top10": false
     },
     {
      "id": "Oil & Gas Production",
      "name": "Oil & Gas E&P",
-     "ret": -2.2,
-     "vs_spx": -3.61,
+     "ret": -1.37,
+     "vs_spx": -2.47,
      "n": 60,
-     "up_pct": 35,
+     "up_pct": 40,
      "top10": false
     },
     {
-     "id": "Oil/Gas Transmission",
-     "name": "Oil/Gas Transmission",
-     "ret": -2.62,
-     "vs_spx": -4.03,
-     "n": 12,
-     "up_pct": 42,
-     "top10": false
-    },
-    {
-     "id": "Ophthalmic Goods",
-     "name": "Ophthalmic Goods",
-     "ret": -2.74,
-     "vs_spx": -4.15,
-     "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Professional Services",
-     "name": "Professional Services",
-     "ret": -2.76,
-     "vs_spx": -4.17,
-     "n": 13,
-     "up_pct": 38,
-     "top10": false
-    },
-    {
-     "id": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
-     "name": "Nonmetallic Mining",
-     "ret": -2.87,
-     "vs_spx": -4.28,
-     "n": 11,
-     "up_pct": 18,
-     "top10": false
-    },
-    {
-     "id": "Real Estate",
-     "name": "Real Estate",
-     "ret": -2.93,
-     "vs_spx": -4.34,
-     "n": 25,
-     "up_pct": 32,
-     "top10": false
-    },
-    {
-     "id": "Farming/Seeds/Milling",
-     "name": "Farming/Seeds/Milling",
-     "ret": -3.03,
-     "vs_spx": -4.44,
-     "n": 8,
-     "up_pct": 38,
-     "top10": false
-    },
-    {
-     "id": "Packaged Foods",
-     "name": "Packaged Foods",
-     "ret": -3.09,
-     "vs_spx": -4.5,
-     "n": 19,
-     "up_pct": 32,
-     "top10": false
-    },
-    {
-     "id": "Commercial Banks",
-     "name": "Commercial Banks",
-     "ret": -3.42,
-     "vs_spx": -4.83,
-     "n": 27,
-     "up_pct": 22,
-     "top10": false
-    },
-    {
-     "id": "Office Equipment/Supplies/Services",
-     "name": "Office Equipment/Supplies/Services",
-     "ret": -3.47,
-     "vs_spx": -4.88,
+     "id": "Railroads",
+     "name": "Railroads",
+     "ret": -1.48,
+     "vs_spx": -2.58,
      "n": 7,
      "up_pct": 14,
      "top10": false
     },
     {
-     "id": "Investment Bankers/Brokers/Service",
-     "name": "Brokers & Investment Banks",
-     "ret": -3.57,
-     "vs_spx": -4.98,
-     "n": 44,
-     "up_pct": 27,
+     "id": "Environmental Services",
+     "name": "Environmental Services",
+     "ret": -1.82,
+     "vs_spx": -2.91,
+     "n": 6,
+     "up_pct": 0,
      "top10": false
     },
     {
-     "id": "Property-Casualty Insurers",
-     "name": "Property-Casualty Insurers",
-     "ret": -3.95,
-     "vs_spx": -5.35,
-     "n": 49,
-     "up_pct": 12,
+     "id": "Auto Parts:O.E.M.",
+     "name": "Auto Parts",
+     "ret": -1.86,
+     "vs_spx": -2.96,
+     "n": 19,
+     "up_pct": 32,
      "top10": false
     },
     {
-     "id": "Investment Managers",
-     "name": "Investment Managers",
-     "ret": -3.99,
-     "vs_spx": -5.4,
-     "n": 44,
-     "up_pct": 20,
+     "id": "Industrial Specialties",
+     "name": "Industrial Specialties",
+     "ret": -1.89,
+     "vs_spx": -2.98,
+     "n": 19,
+     "up_pct": 37,
      "top10": false
     },
     {
-     "id": "Package Goods/Cosmetics",
-     "name": "Package Goods/Cosmetics",
-     "ret": -4.05,
-     "vs_spx": -5.46,
-     "n": 11,
-     "up_pct": 9,
-     "top10": false
-    },
-    {
-     "id": "Major Chemicals",
-     "name": "Major Chemicals",
-     "ret": -4.19,
-     "vs_spx": -5.6,
-     "n": 33,
+     "id": "Power Generation",
+     "name": "Power Generation",
+     "ret": -1.91,
+     "vs_spx": -3.01,
+     "n": 17,
      "up_pct": 18,
      "top10": false
     },
     {
-     "id": "Food Chains",
-     "name": "Food Chains",
-     "ret": -4.27,
-     "vs_spx": -5.68,
+     "id": "Biotechnology: Pharmaceutical Preparations",
+     "name": "Pharma & Biotech",
+     "ret": -1.95,
+     "vs_spx": -3.04,
+     "n": 145,
+     "up_pct": 38,
+     "top10": false
+    },
+    {
+     "id": "Trucking Freight/Courier Services",
+     "name": "Trucking Freight/Courier Services",
+     "ret": -1.95,
+     "vs_spx": -3.04,
+     "n": 11,
+     "up_pct": 27,
+     "top10": false
+    },
+    {
+     "id": "Medicinal Chemicals and Botanical Products",
+     "name": "Medicinal Chemicals",
+     "ret": -1.95,
+     "vs_spx": -3.04,
+     "n": 5,
+     "up_pct": 20,
+     "top10": false
+    },
+    {
+     "id": "Business Services",
+     "name": "Business Services",
+     "ret": -1.98,
+     "vs_spx": -3.07,
+     "n": 47,
+     "up_pct": 43,
+     "top10": false
+    },
+    {
+     "id": "Finance Companies",
+     "name": "Finance Companies",
+     "ret": -2.16,
+     "vs_spx": -3.25,
+     "n": 9,
+     "up_pct": 22,
+     "top10": false
+    },
+    {
+     "id": "Farming/Seeds/Milling",
+     "name": "Farming/Seeds/Milling",
+     "ret": -2.56,
+     "vs_spx": -3.65,
      "n": 8,
-     "up_pct": 25,
+     "up_pct": 38,
+     "top10": false
+    },
+    {
+     "id": "Metal Mining",
+     "name": "Metal Mining",
+     "ret": -2.87,
+     "vs_spx": -3.97,
+     "n": 12,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Commercial Banks",
+     "name": "Commercial Banks",
+     "ret": -3.43,
+     "vs_spx": -4.52,
+     "n": 27,
+     "up_pct": 22,
+     "top10": false
+    },
+    {
+     "id": "Real Estate",
+     "name": "Real Estate",
+     "ret": -3.49,
+     "vs_spx": -4.58,
+     "n": 25,
+     "up_pct": 24,
+     "top10": false
+    },
+    {
+     "id": "Professional Services",
+     "name": "Professional Services",
+     "ret": -3.51,
+     "vs_spx": -4.61,
+     "n": 13,
+     "up_pct": 38,
      "top10": false
     },
     {
      "id": "Hotels/Resorts",
      "name": "Hotels/Resorts",
-     "ret": -4.43,
-     "vs_spx": -5.84,
+     "ret": -3.7,
+     "vs_spx": -4.79,
      "n": 26,
      "up_pct": 23,
      "top10": false
     },
     {
-     "id": "Water Supply",
-     "name": "Water Supply",
-     "ret": -4.52,
-     "vs_spx": -5.93,
-     "n": 8,
+     "id": "Precious Metals",
+     "name": "Precious Metals (guld/silver)",
+     "ret": -3.75,
+     "vs_spx": -4.84,
+     "n": 36,
+     "up_pct": 22,
+     "top10": false
+    },
+    {
+     "id": "Finance: Consumer Services",
+     "name": "Consumer Finance",
+     "ret": -3.75,
+     "vs_spx": -4.84,
+     "n": 54,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Office Equipment/Supplies/Services",
+     "name": "Office Equipment/Supplies/Services",
+     "ret": -3.86,
+     "vs_spx": -4.95,
+     "n": 7,
+     "up_pct": 29,
+     "top10": false
+    },
+    {
+     "id": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
+     "name": "Nonmetallic Mining",
+     "ret": -3.93,
+     "vs_spx": -5.02,
+     "n": 11,
+     "up_pct": 18,
+     "top10": false
+    },
+    {
+     "id": "Packaged Foods",
+     "name": "Packaged Foods",
+     "ret": -3.93,
+     "vs_spx": -5.02,
+     "n": 19,
+     "up_pct": 32,
+     "top10": false
+    },
+    {
+     "id": "Package Goods/Cosmetics",
+     "name": "Package Goods/Cosmetics",
+     "ret": -3.97,
+     "vs_spx": -5.06,
+     "n": 11,
+     "up_pct": 9,
+     "top10": false
+    },
+    {
+     "id": "Property-Casualty Insurers",
+     "name": "Property-Casualty Insurers",
+     "ret": -4.09,
+     "vs_spx": -5.18,
+     "n": 49,
      "up_pct": 12,
      "top10": false
     },
     {
-     "id": "Beverages (Production/Distribution)",
-     "name": "Beverages",
-     "ret": -4.57,
-     "vs_spx": -5.98,
-     "n": 18,
-     "up_pct": 17,
+     "id": "Investment Bankers/Brokers/Service",
+     "name": "Brokers & Investment Banks",
+     "ret": -4.17,
+     "vs_spx": -5.26,
+     "n": 44,
+     "up_pct": 27,
+     "top10": false
+    },
+    {
+     "id": "Major Chemicals",
+     "name": "Major Chemicals",
+     "ret": -4.27,
+     "vs_spx": -5.36,
+     "n": 33,
+     "up_pct": 15,
+     "top10": false
+    },
+    {
+     "id": "Investment Managers",
+     "name": "Investment Managers",
+     "ret": -4.54,
+     "vs_spx": -5.63,
+     "n": 44,
+     "up_pct": 18,
+     "top10": false
+    },
+    {
+     "id": "Water Supply",
+     "name": "Water Supply",
+     "ret": -4.73,
+     "vs_spx": -5.82,
+     "n": 8,
+     "up_pct": 25,
      "top10": false
     },
     {
      "id": "Specialty Insurers",
      "name": "Specialty Insurers",
-     "ret": -4.68,
-     "vs_spx": -6.09,
+     "ret": -4.89,
+     "vs_spx": -5.98,
      "n": 20,
-     "up_pct": 15,
+     "up_pct": 20,
+     "top10": false
+    },
+    {
+     "id": "Food Chains",
+     "name": "Food Chains",
+     "ret": -5.0,
+     "vs_spx": -6.09,
+     "n": 8,
+     "up_pct": 12,
+     "top10": false
+    },
+    {
+     "id": "Ophthalmic Goods",
+     "name": "Ophthalmic Goods",
+     "ret": -5.01,
+     "vs_spx": -6.1,
+     "n": 6,
+     "up_pct": 17,
+     "top10": false
+    },
+    {
+     "id": "Beverages (Production/Distribution)",
+     "name": "Beverages",
+     "ret": -5.05,
+     "vs_spx": -6.15,
+     "n": 18,
+     "up_pct": 17,
      "top10": false
     },
     {
      "id": "Department/Specialty Retail Stores",
      "name": "Department/Specialty Retail Stores",
-     "ret": -6.61,
-     "vs_spx": -8.02,
+     "ret": -7.1,
+     "vs_spx": -8.2,
      "n": 13,
      "up_pct": 23,
      "top10": false
     },
     {
-     "id": "Life Insurance",
-     "name": "Life Insurance",
-     "ret": -7.59,
-     "vs_spx": -9.0,
-     "n": 21,
-     "up_pct": 10,
-     "top10": false
-    },
-    {
      "id": "Containers/Packaging",
      "name": "Containers/Packaging",
-     "ret": -7.88,
-     "vs_spx": -9.29,
+     "ret": -7.71,
+     "vs_spx": -8.8,
      "n": 11,
      "up_pct": 0,
      "top10": false
@@ -1991,44 +1982,62 @@
     {
      "id": "Accident &Health Insurance",
      "name": "Accident & Health Insurance",
-     "ret": -8.28,
-     "vs_spx": -9.69,
+     "ret": -7.96,
+     "vs_spx": -9.06,
      "n": 5,
      "up_pct": 0,
      "top10": false
     },
     {
-     "id": "RETAIL: Building Materials",
-     "name": "Retail: Building Materials",
-     "ret": -8.45,
-     "vs_spx": -9.86,
-     "n": 9,
-     "up_pct": 0,
+     "id": "Life Insurance",
+     "name": "Life Insurance",
+     "ret": -8.1,
+     "vs_spx": -9.19,
+     "n": 21,
+     "up_pct": 10,
      "top10": false
     },
     {
      "id": "Garments and Clothing",
      "name": "Garments and Clothing",
-     "ret": -8.54,
-     "vs_spx": -9.95,
+     "ret": -8.69,
+     "vs_spx": -9.78,
      "n": 5,
      "up_pct": 20,
      "top10": false
     },
     {
+     "id": "RETAIL: Building Materials",
+     "name": "Retail: Building Materials",
+     "ret": -8.78,
+     "vs_spx": -9.87,
+     "n": 9,
+     "up_pct": 0,
+     "top10": false
+    },
+    {
      "id": "Building Materials",
      "name": "Building Materials",
-     "ret": -9.19,
-     "vs_spx": -10.6,
+     "ret": -10.1,
+     "vs_spx": -11.19,
      "n": 6,
      "up_pct": 33,
      "top10": false
     },
     {
+     "id": "Apparel",
+     "name": "Apparel",
+     "ret": -10.53,
+     "vs_spx": -11.62,
+     "n": 12,
+     "up_pct": 8,
+     "top10": false
+    },
+    {
      "id": "Home Furnishings",
      "name": "Home Furnishings",
-     "ret": -9.73,
-     "vs_spx": -11.14,
+     "ret": -10.55,
+     "vs_spx": -11.64,
      "n": 7,
      "up_pct": 0,
      "top10": false
@@ -2036,53 +2045,44 @@
     {
      "id": "Other Specialty Stores",
      "name": "Other Specialty Stores",
-     "ret": -9.74,
-     "vs_spx": -11.15,
+     "ret": -10.86,
+     "vs_spx": -11.95,
      "n": 15,
-     "up_pct": 27,
-     "top10": false
-    },
-    {
-     "id": "Apparel",
-     "name": "Apparel",
-     "ret": -10.01,
-     "vs_spx": -11.42,
-     "n": 12,
-     "up_pct": 17,
+     "up_pct": 20,
      "top10": false
     },
     {
      "id": "Savings Institutions",
      "name": "Savings Institutions",
-     "ret": -10.93,
-     "vs_spx": -12.34,
+     "ret": -11.02,
+     "vs_spx": -12.11,
      "n": 7,
      "up_pct": 0,
      "top10": false
     },
     {
-     "id": "Major Banks",
-     "name": "Major Banks",
-     "ret": -11.68,
-     "vs_spx": -13.09,
-     "n": 130,
-     "up_pct": 4,
-     "top10": false
-    },
-    {
      "id": "Clothing/Shoe/Accessory Stores",
      "name": "Clothing/Shoe/Accessory Stores",
-     "ret": -12.24,
-     "vs_spx": -13.65,
+     "ret": -11.76,
+     "vs_spx": -12.85,
      "n": 9,
      "up_pct": 11,
      "top10": false
     },
     {
+     "id": "Major Banks",
+     "name": "Major Banks",
+     "ret": -11.92,
+     "vs_spx": -13.01,
+     "n": 130,
+     "up_pct": 4,
+     "top10": false
+    },
+    {
      "id": "Shoe Manufacturing",
      "name": "Shoe Manufacturing",
-     "ret": -12.31,
-     "vs_spx": -13.72,
+     "ret": -12.99,
+     "vs_spx": -14.08,
      "n": 7,
      "up_pct": 0,
      "top10": false
@@ -2090,8 +2090,8 @@
     {
      "id": "Forest Products",
      "name": "Forest Products",
-     "ret": -12.42,
-     "vs_spx": -13.82,
+     "ret": -13.59,
+     "vs_spx": -14.68,
      "n": 5,
      "up_pct": 0,
      "top10": false
@@ -2099,8 +2099,8 @@
     {
      "id": "Homebuilding",
      "name": "Homebuilding",
-     "ret": -15.12,
-     "vs_spx": -16.53,
+     "ret": -15.36,
+     "vs_spx": -16.45,
      "n": 17,
      "up_pct": 12,
      "top10": false
@@ -2110,8 +2110,8 @@
     {
      "id": "Advertising",
      "name": "Advertising",
-     "ret": 54.74,
-     "vs_spx": 55.07,
+     "ret": 46.16,
+     "vs_spx": 47.57,
      "n": 5,
      "up_pct": 100,
      "top10": true
@@ -2119,8 +2119,8 @@
     {
      "id": "Biotechnology: Electromedical & Electrotherapeutic Apparatus",
      "name": "Medical Devices: Electromedical",
-     "ret": 36.59,
-     "vs_spx": 36.91,
+     "ret": 35.67,
+     "vs_spx": 37.07,
      "n": 6,
      "up_pct": 100,
      "top10": true
@@ -2128,8 +2128,8 @@
     {
      "id": "Professional Services",
      "name": "Professional Services",
-     "ret": 34.41,
-     "vs_spx": 34.74,
+     "ret": 33.56,
+     "vs_spx": 34.97,
      "n": 13,
      "up_pct": 85,
      "top10": true
@@ -2137,197 +2137,206 @@
     {
      "id": "Biotechnology: Laboratory Analytical Instruments",
      "name": "Lab Instruments",
-     "ret": 31.5,
-     "vs_spx": 31.83,
+     "ret": 29.44,
+     "vs_spx": 30.85,
      "n": 11,
      "up_pct": 73,
      "top10": true
     },
     {
-     "id": "Hospital/Nursing Management",
-     "name": "Hospital/Nursing Management",
-     "ret": 26.94,
-     "vs_spx": 27.26,
-     "n": 13,
-     "up_pct": 85,
+     "id": "Integrated oil Companies",
+     "name": "Integrated Oil",
+     "ret": 26.53,
+     "vs_spx": 27.93,
+     "n": 15,
+     "up_pct": 80,
      "top10": true
     },
     {
-     "id": "Integrated oil Companies",
-     "name": "Integrated Oil",
-     "ret": 25.72,
-     "vs_spx": 26.05,
-     "n": 15,
-     "up_pct": 80,
+     "id": "Hospital/Nursing Management",
+     "name": "Hospital/Nursing Management",
+     "ret": 24.85,
+     "vs_spx": 26.26,
+     "n": 13,
+     "up_pct": 85,
      "top10": false
     },
     {
      "id": "Computer Software: Prepackaged Software",
      "name": "Software",
-     "ret": 24.14,
-     "vs_spx": 24.47,
+     "ret": 24.15,
+     "vs_spx": 25.56,
      "n": 118,
      "up_pct": 69,
      "top10": false
     },
     {
-     "id": "Broadcasting",
-     "name": "Broadcasting",
-     "ret": 24.09,
-     "vs_spx": 24.42,
-     "n": 10,
-     "up_pct": 90,
-     "top10": false
-    },
-    {
      "id": "Biotechnology: Commercial Physical & Biological Resarch",
      "name": "Biotech: Contract Research",
-     "ret": 22.76,
-     "vs_spx": 23.09,
-     "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
-     "name": "Biotech: Biologics",
-     "ret": 21.97,
-     "vs_spx": 22.29,
-     "n": 39,
-     "up_pct": 59,
-     "top10": false
-    },
-    {
-     "id": "EDP Services",
-     "name": "IT Services",
-     "ret": 19.97,
-     "vs_spx": 20.3,
-     "n": 51,
-     "up_pct": 65,
-     "top10": false
-    },
-    {
-     "id": "Business Services",
-     "name": "Business Services",
-     "ret": 16.72,
-     "vs_spx": 17.05,
-     "n": 47,
-     "up_pct": 68,
-     "top10": false
-    },
-    {
-     "id": "Specialty Insurers",
-     "name": "Specialty Insurers",
-     "ret": 16.46,
-     "vs_spx": 16.79,
-     "n": 20,
-     "up_pct": 65,
-     "top10": false
-    },
-    {
-     "id": "Catalog/Specialty Distribution",
-     "name": "Catalog/Specialty Distribution",
-     "ret": 14.79,
-     "vs_spx": 15.11,
-     "n": 12,
-     "up_pct": 75,
-     "top10": false
-    },
-    {
-     "id": "Medical/Dental Instruments",
-     "name": "Medical/Dental Instruments",
-     "ret": 14.32,
-     "vs_spx": 14.65,
-     "n": 40,
-     "up_pct": 68,
-     "top10": false
-    },
-    {
-     "id": "Diversified Commercial Services",
-     "name": "Diversified Commercial Services",
-     "ret": 12.95,
-     "vs_spx": 13.28,
-     "n": 21,
-     "up_pct": 81,
-     "top10": false
-    },
-    {
-     "id": "Food Distributors",
-     "name": "Food Distributors",
-     "ret": 12.64,
-     "vs_spx": 12.97,
-     "n": 6,
-     "up_pct": 67,
-     "top10": false
-    },
-    {
-     "id": "Marine Transportation",
-     "name": "Marine Transportation",
-     "ret": 12.35,
-     "vs_spx": 12.67,
-     "n": 35,
-     "up_pct": 71,
-     "top10": false
-    },
-    {
-     "id": "Restaurants",
-     "name": "Restaurants",
-     "ret": 11.2,
-     "vs_spx": 11.53,
-     "n": 21,
-     "up_pct": 76,
-     "top10": false
-    },
-    {
-     "id": "Computer Communications Equipment",
-     "name": "Computer Communications Equipment",
-     "ret": 10.81,
-     "vs_spx": 11.14,
+     "ret": 22.9,
+     "vs_spx": 24.3,
      "n": 6,
      "up_pct": 83,
      "top10": false
     },
     {
-     "id": "Package Goods/Cosmetics",
-     "name": "Package Goods/Cosmetics",
-     "ret": 10.76,
-     "vs_spx": 11.08,
-     "n": 11,
-     "up_pct": 91,
+     "id": "Broadcasting",
+     "name": "Broadcasting",
+     "ret": 21.38,
+     "vs_spx": 22.79,
+     "n": 10,
+     "up_pct": 90,
      "top10": false
     },
     {
-     "id": "Medical Specialities",
-     "name": "Medical Specialities",
-     "ret": 8.98,
-     "vs_spx": 9.31,
-     "n": 28,
-     "up_pct": 64,
+     "id": "EDP Services",
+     "name": "IT Services",
+     "ret": 19.66,
+     "vs_spx": 21.06,
+     "n": 51,
+     "up_pct": 65,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Biological Products (No Diagnostic Substances)",
+     "name": "Biotech: Biologics",
+     "ret": 19.61,
+     "vs_spx": 21.01,
+     "n": 39,
+     "up_pct": 59,
+     "top10": false
+    },
+    {
+     "id": "Specialty Insurers",
+     "name": "Specialty Insurers",
+     "ret": 15.57,
+     "vs_spx": 16.98,
+     "n": 20,
+     "up_pct": 60,
+     "top10": false
+    },
+    {
+     "id": "Marine Transportation",
+     "name": "Marine Transportation",
+     "ret": 15.56,
+     "vs_spx": 16.97,
+     "n": 35,
+     "up_pct": 71,
+     "top10": false
+    },
+    {
+     "id": "Catalog/Specialty Distribution",
+     "name": "Catalog/Specialty Distribution",
+     "ret": 15.24,
+     "vs_spx": 16.65,
+     "n": 12,
+     "up_pct": 75,
+     "top10": false
+    },
+    {
+     "id": "Business Services",
+     "name": "Business Services",
+     "ret": 14.01,
+     "vs_spx": 15.42,
+     "n": 47,
+     "up_pct": 66,
+     "top10": false
+    },
+    {
+     "id": "Food Distributors",
+     "name": "Food Distributors",
+     "ret": 13.35,
+     "vs_spx": 14.76,
+     "n": 6,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Computer Communications Equipment",
+     "name": "Computer Communications Equipment",
+     "ret": 12.37,
+     "vs_spx": 13.78,
+     "n": 6,
+     "up_pct": 83,
+     "top10": false
+    },
+    {
+     "id": "Medical/Dental Instruments",
+     "name": "Medical/Dental Instruments",
+     "ret": 11.96,
+     "vs_spx": 13.37,
+     "n": 40,
+     "up_pct": 68,
+     "top10": false
+    },
+    {
+     "id": "Restaurants",
+     "name": "Restaurants",
+     "ret": 10.73,
+     "vs_spx": 12.14,
+     "n": 21,
+     "up_pct": 76,
      "top10": false
     },
     {
      "id": "Department/Specialty Retail Stores",
      "name": "Department/Specialty Retail Stores",
-     "ret": 8.49,
-     "vs_spx": 8.82,
+     "ret": 10.02,
+     "vs_spx": 11.43,
      "n": 13,
      "up_pct": 62,
      "top10": false
     },
     {
-     "id": "Garments and Clothing",
-     "name": "Garments and Clothing",
-     "ret": 7.31,
-     "vs_spx": 7.63,
+     "id": "Package Goods/Cosmetics",
+     "name": "Package Goods/Cosmetics",
+     "ret": 9.98,
+     "vs_spx": 11.38,
+     "n": 11,
+     "up_pct": 82,
+     "top10": false
+    },
+    {
+     "id": "Diversified Commercial Services",
+     "name": "Diversified Commercial Services",
+     "ret": 9.1,
+     "vs_spx": 10.51,
+     "n": 21,
+     "up_pct": 81,
+     "top10": false
+    },
+    {
+     "id": "Oil & Gas Production",
+     "name": "Oil & Gas E&P",
+     "ret": 8.62,
+     "vs_spx": 10.03,
+     "n": 60,
+     "up_pct": 63,
+     "top10": false
+    },
+    {
+     "id": "Meat/Poultry/Fish",
+     "name": "Meat/Poultry/Fish",
+     "ret": 8.54,
+     "vs_spx": 9.94,
      "n": 5,
      "up_pct": 60,
      "top10": false
     },
     {
+     "id": "Medical Specialities",
+     "name": "Medical Specialities",
+     "ret": 7.13,
+     "vs_spx": 8.54,
+     "n": 28,
+     "up_pct": 64,
+     "top10": false
+    },
+    {
      "id": "Cable & Other Pay Television Services",
      "name": "Cable & Pay TV",
-     "ret": 7.04,
-     "vs_spx": 7.37,
+     "ret": 6.68,
+     "vs_spx": 8.09,
      "n": 11,
      "up_pct": 64,
      "top10": false
@@ -2335,44 +2344,80 @@
     {
      "id": "Environmental Services",
      "name": "Environmental Services",
-     "ret": 6.64,
-     "vs_spx": 6.97,
+     "ret": 6.6,
+     "vs_spx": 8.01,
      "n": 6,
      "up_pct": 83,
      "top10": false
     },
     {
-     "id": "Oil & Gas Production",
-     "name": "Oil & Gas E&P",
-     "ret": 5.99,
-     "vs_spx": 6.32,
-     "n": 60,
-     "up_pct": 62,
-     "top10": false
-    },
-    {
      "id": "Railroads",
      "name": "Railroads",
-     "ret": 5.68,
-     "vs_spx": 6.0,
+     "ret": 6.42,
+     "vs_spx": 7.83,
      "n": 7,
      "up_pct": 86,
      "top10": false
     },
     {
-     "id": "Meat/Poultry/Fish",
-     "name": "Meat/Poultry/Fish",
-     "ret": 5.56,
-     "vs_spx": 5.89,
+     "id": "Garments and Clothing",
+     "name": "Garments and Clothing",
+     "ret": 6.35,
+     "vs_spx": 7.76,
      "n": 5,
      "up_pct": 60,
      "top10": false
     },
     {
+     "id": "Services-Misc. Amusement & Recreation",
+     "name": "Leisure & Recreation",
+     "ret": 5.89,
+     "vs_spx": 7.3,
+     "n": 22,
+     "up_pct": 55,
+     "top10": false
+    },
+    {
+     "id": "Steel/Iron Ore",
+     "name": "Steel/Iron Ore",
+     "ret": 5.73,
+     "vs_spx": 7.13,
+     "n": 12,
+     "up_pct": 75,
+     "top10": false
+    },
+    {
+     "id": "Transportation Services",
+     "name": "Transportation Services",
+     "ret": 5.14,
+     "vs_spx": 6.55,
+     "n": 11,
+     "up_pct": 64,
+     "top10": false
+    },
+    {
+     "id": "Other Specialty Stores",
+     "name": "Other Specialty Stores",
+     "ret": 4.73,
+     "vs_spx": 6.14,
+     "n": 15,
+     "up_pct": 53,
+     "top10": false
+    },
+    {
+     "id": "Property-Casualty Insurers",
+     "name": "Property-Casualty Insurers",
+     "ret": 4.71,
+     "vs_spx": 6.11,
+     "n": 49,
+     "up_pct": 59,
+     "top10": false
+    },
+    {
      "id": "Biotechnology: In Vitro & In Vivo Diagnostic Substances",
      "name": "Biotech: Diagnostics",
-     "ret": 5.4,
-     "vs_spx": 5.73,
+     "ret": 4.14,
+     "vs_spx": 5.54,
      "n": 6,
      "up_pct": 50,
      "top10": false
@@ -2380,611 +2425,566 @@
     {
      "id": "Office Equipment/Supplies/Services",
      "name": "Office Equipment/Supplies/Services",
-     "ret": 5.16,
-     "vs_spx": 5.49,
+     "ret": 3.92,
+     "vs_spx": 5.32,
      "n": 7,
      "up_pct": 57,
-     "top10": false
-    },
-    {
-     "id": "Transportation Services",
-     "name": "Transportation Services",
-     "ret": 4.73,
-     "vs_spx": 5.06,
-     "n": 11,
-     "up_pct": 64,
-     "top10": false
-    },
-    {
-     "id": "Services-Misc. Amusement & Recreation",
-     "name": "Leisure & Recreation",
-     "ret": 3.66,
-     "vs_spx": 3.99,
-     "n": 22,
-     "up_pct": 59,
-     "top10": false
-    },
-    {
-     "id": "Other Specialty Stores",
-     "name": "Other Specialty Stores",
-     "ret": 3.66,
-     "vs_spx": 3.99,
-     "n": 15,
-     "up_pct": 60,
-     "top10": false
-    },
-    {
-     "id": "Property-Casualty Insurers",
-     "name": "Property-Casualty Insurers",
-     "ret": 3.61,
-     "vs_spx": 3.93,
-     "n": 49,
-     "up_pct": 59,
-     "top10": false
-    },
-    {
-     "id": "Steel/Iron Ore",
-     "name": "Steel/Iron Ore",
-     "ret": 3.07,
-     "vs_spx": 3.4,
-     "n": 12,
-     "up_pct": 58,
-     "top10": false
-    },
-    {
-     "id": "Oil/Gas Transmission",
-     "name": "Oil/Gas Transmission",
-     "ret": 2.62,
-     "vs_spx": 2.95,
-     "n": 11,
-     "up_pct": 64,
-     "top10": false
-    },
-    {
-     "id": "Medical/Nursing Services",
-     "name": "Medical/Nursing Services",
-     "ret": 1.52,
-     "vs_spx": 1.84,
-     "n": 14,
-     "up_pct": 57,
-     "top10": false
-    },
-    {
-     "id": "Building operators",
-     "name": "Building Operators",
-     "ret": 1.45,
-     "vs_spx": 1.77,
-     "n": 5,
-     "up_pct": 60,
-     "top10": false
-    },
-    {
-     "id": "Food Chains",
-     "name": "Food Chains",
-     "ret": 1.36,
-     "vs_spx": 1.69,
-     "n": 8,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Computer Software: Programming Data Processing",
-     "name": "Software: Data & Cloud",
-     "ret": 1.2,
-     "vs_spx": 1.53,
-     "n": 26,
-     "up_pct": 54,
      "top10": false
     },
     {
      "id": "Beverages (Production/Distribution)",
      "name": "Beverages",
-     "ret": 0.74,
-     "vs_spx": 1.06,
+     "ret": 3.56,
+     "vs_spx": 4.96,
      "n": 18,
-     "up_pct": 50,
+     "up_pct": 56,
      "top10": false
     },
     {
-     "id": "Packaged Foods",
-     "name": "Packaged Foods",
-     "ret": -0.3,
-     "vs_spx": 0.02,
-     "n": 19,
-     "up_pct": 47,
-     "top10": false
-    },
-    {
-     "id": "Finance/Investors Services",
-     "name": "Finance/Investors Services",
-     "ret": -0.42,
-     "vs_spx": -0.1,
-     "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Retail-Auto Dealers and Gas Stations",
-     "name": "Auto Dealers",
-     "ret": -0.57,
-     "vs_spx": -0.25,
-     "n": 13,
-     "up_pct": 46,
-     "top10": false
-    },
-    {
-     "id": "Hotels/Resorts",
-     "name": "Hotels/Resorts",
-     "ret": -0.6,
-     "vs_spx": -0.27,
-     "n": 26,
-     "up_pct": 46,
-     "top10": false
-    },
-    {
-     "id": "Biotechnology: Pharmaceutical Preparations",
-     "name": "Pharma & Biotech",
-     "ret": -0.61,
-     "vs_spx": -0.28,
-     "n": 140,
-     "up_pct": 49,
-     "top10": false
-    },
-    {
-     "id": "Water Supply",
-     "name": "Water Supply",
-     "ret": -0.86,
-     "vs_spx": -0.53,
-     "n": 7,
-     "up_pct": 43,
-     "top10": false
-    },
-    {
-     "id": "Investment Managers",
-     "name": "Investment Managers",
-     "ret": -1.12,
-     "vs_spx": -0.79,
-     "n": 44,
-     "up_pct": 48,
+     "id": "Oil/Gas Transmission",
+     "name": "Oil/Gas Transmission",
+     "ret": 2.46,
+     "vs_spx": 3.87,
+     "n": 11,
+     "up_pct": 64,
      "top10": false
     },
     {
      "id": "Natural Gas Distribution",
      "name": "Natural Gas Distribution",
-     "ret": -1.8,
-     "vs_spx": -1.47,
+     "ret": 2.1,
+     "vs_spx": 3.51,
      "n": 24,
+     "up_pct": 54,
+     "top10": false
+    },
+    {
+     "id": "Packaged Foods",
+     "name": "Packaged Foods",
+     "ret": 1.81,
+     "vs_spx": 3.22,
+     "n": 19,
+     "up_pct": 58,
+     "top10": false
+    },
+    {
+     "id": "Medical/Nursing Services",
+     "name": "Medical/Nursing Services",
+     "ret": 0.73,
+     "vs_spx": 2.13,
+     "n": 14,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Food Chains",
+     "name": "Food Chains",
+     "ret": 0.69,
+     "vs_spx": 2.1,
+     "n": 8,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Building operators",
+     "name": "Building Operators",
+     "ret": 0.31,
+     "vs_spx": 1.71,
+     "n": 5,
+     "up_pct": 60,
+     "top10": false
+    },
+    {
+     "id": "Hotels/Resorts",
+     "name": "Hotels/Resorts",
+     "ret": -0.54,
+     "vs_spx": 0.87,
+     "n": 26,
      "up_pct": 46,
      "top10": false
     },
     {
-     "id": "Fluid Controls",
-     "name": "Fluid Controls",
-     "ret": -2.13,
-     "vs_spx": -1.8,
-     "n": 6,
+     "id": "Computer Software: Programming Data Processing",
+     "name": "Software: Data & Cloud",
+     "ret": -1.02,
+     "vs_spx": 0.39,
+     "n": 26,
      "up_pct": 50,
      "top10": false
     },
     {
-     "id": "Consumer Electronics/Appliances",
-     "name": "Consumer Electronics/Appliances",
-     "ret": -2.14,
-     "vs_spx": -1.81,
-     "n": 11,
-     "up_pct": 36,
-     "top10": false
-    },
-    {
-     "id": "Oil and Gas Field Machinery",
-     "name": "Oil and Gas Field Machinery",
-     "ret": -2.22,
-     "vs_spx": -1.9,
-     "n": 9,
-     "up_pct": 44,
-     "top10": false
-    },
-    {
-     "id": "Computer Manufacturing",
-     "name": "Computer Manufacturing",
-     "ret": -2.73,
-     "vs_spx": -2.4,
-     "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Industrial Specialties",
-     "name": "Industrial Specialties",
-     "ret": -3.78,
-     "vs_spx": -3.46,
-     "n": 18,
-     "up_pct": 44,
-     "top10": false
-    },
-    {
-     "id": "Misc Health and Biotechnology Services",
-     "name": "Misc Health and Biotechnology Services",
-     "ret": -4.1,
-     "vs_spx": -3.77,
-     "n": 5,
-     "up_pct": 40,
-     "top10": false
-    },
-    {
-     "id": "Clothing/Shoe/Accessory Stores",
-     "name": "Clothing/Shoe/Accessory Stores",
-     "ret": -4.18,
-     "vs_spx": -3.86,
-     "n": 9,
-     "up_pct": 33,
-     "top10": false
-    },
-    {
-     "id": "Real Estate Investment Trusts",
-     "name": "REITs",
-     "ret": -4.45,
-     "vs_spx": -4.12,
-     "n": 112,
-     "up_pct": 29,
-     "top10": false
-    },
-    {
-     "id": "Auto Manufacturing",
-     "name": "Auto Manufacturing",
-     "ret": -4.65,
-     "vs_spx": -4.33,
-     "n": 12,
-     "up_pct": 42,
-     "top10": false
-    },
-    {
-     "id": "Recreational Games/Products/Toys",
-     "name": "Recreational Games/Products/Toys",
-     "ret": -5.13,
-     "vs_spx": -4.8,
-     "n": 6,
-     "up_pct": 50,
-     "top10": false
-    },
-    {
-     "id": "Precious Metals",
-     "name": "Precious Metals (guld/silver)",
-     "ret": -5.26,
-     "vs_spx": -4.94,
-     "n": 36,
-     "up_pct": 39,
-     "top10": false
-    },
-    {
-     "id": "RETAIL: Building Materials",
-     "name": "Retail: Building Materials",
-     "ret": -5.49,
-     "vs_spx": -5.16,
-     "n": 9,
-     "up_pct": 44,
-     "top10": false
-    },
-    {
-     "id": "Medicinal Chemicals and Botanical Products",
-     "name": "Medicinal Chemicals",
-     "ret": -5.67,
-     "vs_spx": -5.35,
-     "n": 5,
-     "up_pct": 40,
-     "top10": false
-    },
-    {
-     "id": "Coal Mining",
-     "name": "Coal Mining",
-     "ret": -6.13,
-     "vs_spx": -5.8,
+     "id": "Water Supply",
+     "name": "Water Supply",
+     "ret": -1.03,
+     "vs_spx": 0.38,
      "n": 7,
      "up_pct": 43,
      "top10": false
     },
     {
-     "id": "Containers/Packaging",
-     "name": "Containers/Packaging",
-     "ret": -6.39,
-     "vs_spx": -6.06,
-     "n": 11,
-     "up_pct": 27,
+     "id": "Retail-Auto Dealers and Gas Stations",
+     "name": "Auto Dealers",
+     "ret": -1.31,
+     "vs_spx": 0.09,
+     "n": 13,
+     "up_pct": 38,
      "top10": false
     },
     {
-     "id": "Finance Companies",
-     "name": "Finance Companies",
-     "ret": -6.46,
-     "vs_spx": -6.13,
+     "id": "Consumer Electronics/Appliances",
+     "name": "Consumer Electronics/Appliances",
+     "ret": -1.59,
+     "vs_spx": -0.19,
+     "n": 11,
+     "up_pct": 36,
+     "top10": false
+    },
+    {
+     "id": "Biotechnology: Pharmaceutical Preparations",
+     "name": "Pharma & Biotech",
+     "ret": -1.72,
+     "vs_spx": -0.31,
+     "n": 140,
+     "up_pct": 49,
+     "top10": false
+    },
+    {
+     "id": "Finance/Investors Services",
+     "name": "Finance/Investors Services",
+     "ret": -2.07,
+     "vs_spx": -0.67,
+     "n": 6,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Fluid Controls",
+     "name": "Fluid Controls",
+     "ret": -2.11,
+     "vs_spx": -0.7,
+     "n": 6,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Oil and Gas Field Machinery",
+     "name": "Oil and Gas Field Machinery",
+     "ret": -3.23,
+     "vs_spx": -1.83,
      "n": 9,
-     "up_pct": 11,
+     "up_pct": 44,
+     "top10": false
+    },
+    {
+     "id": "Investment Managers",
+     "name": "Investment Managers",
+     "ret": -3.28,
+     "vs_spx": -1.88,
+     "n": 44,
+     "up_pct": 39,
+     "top10": false
+    },
+    {
+     "id": "Industrial Specialties",
+     "name": "Industrial Specialties",
+     "ret": -3.67,
+     "vs_spx": -2.27,
+     "n": 18,
+     "up_pct": 44,
+     "top10": false
+    },
+    {
+     "id": "Real Estate Investment Trusts",
+     "name": "REITs",
+     "ret": -3.92,
+     "vs_spx": -2.51,
+     "n": 112,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Misc Health and Biotechnology Services",
+     "name": "Misc Health and Biotechnology Services",
+     "ret": -4.64,
+     "vs_spx": -3.24,
+     "n": 5,
+     "up_pct": 20,
+     "top10": false
+    },
+    {
+     "id": "Clothing/Shoe/Accessory Stores",
+     "name": "Clothing/Shoe/Accessory Stores",
+     "ret": -5.03,
+     "vs_spx": -3.63,
+     "n": 9,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Computer Manufacturing",
+     "name": "Computer Manufacturing",
+     "ret": -5.53,
+     "vs_spx": -4.13,
+     "n": 6,
+     "up_pct": 50,
+     "top10": false
+    },
+    {
+     "id": "Coal Mining",
+     "name": "Coal Mining",
+     "ret": -5.55,
+     "vs_spx": -4.14,
+     "n": 7,
+     "up_pct": 43,
+     "top10": false
+    },
+    {
+     "id": "Medicinal Chemicals and Botanical Products",
+     "name": "Medicinal Chemicals",
+     "ret": -5.94,
+     "vs_spx": -4.54,
+     "n": 5,
+     "up_pct": 40,
      "top10": false
     },
     {
      "id": "Telecommunications Equipment",
      "name": "Telecommunications Equipment",
-     "ret": -6.55,
-     "vs_spx": -6.23,
+     "ret": -6.07,
+     "vs_spx": -4.66,
      "n": 40,
-     "up_pct": 30,
-     "top10": false
-    },
-    {
-     "id": "Other Consumer Services",
-     "name": "Other Consumer Services",
-     "ret": -7.08,
-     "vs_spx": -6.75,
-     "n": 22,
      "up_pct": 32,
      "top10": false
     },
     {
-     "id": "Aerospace",
-     "name": "Aerospace",
-     "ret": -7.33,
-     "vs_spx": -7.01,
-     "n": 16,
-     "up_pct": 25,
-     "top10": false
-    },
-    {
-     "id": "Commercial Banks",
-     "name": "Commercial Banks",
-     "ret": -7.48,
-     "vs_spx": -7.16,
-     "n": 27,
-     "up_pct": 19,
-     "top10": false
-    },
-    {
-     "id": "Real Estate",
-     "name": "Real Estate",
-     "ret": -8.04,
-     "vs_spx": -7.72,
-     "n": 25,
-     "up_pct": 40,
-     "top10": false
-    },
-    {
-     "id": "Power Generation",
-     "name": "Power Generation",
-     "ret": -8.41,
-     "vs_spx": -8.08,
-     "n": 17,
-     "up_pct": 12,
-     "top10": false
-    },
-    {
-     "id": "Investment Bankers/Brokers/Service",
-     "name": "Brokers & Investment Banks",
-     "ret": -8.41,
-     "vs_spx": -8.08,
-     "n": 44,
-     "up_pct": 32,
-     "top10": false
-    },
-    {
-     "id": "Accident &Health Insurance",
-     "name": "Accident & Health Insurance",
-     "ret": -8.41,
-     "vs_spx": -8.09,
-     "n": 5,
-     "up_pct": 20,
-     "top10": false
-    },
-    {
-     "id": "Life Insurance",
-     "name": "Life Insurance",
-     "ret": -8.54,
-     "vs_spx": -8.22,
-     "n": 21,
-     "up_pct": 38,
-     "top10": false
-    },
-    {
-     "id": "Electric Utilities: Central",
-     "name": "Electric Utilities",
-     "ret": -8.84,
-     "vs_spx": -8.51,
-     "n": 54,
-     "up_pct": 17,
-     "top10": false
-    },
-    {
-     "id": "Ophthalmic Goods",
-     "name": "Ophthalmic Goods",
-     "ret": -9.16,
-     "vs_spx": -8.83,
+     "id": "Recreational Games/Products/Toys",
+     "name": "Recreational Games/Products/Toys",
+     "ret": -6.26,
+     "vs_spx": -4.85,
      "n": 6,
      "up_pct": 33,
      "top10": false
     },
     {
-     "id": "Forest Products",
-     "name": "Forest Products",
-     "ret": -9.79,
-     "vs_spx": -9.46,
+     "id": "Other Consumer Services",
+     "name": "Other Consumer Services",
+     "ret": -6.3,
+     "vs_spx": -4.89,
+     "n": 22,
+     "up_pct": 32,
+     "top10": false
+    },
+    {
+     "id": "RETAIL: Building Materials",
+     "name": "Retail: Building Materials",
+     "ret": -6.33,
+     "vs_spx": -4.92,
+     "n": 9,
+     "up_pct": 22,
+     "top10": false
+    },
+    {
+     "id": "Real Estate",
+     "name": "Real Estate",
+     "ret": -6.47,
+     "vs_spx": -5.06,
+     "n": 25,
+     "up_pct": 40,
+     "top10": false
+    },
+    {
+     "id": "Auto Manufacturing",
+     "name": "Auto Manufacturing",
+     "ret": -6.69,
+     "vs_spx": -5.28,
+     "n": 12,
+     "up_pct": 42,
+     "top10": false
+    },
+    {
+     "id": "Power Generation",
+     "name": "Power Generation",
+     "ret": -7.07,
+     "vs_spx": -5.67,
+     "n": 17,
+     "up_pct": 18,
+     "top10": false
+    },
+    {
+     "id": "Containers/Packaging",
+     "name": "Containers/Packaging",
+     "ret": -7.56,
+     "vs_spx": -6.16,
+     "n": 11,
+     "up_pct": 27,
+     "top10": false
+    },
+    {
+     "id": "Precious Metals",
+     "name": "Precious Metals (guld/silver)",
+     "ret": -7.82,
+     "vs_spx": -6.41,
+     "n": 36,
+     "up_pct": 36,
+     "top10": false
+    },
+    {
+     "id": "Accident &Health Insurance",
+     "name": "Accident & Health Insurance",
+     "ret": -7.91,
+     "vs_spx": -6.51,
      "n": 5,
-     "up_pct": 20,
+     "up_pct": 40,
+     "top10": false
+    },
+    {
+     "id": "Electric Utilities: Central",
+     "name": "Electric Utilities",
+     "ret": -7.94,
+     "vs_spx": -6.54,
+     "n": 54,
+     "up_pct": 19,
+     "top10": false
+    },
+    {
+     "id": "Life Insurance",
+     "name": "Life Insurance",
+     "ret": -8.58,
+     "vs_spx": -7.17,
+     "n": 21,
+     "up_pct": 38,
+     "top10": false
+    },
+    {
+     "id": "Investment Bankers/Brokers/Service",
+     "name": "Brokers & Investment Banks",
+     "ret": -9.07,
+     "vs_spx": -7.66,
+     "n": 44,
+     "up_pct": 30,
+     "top10": false
+    },
+    {
+     "id": "Commercial Banks",
+     "name": "Commercial Banks",
+     "ret": -9.62,
+     "vs_spx": -8.21,
+     "n": 27,
+     "up_pct": 19,
+     "top10": false
+    },
+    {
+     "id": "Ophthalmic Goods",
+     "name": "Ophthalmic Goods",
+     "ret": -9.64,
+     "vs_spx": -8.23,
+     "n": 6,
+     "up_pct": 33,
+     "top10": false
+    },
+    {
+     "id": "Finance Companies",
+     "name": "Finance Companies",
+     "ret": -9.99,
+     "vs_spx": -8.58,
+     "n": 9,
+     "up_pct": 11,
+     "top10": false
+    },
+    {
+     "id": "Aerospace",
+     "name": "Aerospace",
+     "ret": -11.74,
+     "vs_spx": -10.33,
+     "n": 16,
+     "up_pct": 12,
+     "top10": false
+    },
+    {
+     "id": "Radio And Television Broadcasting And Communications Equipment",
+     "name": "Communications Equipment",
+     "ret": -11.75,
+     "vs_spx": -10.34,
+     "n": 7,
+     "up_pct": 29,
+     "top10": false
+    },
+    {
+     "id": "Military/Government/Technical",
+     "name": "Defense & Government Tech",
+     "ret": -11.76,
+     "vs_spx": -10.35,
+     "n": 28,
+     "up_pct": 29,
      "top10": false
     },
     {
      "id": "Finance: Consumer Services",
      "name": "Consumer Finance",
-     "ret": -11.16,
-     "vs_spx": -10.84,
+     "ret": -12.46,
+     "vs_spx": -11.06,
      "n": 52,
+     "up_pct": 23,
+     "top10": false
+    },
+    {
+     "id": "Auto Parts:O.E.M.",
+     "name": "Auto Parts",
+     "ret": -12.54,
+     "vs_spx": -11.13,
+     "n": 19,
+     "up_pct": 21,
+     "top10": false
+    },
+    {
+     "id": "Forest Products",
+     "name": "Forest Products",
+     "ret": -12.78,
+     "vs_spx": -11.37,
+     "n": 5,
+     "up_pct": 20,
+     "top10": false
+    },
+    {
+     "id": "Industrial Machinery/Components",
+     "name": "Industrial Machinery",
+     "ret": -13.88,
+     "vs_spx": -12.47,
+     "n": 98,
      "up_pct": 27,
      "top10": false
     },
     {
      "id": "Major Chemicals",
      "name": "Major Chemicals",
-     "ret": -11.67,
-     "vs_spx": -11.34,
+     "ret": -14.24,
+     "vs_spx": -12.84,
      "n": 32,
-     "up_pct": 19,
-     "top10": false
-    },
-    {
-     "id": "Auto Parts:O.E.M.",
-     "name": "Auto Parts",
-     "ret": -11.73,
-     "vs_spx": -11.4,
-     "n": 19,
-     "up_pct": 21,
-     "top10": false
-    },
-    {
-     "id": "Military/Government/Technical",
-     "name": "Defense & Government Tech",
-     "ret": -12.26,
-     "vs_spx": -11.94,
-     "n": 28,
-     "up_pct": 29,
-     "top10": false
-    },
-    {
-     "id": "Industrial Machinery/Components",
-     "name": "Industrial Machinery",
-     "ret": -12.52,
-     "vs_spx": -12.19,
-     "n": 98,
-     "up_pct": 33,
-     "top10": false
-    },
-    {
-     "id": "Radio And Television Broadcasting And Communications Equipment",
-     "name": "Communications Equipment",
-     "ret": -12.88,
-     "vs_spx": -12.55,
-     "n": 7,
-     "up_pct": 29,
+     "up_pct": 16,
      "top10": false
     },
     {
      "id": "Apparel",
      "name": "Apparel",
-     "ret": -13.31,
-     "vs_spx": -12.98,
+     "ret": -14.36,
+     "vs_spx": -12.96,
      "n": 11,
      "up_pct": 18,
      "top10": false
     },
     {
-     "id": "Metal Fabrications",
-     "name": "Metal Fabrications",
-     "ret": -14.29,
-     "vs_spx": -13.96,
-     "n": 24,
-     "up_pct": 21,
-     "top10": false
-    },
-    {
      "id": "Air Freight/Delivery Services",
      "name": "Air Freight/Delivery Services",
-     "ret": -14.6,
-     "vs_spx": -14.27,
+     "ret": -15.42,
+     "vs_spx": -14.01,
      "n": 14,
-     "up_pct": 14,
-     "top10": false
-    },
-    {
-     "id": "Oilfield Services/Equipment",
-     "name": "Oilfield Services/Equipment",
-     "ret": -15.33,
-     "vs_spx": -15.0,
-     "n": 9,
-     "up_pct": 11,
+     "up_pct": 21,
      "top10": false
     },
     {
      "id": "Major Banks",
      "name": "Major Banks",
-     "ret": -15.35,
-     "vs_spx": -15.02,
+     "ret": -15.55,
+     "vs_spx": -14.14,
      "n": 130,
      "up_pct": 2,
      "top10": false
     },
     {
+     "id": "Metal Fabrications",
+     "name": "Metal Fabrications",
+     "ret": -15.99,
+     "vs_spx": -14.59,
+     "n": 24,
+     "up_pct": 21,
+     "top10": false
+    },
+    {
      "id": "Building Materials",
      "name": "Building Materials",
-     "ret": -16.99,
-     "vs_spx": -16.66,
+     "ret": -16.29,
+     "vs_spx": -14.89,
      "n": 6,
      "up_pct": 0,
      "top10": false
     },
     {
+     "id": "Oilfield Services/Equipment",
+     "name": "Oilfield Services/Equipment",
+     "ret": -16.36,
+     "vs_spx": -14.96,
+     "n": 9,
+     "up_pct": 11,
+     "top10": false
+    },
+    {
      "id": "Savings Institutions",
      "name": "Savings Institutions",
-     "ret": -17.73,
-     "vs_spx": -17.41,
+     "ret": -18.22,
+     "vs_spx": -16.82,
      "n": 7,
      "up_pct": 14,
-     "top10": false
-    },
-    {
-     "id": "Electronic Components",
-     "name": "Electronic Components",
-     "ret": -18.39,
-     "vs_spx": -18.06,
-     "n": 15,
-     "up_pct": 27,
-     "top10": false
-    },
-    {
-     "id": "Shoe Manufacturing",
-     "name": "Shoe Manufacturing",
-     "ret": -19.03,
-     "vs_spx": -18.7,
-     "n": 7,
-     "up_pct": 29,
-     "top10": false
-    },
-    {
-     "id": "Metal Mining",
-     "name": "Metal Mining",
-     "ret": -19.37,
-     "vs_spx": -19.04,
-     "n": 12,
-     "up_pct": 17,
-     "top10": false
-    },
-    {
-     "id": "Homebuilding",
-     "name": "Homebuilding",
-     "ret": -20.21,
-     "vs_spx": -19.88,
-     "n": 17,
-     "up_pct": 24,
      "top10": false
     },
     {
      "id": "Farming/Seeds/Milling",
      "name": "Farming/Seeds/Milling",
-     "ret": -20.48,
-     "vs_spx": -20.15,
+     "ret": -19.47,
+     "vs_spx": -18.06,
      "n": 7,
      "up_pct": 14,
      "top10": false
     },
     {
+     "id": "Shoe Manufacturing",
+     "name": "Shoe Manufacturing",
+     "ret": -19.57,
+     "vs_spx": -18.16,
+     "n": 7,
+     "up_pct": 29,
+     "top10": false
+    },
+    {
      "id": "Home Furnishings",
      "name": "Home Furnishings",
-     "ret": -20.85,
-     "vs_spx": -20.53,
+     "ret": -19.87,
+     "vs_spx": -18.46,
      "n": 7,
      "up_pct": 43,
      "top10": false
     },
     {
+     "id": "Homebuilding",
+     "name": "Homebuilding",
+     "ret": -20.49,
+     "vs_spx": -19.09,
+     "n": 17,
+     "up_pct": 24,
+     "top10": false
+    },
+    {
+     "id": "Metal Mining",
+     "name": "Metal Mining",
+     "ret": -20.86,
+     "vs_spx": -19.45,
+     "n": 12,
+     "up_pct": 17,
+     "top10": false
+    },
+    {
+     "id": "Electronic Components",
+     "name": "Electronic Components",
+     "ret": -21.2,
+     "vs_spx": -19.79,
+     "n": 15,
+     "up_pct": 27,
+     "top10": false
+    },
+    {
      "id": "Trucking Freight/Courier Services",
      "name": "Trucking Freight/Courier Services",
-     "ret": -23.53,
-     "vs_spx": -23.2,
+     "ret": -23.6,
+     "vs_spx": -22.19,
      "n": 11,
      "up_pct": 9,
      "top10": false
@@ -2992,17 +2992,17 @@
     {
      "id": "Mining & Quarrying of Nonmetallic Minerals (No Fuels)",
      "name": "Nonmetallic Mining",
-     "ret": -24.74,
-     "vs_spx": -24.41,
+     "ret": -26.7,
+     "vs_spx": -25.3,
      "n": 11,
-     "up_pct": 9,
+     "up_pct": 0,
      "top10": false
     },
     {
      "id": "Engineering & Construction",
      "name": "Engineering & Construction",
-     "ret": -27.07,
-     "vs_spx": -26.74,
+     "ret": -28.68,
+     "vs_spx": -27.27,
      "n": 8,
      "up_pct": 0,
      "top10": false
@@ -3010,8 +3010,8 @@
     {
      "id": "Electrical Products",
      "name": "Electrical Products",
-     "ret": -27.18,
-     "vs_spx": -26.86,
+     "ret": -31.05,
+     "vs_spx": -29.65,
      "n": 21,
      "up_pct": 10,
      "top10": false
@@ -3019,8 +3019,8 @@
     {
      "id": "Water Sewer Pipeline Comm & Power Line Construction",
      "name": "Infrastructure Construction",
-     "ret": -35.82,
-     "vs_spx": -35.49,
+     "ret": -37.1,
+     "vs_spx": -35.69,
      "n": 5,
      "up_pct": 0,
      "top10": false
@@ -3028,10 +3028,10 @@
     {
      "id": "Semiconductors",
      "name": "Semiconductors",
-     "ret": -37.63,
-     "vs_spx": -37.31,
+     "ret": -40.81,
+     "vs_spx": -39.4,
      "n": 61,
-     "up_pct": 11,
+     "up_pct": 8,
      "top10": false
     }
    ]
@@ -3044,10 +3044,10 @@
      {
       "t": "IBTA",
       "name": "Ibotta Inc",
-      "rs": 96,
-      "vs_spx_3m": 40.92,
-      "ret_1m": 0.79,
-      "from_high": -12.66,
+      "rs": 97,
+      "vs_spx_3m": 46.05,
+      "ret_1m": 2.38,
+      "from_high": -11.28,
       "over_ma50": true,
       "cap_b": 1.3
      },
@@ -3055,9 +3055,9 @@
       "t": "STGW",
       "name": "Stagwell Inc",
       "rs": 95,
-      "vs_spx_3m": 34.55,
-      "ret_1m": -5.61,
-      "from_high": -9.87,
+      "vs_spx_3m": 36.42,
+      "ret_1m": -4.82,
+      "from_high": -9.12,
       "over_ma50": true,
       "cap_b": 2.6
      },
@@ -3065,31 +3065,97 @@
       "t": "CRTO",
       "name": "Criteo S.A",
       "rs": 94,
-      "vs_spx_3m": 71.44,
-      "ret_1m": 35.56,
-      "from_high": -0.56,
+      "vs_spx_3m": 75.43,
+      "ret_1m": 35.62,
+      "from_high": -0.52,
       "over_ma50": true,
       "cap_b": 1.2
      },
      {
       "t": "WPP",
       "name": "WPP plc",
-      "rs": 88,
-      "vs_spx_3m": 6.78,
-      "ret_1m": -2.15,
-      "from_high": -7.04,
+      "rs": 89,
+      "vs_spx_3m": 8.09,
+      "ret_1m": -2.22,
+      "from_high": -7.11,
       "over_ma50": false,
       "cap_b": 5.5
      },
      {
       "t": "OMC",
       "name": "Omnicom Group Inc",
-      "rs": 79,
-      "vs_spx_3m": 24.17,
-      "ret_1m": -1.77,
-      "from_high": -4.55,
+      "rs": 80,
+      "vs_spx_3m": 26.53,
+      "ret_1m": -1.23,
+      "from_high": -4.02,
       "over_ma50": true,
       "cap_b": 23.9
+     }
+    ]
+   },
+   "Biotechnology: Commercial Physical & Biological Resarch": {
+    "name": "Biotech: Contract Research",
+    "n": 6,
+    "stocks": [
+     {
+      "t": "CRL",
+      "name": "Charles River Laboratories International",
+      "rs": 95,
+      "vs_spx_3m": 25.83,
+      "ret_1m": 7.17,
+      "from_high": -3.86,
+      "over_ma50": true,
+      "cap_b": 15.4
+     },
+     {
+      "t": "ABSI",
+      "name": "Absci Corporation",
+      "rs": 93,
+      "vs_spx_3m": -18.44,
+      "ret_1m": -17.41,
+      "from_high": -34.71,
+      "over_ma50": false,
+      "cap_b": 1.2
+     },
+     {
+      "t": "ICLR",
+      "name": "ICON plc",
+      "rs": 91,
+      "vs_spx_3m": 29.74,
+      "ret_1m": 6.4,
+      "from_high": -0.41,
+      "over_ma50": true,
+      "cap_b": 15.1
+     },
+     {
+      "t": "IQV",
+      "name": "IQVIA Holdings Inc",
+      "rs": 85,
+      "vs_spx_3m": 6.38,
+      "ret_1m": 10.79,
+      "from_high": -1.09,
+      "over_ma50": true,
+      "cap_b": 42.2
+     },
+     {
+      "t": "MEDP",
+      "name": "Medpace Holdings Inc",
+      "rs": 75,
+      "vs_spx_3m": 7.64,
+      "ret_1m": 7.1,
+      "from_high": -6.61,
+      "over_ma50": true,
+      "cap_b": 16.9
+     },
+     {
+      "t": "INCY",
+      "name": "Incyte Corp",
+      "rs": 58,
+      "vs_spx_3m": -3.4,
+      "ret_1m": -6.62,
+      "from_high": -11.87,
+      "over_ma50": false,
+      "cap_b": 24.0
      }
     ]
    },
@@ -3101,19 +3167,19 @@
       "t": "AXGN",
       "name": "Axogen Inc",
       "rs": 97,
-      "vs_spx_3m": 59.73,
-      "ret_1m": 11.73,
-      "from_high": 0.0,
+      "vs_spx_3m": 61.27,
+      "ret_1m": 10.34,
+      "from_high": -1.24,
       "over_ma50": true,
       "cap_b": 3.8
      },
      {
       "t": "CBLL",
       "name": "CeriBell Inc",
-      "rs": 93,
-      "vs_spx_3m": 27.97,
-      "ret_1m": 1.67,
-      "from_high": -4.12,
+      "rs": 94,
+      "vs_spx_3m": 29.58,
+      "ret_1m": 4.35,
+      "from_high": -1.59,
       "over_ma50": true,
       "cap_b": 1.2
      },
@@ -3121,41 +3187,41 @@
       "t": "LIVN",
       "name": "LivaNova PLC",
       "rs": 90,
-      "vs_spx_3m": 28.07,
-      "ret_1m": 1.14,
-      "from_high": -3.79,
+      "vs_spx_3m": 28.5,
+      "ret_1m": 1.09,
+      "from_high": -3.83,
       "over_ma50": true,
       "cap_b": 5.3
      },
      {
       "t": "TMDX",
       "name": "TransMedics Group Inc",
-      "rs": 67,
-      "vs_spx_3m": 22.05,
-      "ret_1m": 1.94,
-      "from_high": -33.75,
+      "rs": 68,
+      "vs_spx_3m": 19.17,
+      "ret_1m": 0.97,
+      "from_high": -34.39,
       "over_ma50": true,
       "cap_b": 3.3
      },
      {
-      "t": "CNMD",
-      "name": "CONMED Corporation",
-      "rs": 65,
-      "vs_spx_3m": -2.11,
-      "ret_1m": -10.43,
-      "from_high": -18.26,
-      "over_ma50": false,
-      "cap_b": 1.3
-     },
-     {
       "t": "MDT",
       "name": "Medtronic plc",
-      "rs": 57,
-      "vs_spx_3m": 8.07,
-      "ret_1m": -1.94,
-      "from_high": -10.86,
+      "rs": 61,
+      "vs_spx_3m": 10.85,
+      "ret_1m": -2.15,
+      "from_high": -11.05,
       "over_ma50": false,
       "cap_b": 115.6
+     },
+     {
+      "t": "CNMD",
+      "name": "CONMED Corporation",
+      "rs": 58,
+      "vs_spx_3m": -7.65,
+      "ret_1m": -15.44,
+      "from_high": -22.83,
+      "over_ma50": false,
+      "cap_b": 1.3
      }
     ]
    },
@@ -3166,18 +3232,18 @@
      {
       "t": "TXG",
       "name": "10x Genomics Inc",
-      "rs": 98,
-      "vs_spx_3m": -16.48,
-      "ret_1m": 25.23,
-      "from_high": -27.57,
+      "rs": 99,
+      "vs_spx_3m": -15.61,
+      "ret_1m": 28.59,
+      "from_high": -25.63,
       "over_ma50": true,
       "cap_b": 8.0
      },
      {
       "t": "RVTY",
       "name": "Revvity Inc",
-      "rs": 92,
-      "vs_spx_3m": 8.21,
+      "rs": 91,
+      "vs_spx_3m": 7.13,
       "ret_1m": 4.5,
       "from_high": -4.64,
       "over_ma50": true,
@@ -3187,9 +3253,9 @@
       "t": "A",
       "name": "Agilent Technologies Inc",
       "rs": 87,
-      "vs_spx_3m": 9.03,
-      "ret_1m": 2.66,
-      "from_high": -1.08,
+      "vs_spx_3m": 9.43,
+      "ret_1m": 2.82,
+      "from_high": -0.93,
       "over_ma50": true,
       "cap_b": 49.5
      },
@@ -3197,69 +3263,69 @@
       "t": "WAT",
       "name": "Waters Corporation",
       "rs": 86,
-      "vs_spx_3m": 13.04,
-      "ret_1m": 5.25,
-      "from_high": -0.4,
+      "vs_spx_3m": 13.18,
+      "ret_1m": 5.34,
+      "from_high": -0.31,
       "over_ma50": true,
       "cap_b": 45.3
      },
      {
       "t": "AVTR",
       "name": "Avantor Inc",
-      "rs": 86,
-      "vs_spx_3m": -3.73,
-      "ret_1m": -3.27,
-      "from_high": -17.99,
+      "rs": 85,
+      "vs_spx_3m": -3.63,
+      "ret_1m": -3.62,
+      "from_high": -18.28,
       "over_ma50": false,
       "cap_b": 8.8
      },
      {
       "t": "MTD",
       "name": "Mettler-Toledo International Inc",
-      "rs": 81,
-      "vs_spx_3m": 12.69,
-      "ret_1m": 0.38,
-      "from_high": -4.28,
+      "rs": 80,
+      "vs_spx_3m": 13.42,
+      "ret_1m": 0.41,
+      "from_high": -4.25,
       "over_ma50": false,
       "cap_b": 31.8
      },
      {
-      "t": "BRKR",
-      "name": "Bruker Corporation",
-      "rs": 72,
-      "vs_spx_3m": -5.13,
-      "ret_1m": 0.91,
-      "from_high": -13.13,
-      "over_ma50": false,
-      "cap_b": 8.4
-     },
-     {
       "t": "ALMR",
       "name": "Alamar Biosciences Inc",
-      "rs": 70,
-      "vs_spx_3m": 10.8,
-      "ret_1m": 22.87,
-      "from_high": -8.26,
+      "rs": 71,
+      "vs_spx_3m": 10.24,
+      "ret_1m": 22.23,
+      "from_high": -8.73,
       "over_ma50": true,
       "cap_b": 2.0
      },
      {
+      "t": "BRKR",
+      "name": "Bruker Corporation",
+      "rs": 69,
+      "vs_spx_3m": -7.21,
+      "ret_1m": 0.38,
+      "from_high": -13.59,
+      "over_ma50": false,
+      "cap_b": 8.4
+     },
+     {
       "t": "BIO",
       "name": "Bio-Rad Laboratories Inc",
-      "rs": 68,
-      "vs_spx_3m": -2.24,
-      "ret_1m": -1.73,
-      "from_high": -8.83,
+      "rs": 64,
+      "vs_spx_3m": -4.3,
+      "ret_1m": -3.54,
+      "from_high": -10.5,
       "over_ma50": false,
       "cap_b": 9.2
      },
      {
       "t": "BRKRP",
       "name": "Bruker Corporation 6.375% Mandatory Conv",
-      "rs": 62,
-      "vs_spx_3m": -6.7,
-      "ret_1m": 0.92,
-      "from_high": -13.0,
+      "rs": 60,
+      "vs_spx_3m": -7.46,
+      "ret_1m": 0.25,
+      "from_high": -13.58,
       "over_ma50": false,
       "cap_b": 61.2
      }
@@ -3272,10 +3338,10 @@
      {
       "t": "ATEN",
       "name": "A10 Networks Inc",
-      "rs": 97,
-      "vs_spx_3m": 85.1,
-      "ret_1m": 42.99,
-      "from_high": -0.39,
+      "rs": 98,
+      "vs_spx_3m": 86.88,
+      "ret_1m": 46.05,
+      "from_high": 0.0,
       "over_ma50": true,
       "cap_b": 3.0
      },
@@ -3283,9 +3349,9 @@
       "t": "EXTR",
       "name": "Extreme Networks Inc",
       "rs": 96,
-      "vs_spx_3m": 61.91,
-      "ret_1m": 29.06,
-      "from_high": -1.33,
+      "vs_spx_3m": 67.96,
+      "ret_1m": 34.34,
+      "from_high": 0.0,
       "over_ma50": true,
       "cap_b": 3.7
      },
@@ -3293,19 +3359,19 @@
       "t": "ANET",
       "name": "Arista Networks Inc",
       "rs": 94,
-      "vs_spx_3m": 18.06,
-      "ret_1m": 34.32,
-      "from_high": 0.0,
+      "vs_spx_3m": 18.37,
+      "ret_1m": 33.19,
+      "from_high": -0.84,
       "over_ma50": true,
       "cap_b": 240.6
      },
      {
       "t": "CSCO",
       "name": "Cisco Systems Inc",
-      "rs": 91,
-      "vs_spx_3m": 27.38,
-      "ret_1m": 36.23,
-      "from_high": -0.77,
+      "rs": 92,
+      "vs_spx_3m": 29.85,
+      "ret_1m": 39.07,
+      "from_high": 0.0,
       "over_ma50": true,
       "cap_b": 466.9
      },
@@ -3313,9 +3379,9 @@
       "t": "FFIV",
       "name": "F5 Inc",
       "rs": 87,
-      "vs_spx_3m": 6.56,
-      "ret_1m": 38.99,
-      "from_high": -6.48,
+      "vs_spx_3m": 7.97,
+      "ret_1m": 41.54,
+      "from_high": -4.76,
       "over_ma50": true,
       "cap_b": 23.4
      },
@@ -3323,117 +3389,11 @@
       "t": "DGII",
       "name": "Digi International Inc",
       "rs": 43,
-      "vs_spx_3m": -20.52,
-      "ret_1m": 6.57,
-      "from_high": -30.3,
+      "vs_spx_3m": -19.25,
+      "ret_1m": 5.79,
+      "from_high": -30.81,
       "over_ma50": false,
       "cap_b": 2.3
-     }
-    ]
-   },
-   "Containers/Packaging": {
-    "name": "Containers/Packaging",
-    "n": 12,
-    "stocks": [
-     {
-      "t": "CCK",
-      "name": "Crown Holdings",
-      "rs": 74,
-      "vs_spx_3m": 17.45,
-      "ret_1m": -2.27,
-      "from_high": -2.31,
-      "over_ma50": true,
-      "cap_b": 12.8
-     },
-     {
-      "t": "BALL",
-      "name": "Ball Corporation",
-      "rs": 71,
-      "vs_spx_3m": 17.83,
-      "ret_1m": -2.61,
-      "from_high": -4.07,
-      "over_ma50": true,
-      "cap_b": 16.3
-     },
-     {
-      "t": "REYN",
-      "name": "Reynolds Consumer Products Inc",
-      "rs": 54,
-      "vs_spx_3m": 11.23,
-      "ret_1m": -8.29,
-      "from_high": -12.51,
-      "over_ma50": false,
-      "cap_b": 5.0
-     },
-     {
-      "t": "PKG",
-      "name": "Packaging Corporation of America",
-      "rs": 53,
-      "vs_spx_3m": 2.77,
-      "ret_1m": -7.36,
-      "from_high": -10.2,
-      "over_ma50": false,
-      "cap_b": 20.8
-     },
-     {
-      "t": "AVY",
-      "name": "Avery Dennison Corporation",
-      "rs": 52,
-      "vs_spx_3m": 5.77,
-      "ret_1m": -8.59,
-      "from_high": -11.0,
-      "over_ma50": false,
-      "cap_b": 13.1
-     },
-     {
-      "t": "GPK",
-      "name": "Graphic Packaging Holding Company",
-      "rs": 51,
-      "vs_spx_3m": 17.69,
-      "ret_1m": -11.26,
-      "from_high": -33.88,
-      "over_ma50": true,
-      "cap_b": 3.0
-     },
-     {
-      "t": "KMB",
-      "name": "Kimberly-Clark Corporation",
-      "rs": 50,
-      "vs_spx_3m": 7.7,
-      "ret_1m": -5.7,
-      "from_high": -10.33,
-      "over_ma50": false,
-      "cap_b": 63.6
-     },
-     {
-      "t": "SLGN",
-      "name": "Silgan Holdings Inc",
-      "rs": 45,
-      "vs_spx_3m": 11.29,
-      "ret_1m": -9.13,
-      "from_high": -20.76,
-      "over_ma50": false,
-      "cap_b": 4.0
-     },
-     {
-      "t": "SW",
-      "name": "Smurfit WestRock plc",
-      "rs": 31,
-      "vs_spx_3m": -9.23,
-      "ret_1m": -9.8,
-      "from_high": -24.15,
-      "over_ma50": false,
-      "cap_b": 19.7
-     },
-     {
-      "t": "SON",
-      "name": "Sonoco Products Company",
-      "rs": 27,
-      "vs_spx_3m": -5.98,
-      "ret_1m": -7.88,
-      "from_high": -25.33,
-      "over_ma50": false,
-      "cap_b": 4.4
      }
     ]
    },
@@ -3444,70 +3404,70 @@
      {
       "t": "PWR",
       "name": "Quanta Services Inc",
-      "rs": 73,
-      "vs_spx_3m": 7.38,
-      "ret_1m": 15.25,
-      "from_high": -14.79,
+      "rs": 74,
+      "vs_spx_3m": 6.33,
+      "ret_1m": 15.26,
+      "from_high": -14.78,
       "over_ma50": true,
       "cap_b": 87.6
      },
      {
       "t": "BBUC",
       "name": "Brookfield Business Corporation",
-      "rs": 46,
-      "vs_spx_3m": 18.02,
-      "ret_1m": 0.31,
-      "from_high": -22.95,
+      "rs": 48,
+      "vs_spx_3m": 19.53,
+      "ret_1m": 1.25,
+      "from_high": -22.24,
       "over_ma50": true,
       "cap_b": 5.6
      },
      {
       "t": "AMRC",
       "name": "Ameresco Inc",
-      "rs": 36,
-      "vs_spx_3m": 17.16,
-      "ret_1m": 8.35,
-      "from_high": -36.84,
+      "rs": 37,
+      "vs_spx_3m": 14.64,
+      "ret_1m": 9.53,
+      "from_high": -36.16,
       "over_ma50": true,
       "cap_b": 1.0
      },
      {
       "t": "EME",
       "name": "EMCOR Group Inc",
-      "rs": 34,
+      "rs": 35,
       "vs_spx_3m": -6.04,
-      "ret_1m": 9.03,
-      "from_high": -26.65,
+      "ret_1m": 8.37,
+      "from_high": -27.09,
       "over_ma50": true,
       "cap_b": 28.0
      },
      {
       "t": "AGX",
       "name": "Argan Inc",
-      "rs": 18,
-      "vs_spx_3m": 5.43,
-      "ret_1m": 23.37,
-      "from_high": -54.67,
+      "rs": 17,
+      "vs_spx_3m": -0.57,
+      "ret_1m": 23.53,
+      "from_high": -54.62,
       "over_ma50": true,
       "cap_b": 4.2
      },
      {
       "t": "FIX",
       "name": "Comfort Systems USA Inc",
-      "rs": 15,
-      "vs_spx_3m": -24.95,
-      "ret_1m": 5.08,
-      "from_high": -42.61,
+      "rs": 16,
+      "vs_spx_3m": -25.25,
+      "ret_1m": 4.88,
+      "from_high": -42.72,
       "over_ma50": true,
       "cap_b": 38.6
      },
      {
       "t": "LGN",
       "name": "Legence Corp",
-      "rs": 7,
-      "vs_spx_3m": -21.39,
-      "ret_1m": 15.2,
-      "from_high": -60.79,
+      "rs": 6,
+      "vs_spx_3m": -24.02,
+      "ret_1m": 11.58,
+      "from_high": -62.02,
       "over_ma50": true,
       "cap_b": 3.8
      },
@@ -3515,345 +3475,223 @@
       "t": "IESC",
       "name": "IES Holdings Inc",
       "rs": 4,
-      "vs_spx_3m": -42.05,
-      "ret_1m": -1.89,
-      "from_high": -55.85,
+      "vs_spx_3m": -43.11,
+      "ret_1m": -3.31,
+      "from_high": -56.49,
       "over_ma50": false,
       "cap_b": 6.8
      }
     ]
    },
-   "Environmental Services": {
-    "name": "Environmental Services",
-    "n": 6,
+   "Integrated oil Companies": {
+    "name": "Integrated Oil",
+    "n": 15,
     "stocks": [
      {
-      "t": "RSG",
-      "name": "Republic Services Inc",
+      "t": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "rs": 93,
+      "vs_spx_3m": -0.29,
+      "ret_1m": 4.66,
+      "from_high": -22.34,
+      "over_ma50": false,
+      "cap_b": 91.3
+     },
+     {
+      "t": "VLO",
+      "name": "Valero Energy Corporation",
+      "rs": 93,
+      "vs_spx_3m": 1.07,
+      "ret_1m": 14.67,
+      "from_high": -17.85,
+      "over_ma50": true,
+      "cap_b": 91.3
+     },
+     {
+      "t": "PSX",
+      "name": "Phillips 66",
+      "rs": 92,
+      "vs_spx_3m": 7.46,
+      "ret_1m": 8.15,
+      "from_high": -11.92,
+      "over_ma50": true,
+      "cap_b": 89.7
+     },
+     {
+      "t": "PBF",
+      "name": "PBF Energy Inc",
+      "rs": 91,
+      "vs_spx_3m": -10.22,
+      "ret_1m": 12.76,
+      "from_high": -28.93,
+      "over_ma50": false,
+      "cap_b": 6.5
+     },
+     {
+      "t": "COP",
+      "name": "ConocoPhillips",
+      "rs": 82,
+      "vs_spx_3m": 14.91,
+      "ret_1m": 2.02,
+      "from_high": -9.39,
+      "over_ma50": true,
+      "cap_b": 145.5
+     },
+     {
+      "t": "DK",
+      "name": "Delek US Holdings Inc",
+      "rs": 81,
+      "vs_spx_3m": -11.51,
+      "ret_1m": 9.11,
+      "from_high": -28.5,
+      "over_ma50": false,
+      "cap_b": 3.1
+     },
+     {
+      "t": "SU",
+      "name": "Suncor Energy  Inc",
+      "rs": 78,
+      "vs_spx_3m": 5.98,
+      "ret_1m": 6.6,
+      "from_high": -13.09,
+      "over_ma50": false,
+      "cap_b": 72.7
+     },
+     {
+      "t": "CVX",
+      "name": "Chevron Corporation",
       "rs": 76,
-      "vs_spx_3m": 21.32,
-      "ret_1m": -0.97,
-      "from_high": -1.86,
+      "vs_spx_3m": 8.91,
+      "ret_1m": 1.26,
+      "from_high": -8.66,
       "over_ma50": true,
-      "cap_b": 73.4
+      "cap_b": 376.3
      },
      {
-      "t": "CWST",
-      "name": "Casella Waste Systems Inc",
-      "rs": 72,
-      "vs_spx_3m": 23.67,
-      "ret_1m": -2.14,
-      "from_high": -8.67,
-      "over_ma50": true,
-      "cap_b": 6.1
-     },
-     {
-      "t": "WM",
-      "name": "Waste Management Inc",
-      "rs": 69,
-      "vs_spx_3m": 21.23,
-      "ret_1m": -1.42,
-      "from_high": -1.74,
-      "over_ma50": true,
-      "cap_b": 94.0
-     },
-     {
-      "t": "WCN",
-      "name": "Waste Connections Inc",
-      "rs": 61,
-      "vs_spx_3m": 15.77,
-      "ret_1m": -5.89,
-      "from_high": -11.17,
+      "t": "EQNR",
+      "name": "Equinor ASA",
+      "rs": 75,
+      "vs_spx_3m": -0.24,
+      "ret_1m": 2.53,
+      "from_high": -18.62,
       "over_ma50": false,
-      "cap_b": 42.6
+      "cap_b": 89.2
      },
      {
-      "t": "CLH",
-      "name": "Clean Harbors Inc",
-      "rs": 51,
-      "vs_spx_3m": -3.17,
-      "ret_1m": -1.07,
-      "from_high": -10.44,
+      "t": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "rs": 65,
+      "vs_spx_3m": 4.58,
+      "ret_1m": 1.66,
+      "from_high": -13.04,
       "over_ma50": false,
-      "cap_b": 14.9
-     },
-     {
-      "t": "GFL",
-      "name": "GFL Environmental Inc",
-      "rs": 45,
-      "vs_spx_3m": -0.02,
-      "ret_1m": -7.25,
-      "from_high": -13.8,
-      "over_ma50": false,
-      "cap_b": 17.5
+      "cap_b": 598.3
      }
     ]
    },
-   "Hospital/Nursing Management": {
-    "name": "Hospital/Nursing Management",
-    "n": 13,
+   "Marine Transportation": {
+    "name": "Marine Transportation",
+    "n": 35,
     "stocks": [
      {
-      "t": "SGRY",
-      "name": "Surgery Partners Inc",
+      "t": "ECO",
+      "name": "Okeanis Eco Tankers Corp",
       "rs": 97,
-      "vs_spx_3m": 90.94,
-      "ret_1m": 2.92,
-      "from_high": -1.11,
+      "vs_spx_3m": 23.09,
+      "ret_1m": 18.16,
+      "from_high": -5.69,
+      "over_ma50": true,
+      "cap_b": 2.8
+     },
+     {
+      "t": "FRO",
+      "name": "Frontline Plc",
+      "rs": 95,
+      "vs_spx_3m": 14.49,
+      "ret_1m": 13.79,
+      "from_high": -8.38,
+      "over_ma50": true,
+      "cap_b": 9.2
+     },
+     {
+      "t": "CMBT",
+      "name": "CMB.TECH NV",
+      "rs": 95,
+      "vs_spx_3m": 18.22,
+      "ret_1m": 21.9,
+      "from_high": 0.0,
+      "over_ma50": true,
+      "cap_b": 5.1
+     },
+     {
+      "t": "INSW",
+      "name": "International Seaways Inc",
+      "rs": 95,
+      "vs_spx_3m": 10.82,
+      "ret_1m": 15.19,
+      "from_high": -5.52,
+      "over_ma50": true,
+      "cap_b": 4.6
+     },
+     {
+      "t": "TRMD",
+      "name": "TORM plc",
+      "rs": 94,
+      "vs_spx_3m": 16.19,
+      "ret_1m": 20.5,
+      "from_high": -5.49,
       "over_ma50": true,
       "cap_b": 3.4
      },
      {
-      "t": "ARDT",
-      "name": "Ardent Health Inc",
-      "rs": 97,
-      "vs_spx_3m": 76.6,
-      "ret_1m": 10.15,
-      "from_high": -0.38,
+      "t": "NAT",
+      "name": "Nordic American Tankers Limited",
+      "rs": 94,
+      "vs_spx_3m": 6.16,
+      "ret_1m": 25.85,
+      "from_high": -6.94,
       "over_ma50": true,
-      "cap_b": 2.4
+      "cap_b": 1.2
      },
      {
-      "t": "THC",
-      "name": "Tenet Healthcare Corporation",
+      "t": "DHT",
+      "name": "DHT Holdings",
       "rs": 93,
-      "vs_spx_3m": 24.06,
-      "ret_1m": 8.59,
-      "from_high": -0.16,
+      "vs_spx_3m": 17.04,
+      "ret_1m": 16.45,
+      "from_high": -4.4,
       "over_ma50": true,
-      "cap_b": 22.5
+      "cap_b": 3.5
      },
      {
-      "t": "PACS",
-      "name": "PACS Group Inc",
-      "rs": 90,
-      "vs_spx_3m": 22.57,
-      "ret_1m": 10.78,
-      "from_high": -1.12,
+      "t": "TEN",
+      "name": "Tsakos Energy Navigation Ltd",
+      "rs": 92,
+      "vs_spx_3m": 10.12,
+      "ret_1m": 8.37,
+      "from_high": -10.96,
       "over_ma50": true,
-      "cap_b": 7.4
+      "cap_b": 1.2
      },
      {
-      "t": "HCSG",
-      "name": "Healthcare Services Group Inc",
-      "rs": 86,
-      "vs_spx_3m": 31.11,
-      "ret_1m": 4.08,
-      "from_high": -0.11,
+      "t": "NMM",
+      "name": "Navios Maritime Partners LP Common",
+      "rs": 92,
+      "vs_spx_3m": 13.48,
+      "ret_1m": 18.26,
+      "from_high": 0.0,
       "over_ma50": true,
-      "cap_b": 1.7
+      "cap_b": 2.5
      },
      {
-      "t": "SNDA",
-      "name": "Sonida Senior Living Inc",
-      "rs": 77,
-      "vs_spx_3m": 15.18,
-      "ret_1m": 18.08,
-      "from_high": -2.51,
+      "t": "LPG",
+      "name": "Dorian LPG Ltd",
+      "rs": 92,
+      "vs_spx_3m": -1.82,
+      "ret_1m": 11.85,
+      "from_high": -12.09,
       "over_ma50": true,
-      "cap_b": 1.9
-     },
-     {
-      "t": "MD",
-      "name": "Pediatrix Medical Group Inc",
-      "rs": 76,
-      "vs_spx_3m": 10.4,
-      "ret_1m": -9.56,
-      "from_high": -15.52,
-      "over_ma50": false,
-      "cap_b": 2.2
-     },
-     {
-      "t": "HCA",
-      "name": "HCA Healthcare Inc",
-      "rs": 76,
-      "vs_spx_3m": 22.31,
-      "ret_1m": 2.57,
-      "from_high": -5.74,
-      "over_ma50": true,
-      "cap_b": 98.3
-     },
-     {
-      "t": "EHC",
-      "name": "Encompass Health Corporation",
-      "rs": 75,
-      "vs_spx_3m": 6.3,
-      "ret_1m": -8.46,
-      "from_high": -10.57,
-      "over_ma50": false,
-      "cap_b": 12.3
-     },
-     {
-      "t": "ENSG",
-      "name": "The Ensign Group Inc",
-      "rs": 71,
-      "vs_spx_3m": 17.39,
-      "ret_1m": 8.4,
-      "from_high": -6.96,
-      "over_ma50": true,
-      "cap_b": 11.1
-     }
-    ]
-   },
-   "Meat/Poultry/Fish": {
-    "name": "Meat/Poultry/Fish",
-    "n": 5,
-    "stocks": [
-     {
-      "t": "TSN",
-      "name": "Tyson Foods Inc",
-      "rs": 72,
-      "vs_spx_3m": 29.3,
-      "ret_1m": 1.39,
-      "from_high": -6.79,
-      "over_ma50": true,
-      "cap_b": 21.9
-     },
-     {
-      "t": "JBS",
-      "name": "JBS N.V",
-      "rs": 53,
-      "vs_spx_3m": 20.6,
-      "ret_1m": 9.52,
-      "from_high": -26.28,
-      "over_ma50": true,
-      "cap_b": 14.4
-     },
-     {
-      "t": "PPC",
-      "name": "Pilgrim's Pride Corporation",
-      "rs": 39,
-      "vs_spx_3m": 12.25,
-      "ret_1m": 3.7,
-      "from_high": -30.16,
-      "over_ma50": true,
-      "cap_b": 7.1
-     },
-     {
-      "t": "SFD",
-      "name": "Smithfield Foods Inc",
-      "rs": 19,
-      "vs_spx_3m": 2.17,
-      "ret_1m": -1.05,
-      "from_high": -36.19,
-      "over_ma50": true,
-      "cap_b": 7.2
-     },
-     {
-      "t": "HRL",
-      "name": "Hormel Foods Corporation",
-      "rs": 17,
-      "vs_spx_3m": -1.68,
-      "ret_1m": -16.68,
-      "from_high": -28.59,
-      "over_ma50": false,
-      "cap_b": 10.3
-     }
-    ]
-   },
-   "Military/Government/Technical": {
-    "name": "Defense & Government Tech",
-    "n": 28,
-    "stocks": [
-     {
-      "t": "ATRO",
-      "name": "Astronics Corporation",
-      "rs": 82,
-      "vs_spx_3m": 12.9,
-      "ret_1m": 23.32,
-      "from_high": -20.82,
-      "over_ma50": true,
-      "cap_b": 3.0
-     },
-     {
-      "t": "LOAR",
-      "name": "Loar Holdings Inc",
-      "rs": 81,
-      "vs_spx_3m": 28.51,
-      "ret_1m": 18.49,
-      "from_high": -2.26,
-      "over_ma50": true,
-      "cap_b": 7.2
-     },
-     {
-      "t": "STN",
-      "name": "Stantec Inc",
-      "rs": 79,
-      "vs_spx_3m": 36.04,
-      "ret_1m": 4.18,
-      "from_high": -11.21,
-      "over_ma50": true,
-      "cap_b": 9.8
-     },
-     {
-      "t": "LMT",
-      "name": "Lockheed Martin Corporation",
-      "rs": 78,
-      "vs_spx_3m": 23.9,
-      "ret_1m": 2.93,
-      "from_high": -7.85,
-      "over_ma50": true,
-      "cap_b": 135.8
-     },
-     {
-      "t": "ARXS",
-      "name": "Arxis Inc",
-      "rs": 78,
-      "vs_spx_3m": 20.33,
-      "ret_1m": 7.71,
-      "from_high": -5.68,
-      "over_ma50": true,
-      "cap_b": 22.9
-     },
-     {
-      "t": "ESLT",
-      "name": "Elbit Systems Ltd",
-      "rs": 77,
-      "vs_spx_3m": 22.19,
-      "ret_1m": 21.93,
-      "from_high": -17.61,
-      "over_ma50": true,
-      "cap_b": 38.1
-     },
-     {
-      "t": "ACM",
-      "name": "AECOM",
-      "rs": 69,
-      "vs_spx_3m": 38.99,
-      "ret_1m": -4.39,
-      "from_high": -22.5,
-      "over_ma50": true,
-      "cap_b": 10.5
-     },
-     {
-      "t": "J",
-      "name": "Jacobs Solutions Inc",
-      "rs": 66,
-      "vs_spx_3m": 9.62,
-      "ret_1m": 0.16,
-      "from_high": -8.39,
-      "over_ma50": false,
-      "cap_b": 16.6
-     },
-     {
-      "t": "GVA",
-      "name": "Granite Construction Incorporated",
-      "rs": 65,
-      "vs_spx_3m": 21.18,
-      "ret_1m": 8.59,
-      "from_high": -15.08,
-      "over_ma50": true,
-      "cap_b": 5.8
-     },
-     {
-      "t": "TTEK",
-      "name": "Tetra Tech Inc",
-      "rs": 64,
-      "vs_spx_3m": 6.92,
-      "ret_1m": -7.5,
-      "from_high": -17.77,
-      "over_ma50": false,
-      "cap_b": 8.6
+      "cap_b": 1.8
      }
     ]
    },
@@ -3864,90 +3702,90 @@
      {
       "t": "WBI",
       "name": "WaterBridge Infrastructure LLC",
-      "rs": 81,
-      "vs_spx_3m": 18.38,
-      "ret_1m": 23.47,
-      "from_high": -8.17,
+      "rs": 84,
+      "vs_spx_3m": 21.43,
+      "ret_1m": 24.47,
+      "from_high": -7.43,
       "over_ma50": true,
       "cap_b": 3.3
      },
      {
       "t": "WTTR",
       "name": "Select Water Solutions Inc",
-      "rs": 53,
-      "vs_spx_3m": -13.37,
-      "ret_1m": 6.21,
-      "from_high": -24.66,
+      "rs": 57,
+      "vs_spx_3m": -9.12,
+      "ret_1m": 6.84,
+      "from_high": -24.21,
       "over_ma50": true,
       "cap_b": 2.1
      },
      {
       "t": "SLB",
       "name": "SLB Limited",
-      "rs": 47,
-      "vs_spx_3m": -4.41,
-      "ret_1m": -4.47,
-      "from_high": -21.13,
+      "rs": 51,
+      "vs_spx_3m": -0.78,
+      "ret_1m": -3.95,
+      "from_high": -20.7,
       "over_ma50": false,
       "cap_b": 61.7
      },
      {
       "t": "HAL",
       "name": "Halliburton Company",
-      "rs": 34,
-      "vs_spx_3m": -0.35,
-      "ret_1m": -3.77,
-      "from_high": -27.48,
+      "rs": 40,
+      "vs_spx_3m": 3.59,
+      "ret_1m": -2.69,
+      "from_high": -26.66,
       "over_ma50": false,
       "cap_b": 22.3
      },
      {
       "t": "NESR",
       "name": "National Energy Services Reunited Corp",
-      "rs": 32,
-      "vs_spx_3m": -23.91,
-      "ret_1m": 9.96,
-      "from_high": -40.43,
+      "rs": 39,
+      "vs_spx_3m": -14.77,
+      "ret_1m": 9.86,
+      "from_high": -40.48,
       "over_ma50": true,
       "cap_b": 1.9
      },
      {
       "t": "OII",
       "name": "Oceaneering International Inc",
-      "rs": 30,
-      "vs_spx_3m": -23.45,
-      "ret_1m": -1.18,
-      "from_high": -38.14,
+      "rs": 36,
+      "vs_spx_3m": -19.71,
+      "ret_1m": 0.06,
+      "from_high": -37.37,
       "over_ma50": false,
       "cap_b": 3.1
      },
      {
-      "t": "HOS",
-      "name": "Hornbeck Offshore Services Inc",
-      "rs": 6,
-      "vs_spx_3m": -25.81,
-      "ret_1m": 1.45,
-      "from_high": -47.08,
-      "over_ma50": false,
-      "cap_b": 1.2
-     },
-     {
       "t": "XPRO",
       "name": "Expro Ltd",
-      "rs": 6,
-      "vs_spx_3m": -30.23,
-      "ret_1m": -12.75,
-      "from_high": -42.99,
+      "rs": 7,
+      "vs_spx_3m": -27.09,
+      "ret_1m": -10.73,
+      "from_high": -41.67,
       "over_ma50": false,
       "cap_b": 1.1
+     },
+     {
+      "t": "HOS",
+      "name": "Hornbeck Offshore Services Inc",
+      "rs": 7,
+      "vs_spx_3m": -23.71,
+      "ret_1m": 1.27,
+      "from_high": -47.17,
+      "over_ma50": false,
+      "cap_b": 1.2
      },
      {
       "t": "LBRT",
       "name": "Liberty Energy Inc",
       "rs": 3,
-      "vs_spx_3m": -25.7,
-      "ret_1m": 9.38,
-      "from_high": -60.48,
+      "vs_spx_3m": -24.49,
+      "ret_1m": 8.08,
+      "from_high": -60.95,
       "over_ma50": false,
       "cap_b": 1.7
      }
@@ -3961,9 +3799,9 @@
       "t": "BAH",
       "name": "Booz Allen Hamilton Holding Corporation",
       "rs": 94,
-      "vs_spx_3m": 57.15,
-      "ret_1m": 21.46,
-      "from_high": -1.68,
+      "vs_spx_3m": 59.5,
+      "ret_1m": 22.27,
+      "from_high": -1.02,
       "over_ma50": true,
       "cap_b": 12.3
      },
@@ -3971,29 +3809,29 @@
       "t": "EXPO",
       "name": "Exponent Inc",
       "rs": 93,
-      "vs_spx_3m": 50.04,
-      "ret_1m": 2.29,
-      "from_high": -0.53,
+      "vs_spx_3m": 48.84,
+      "ret_1m": 1.65,
+      "from_high": -1.15,
       "over_ma50": true,
       "cap_b": 4.4
      },
      {
       "t": "FCN",
       "name": "FTI Consulting Inc",
-      "rs": 91,
-      "vs_spx_3m": 60.67,
-      "ret_1m": -2.06,
-      "from_high": -2.98,
+      "rs": 90,
+      "vs_spx_3m": 58.69,
+      "ret_1m": -3.51,
+      "from_high": -4.42,
       "over_ma50": true,
       "cap_b": 5.7
      },
      {
       "t": "HURN",
       "name": "Huron Consulting Group Inc",
-      "rs": 89,
-      "vs_spx_3m": 18.21,
-      "ret_1m": 1.6,
-      "from_high": -8.93,
+      "rs": 90,
+      "vs_spx_3m": 19.35,
+      "ret_1m": 1.67,
+      "from_high": -8.86,
       "over_ma50": true,
       "cap_b": 2.8
      },
@@ -4001,137 +3839,61 @@
       "t": "AMN",
       "name": "AMN Healthcare Services",
       "rs": 86,
-      "vs_spx_3m": -5.11,
-      "ret_1m": -11.76,
-      "from_high": -36.12,
+      "vs_spx_3m": -5.84,
+      "ret_1m": -10.83,
+      "from_high": -35.45,
       "over_ma50": false,
       "cap_b": 1.2
      },
      {
       "t": "G",
       "name": "Genpact Limited",
-      "rs": 84,
-      "vs_spx_3m": 36.26,
-      "ret_1m": -3.97,
-      "from_high": -10.3,
+      "rs": 85,
+      "vs_spx_3m": 38.18,
+      "ret_1m": -3.75,
+      "from_high": -10.1,
       "over_ma50": true,
       "cap_b": 7.0
+     },
+     {
+      "t": "EFOR",
+      "name": "Everforth Inc",
+      "rs": 81,
+      "vs_spx_3m": 17.3,
+      "ret_1m": 9.04,
+      "from_high": -29.82,
+      "over_ma50": true,
+      "cap_b": 1.4
      },
      {
       "t": "GIB",
       "name": "CGI Inc",
       "rs": 79,
-      "vs_spx_3m": 30.04,
-      "ret_1m": 2.49,
-      "from_high": -9.65,
+      "vs_spx_3m": 31.19,
+      "ret_1m": 3.18,
+      "from_high": -9.04,
       "over_ma50": true,
       "cap_b": 17.3
      },
      {
-      "t": "EFOR",
-      "name": "Everforth Inc",
-      "rs": 78,
-      "vs_spx_3m": 15.78,
-      "ret_1m": 7.47,
-      "from_high": -30.84,
-      "over_ma50": true,
-      "cap_b": 1.4
-     },
-     {
       "t": "MAN",
       "name": "ManpowerGroup",
-      "rs": 73,
-      "vs_spx_3m": -19.83,
-      "ret_1m": -8.04,
-      "from_high": -30.58,
+      "rs": 76,
+      "vs_spx_3m": -17.74,
+      "ret_1m": -6.44,
+      "from_high": -29.37,
       "over_ma50": false,
       "cap_b": 2.0
      },
      {
       "t": "NSP",
       "name": "Insperity Inc",
-      "rs": 70,
-      "vs_spx_3m": -3.76,
-      "ret_1m": -12.46,
-      "from_high": -20.11,
+      "rs": 69,
+      "vs_spx_3m": -3.03,
+      "ret_1m": -12.62,
+      "from_high": -20.26,
       "over_ma50": false,
       "cap_b": 1.6
-     }
-    ]
-   },
-   "Radio And Television Broadcasting And Communications Equipment": {
-    "name": "Communications Equipment",
-    "n": 7,
-    "stocks": [
-     {
-      "t": "UI",
-      "name": "Ubiquiti Inc",
-      "rs": 93,
-      "vs_spx_3m": 56.19,
-      "ret_1m": 28.31,
-      "from_high": -22.11,
-      "over_ma50": true,
-      "cap_b": 43.7
-     },
-     {
-      "t": "MSI",
-      "name": "Motorola Solutions Inc",
-      "rs": 90,
-      "vs_spx_3m": 29.57,
-      "ret_1m": 4.58,
-      "from_high": 0.0,
-      "over_ma50": true,
-      "cap_b": 89.7
-     },
-     {
-      "t": "ERIC",
-      "name": "Ericsson",
-      "rs": 58,
-      "vs_spx_3m": 17.01,
-      "ret_1m": 2.1,
-      "from_high": -22.2,
-      "over_ma50": true,
-      "cap_b": 33.0
-     },
-     {
-      "t": "HLIT",
-      "name": "Harmonic Inc",
-      "rs": 49,
-      "vs_spx_3m": 7.69,
-      "ret_1m": 8.79,
-      "from_high": -35.59,
-      "over_ma50": true,
-      "cap_b": 1.1
-     },
-     {
-      "t": "QCOM",
-      "name": "QUALCOMM Incorporated",
-      "rs": 40,
-      "vs_spx_3m": -8.77,
-      "ret_1m": -8.29,
-      "from_high": -34.5,
-      "over_ma50": false,
-      "cap_b": 156.1
-     },
-     {
-      "t": "NOK",
-      "name": "Nokia Corporation Sponsored",
-      "rs": 28,
-      "vs_spx_3m": -15.15,
-      "ret_1m": 8.58,
-      "from_high": -51.16,
-      "over_ma50": true,
-      "cap_b": 42.8
-     },
-     {
-      "t": "PL",
-      "name": "Planet Labs PBC",
-      "rs": 2,
-      "vs_spx_3m": -24.14,
-      "ret_1m": 8.3,
-      "from_high": -76.4,
-      "over_ma50": false,
-      "cap_b": 4.3
      }
     ]
    },
@@ -4142,70 +3904,70 @@
      {
       "t": "CSX",
       "name": "CSX Corporation",
-      "rs": 73,
-      "vs_spx_3m": 10.07,
-      "ret_1m": -3.04,
-      "from_high": -6.41,
+      "rs": 74,
+      "vs_spx_3m": 10.47,
+      "ret_1m": -2.43,
+      "from_high": -5.82,
       "over_ma50": false,
       "cap_b": 86.7
-     },
-     {
-      "t": "CP",
-      "name": "Canadian Pacific Kansas City Limited",
-      "rs": 71,
-      "vs_spx_3m": 11.84,
-      "ret_1m": -0.2,
-      "from_high": -3.04,
-      "over_ma50": true,
-      "cap_b": 76.4
      },
      {
       "t": "UNP",
       "name": "Union Pacific Corporation",
       "rs": 71,
-      "vs_spx_3m": 10.4,
-      "ret_1m": -1.67,
-      "from_high": -5.7,
+      "vs_spx_3m": 10.7,
+      "ret_1m": -1.48,
+      "from_high": -5.52,
       "over_ma50": false,
       "cap_b": 166.1
      },
      {
+      "t": "CP",
+      "name": "Canadian Pacific Kansas City Limited",
+      "rs": 71,
+      "vs_spx_3m": 11.54,
+      "ret_1m": -0.65,
+      "from_high": -3.48,
+      "over_ma50": true,
+      "cap_b": 76.4
+     },
+     {
       "t": "WAB",
       "name": "Westinghouse Air Brake Technologies Corp",
-      "rs": 67,
-      "vs_spx_3m": 2.74,
-      "ret_1m": -2.06,
-      "from_high": -5.14,
+      "rs": 68,
+      "vs_spx_3m": 3.21,
+      "ret_1m": -2.1,
+      "from_high": -5.19,
       "over_ma50": true,
       "cap_b": 46.4
      },
      {
       "t": "CNI",
       "name": "Canadian National Railway Company",
-      "rs": 67,
-      "vs_spx_3m": 6.31,
-      "ret_1m": -1.21,
-      "from_high": -4.65,
-      "over_ma50": true,
+      "rs": 68,
+      "vs_spx_3m": 6.69,
+      "ret_1m": -1.45,
+      "from_high": -4.88,
+      "over_ma50": false,
       "cap_b": 71.2
      },
      {
       "t": "NSC",
       "name": "Norfolk Southern Corporation",
-      "rs": 65,
-      "vs_spx_3m": 10.42,
-      "ret_1m": 2.21,
-      "from_high": -5.2,
+      "rs": 66,
+      "vs_spx_3m": 10.62,
+      "ret_1m": 2.26,
+      "from_high": -5.15,
       "over_ma50": true,
       "cap_b": 70.4
      },
      {
       "t": "TRN",
       "name": "Trinity Industries Inc",
-      "rs": 34,
-      "vs_spx_3m": 4.91,
-      "ret_1m": -8.62,
-      "from_high": -26.5,
+      "rs": 40,
+      "vs_spx_3m": 9.08,
+      "ret_1m": -8.03,
+      "from_high": -26.03,
       "over_ma50": false,
       "cap_b": 2.1
      }
@@ -4219,19 +3981,19 @@
       "t": "MYRG",
       "name": "MYR Group Inc",
       "rs": 65,
-      "vs_spx_3m": 16.6,
-      "ret_1m": 19.12,
-      "from_high": -35.49,
+      "vs_spx_3m": 15.6,
+      "ret_1m": 18.91,
+      "from_high": -35.6,
       "over_ma50": true,
       "cap_b": 4.2
      },
      {
       "t": "PLPC",
       "name": "Preformed Line Products Company",
-      "rs": 13,
-      "vs_spx_3m": -34.09,
-      "ret_1m": -3.62,
-      "from_high": -45.97,
+      "rs": 14,
+      "vs_spx_3m": -33.78,
+      "ret_1m": -4.17,
+      "from_high": -46.28,
       "over_ma50": false,
       "cap_b": 1.2
      },
@@ -4239,19 +4001,19 @@
       "t": "PRIM",
       "name": "Primoris Services Corporation",
       "rs": 12,
-      "vs_spx_3m": 9.48,
-      "ret_1m": 29.87,
-      "from_high": -62.87,
+      "vs_spx_3m": 4.99,
+      "ret_1m": 29.73,
+      "from_high": -62.91,
       "over_ma50": true,
       "cap_b": 3.4
      },
      {
       "t": "MTZ",
       "name": "MasTec Inc",
-      "rs": 10,
-      "vs_spx_3m": -1.53,
-      "ret_1m": 22.91,
-      "from_high": -55.71,
+      "rs": 9,
+      "vs_spx_3m": -6.49,
+      "ret_1m": 19.83,
+      "from_high": -56.82,
       "over_ma50": true,
       "cap_b": 13.3
      },
@@ -4259,9 +4021,9 @@
       "t": "DY",
       "name": "Dycom Industries Inc",
       "rs": 2,
-      "vs_spx_3m": -30.25,
-      "ret_1m": -2.08,
-      "from_high": -66.99,
+      "vs_spx_3m": -30.82,
+      "ret_1m": -2.29,
+      "from_high": -67.06,
       "over_ma50": false,
       "cap_b": 5.1
      }
@@ -4269,43 +4031,43 @@
    }
   },
   "spx": {
-   "7d": 0.97,
-   "30d": 1.41,
-   "6m": -0.33
+   "7d": 1.04,
+   "30d": 1.09,
+   "6m": -1.41
   },
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "n_stocks": 2440,
   "n_themes": 103,
   "universe": "USA-aktier >= 1 mdr $ (NYSE, Nasdaq, NYSE American)",
   "method": "Temats avkastning = medianaktien i temat. RS = IBD-modellen, viktad avkastning 3/6/9/12 mån (40/20/20/20) rankad 1–99 mot hela urvalet.",
-  "checked_for": "2026-12-29",
-  "updated_utc": "2026-12-30T01:58:40Z"
+  "checked_for": "2026-12-30",
+  "updated_utc": "2026-12-31T01:13:41Z"
  },
  "vix": {
-  "last": 17.3,
+  "last": 16.82,
   "prev": 15.55,
-  "chg_pct": 11.25,
-  "avg20": 19.92,
+  "chg_pct": 8.17,
+  "avg20": 19.9,
   "hi_52w": 35.89,
   "lo_52w": 14.21,
-  "pct_rank_1y": 46.0,
-  "vix3m": 19.41,
-  "term_ratio": 0.891
+  "pct_rank_1y": 38.0,
+  "vix3m": 19.12,
+  "term_ratio": 0.88
  },
  "spx": {
-  "last": 7312.32,
-  "chg_1d": -1.1,
-  "chg_5d": -0.08,
-  "chg_1m": -0.44,
-  "chg_ytd": 6.82,
-  "from_52w_high": -6.48,
+  "last": 7331.44,
+  "chg_1d": -0.84,
+  "chg_5d": 0.18,
+  "chg_1m": -0.18,
+  "chg_ytd": 7.1,
+  "from_52w_high": -6.23,
   "date": "2026-12-30",
-  "ma20": 7245.3,
-  "vs_ma20": 0.92,
-  "ma50": 7386.3,
-  "vs_ma50": -1.0,
-  "ma200": 7401.93,
-  "vs_ma200": -1.21,
+  "ma20": 7246.26,
+  "vs_ma20": 1.18,
+  "ma50": 7386.68,
+  "vs_ma50": -0.75,
+  "ma200": 7402.03,
+  "vs_ma200": -0.95,
   "ma50_rising": false
  },
  "universe": "S&P 500",
